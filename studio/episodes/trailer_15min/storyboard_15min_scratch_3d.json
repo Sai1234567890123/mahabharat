@@ -1,0 +1,3691 @@
+{
+  "title": "Mahabharat 15-Minute Master Trailer (FROM-SCRATCH 100% 3D)",
+  "total_duration_s": 900,
+  "total_shots": 72,
+  "total_concepts_applied": 1264,
+  "min_concepts_per_shot": 17,
+  "max_concepts_per_shot": 20,
+  "zero_old_ai_slides": true,
+  "shots": [
+    {
+      "shot_id": "S3D-001",
+      "act": 0,
+      "start_s": 0.0,
+      "end_s": 12.5,
+      "dur_s": 12.5,
+      "env": "world/hermitage + world/kurukshetra (dawn volumetric fog, locked symmetry)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + SM_Krishna_PeacockCrown)",
+        "vyasa (T2)",
+        "ganesha (T2)"
+      ],
+      "props": [
+        "panchajanya_conch.fbx",
+        "KRK_ArjunaRatha"
+      ],
+      "concept_count": 20,
+      "yt_concepts": [
+        "YT002",
+        "YT074",
+        "YT146"
+      ],
+      "ig_concepts": [
+        "CON-0001",
+        "CON-0073",
+        "CON-0145",
+        "CON-0217",
+        "CON-0289",
+        "CON-0361"
+      ],
+      "c722_concepts": [
+        "CON-0001",
+        "CON-0073",
+        "CON-0145",
+        "CON-0217",
+        "CON-0289",
+        "CON-0361",
+        "REF-0049",
+        "REF-0195",
+        "REF-0316",
+        "REF-0395",
+        "MISSING_SPEC_62"
+      ],
+      "lead_techniques": [
+        "coverage grid",
+        "vishvarupa reveal",
+        "layered projection backdrop",
+        "Low-Angle Horse Chariot Surge Behind Wheel"
+      ]
+    },
+    {
+      "shot_id": "S3D-002",
+      "act": 0,
+      "start_s": 12.5,
+      "end_s": 25.0,
+      "dur_s": 12.5,
+      "env": "world/hermitage + world/kurukshetra (dawn volumetric fog, locked symmetry)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + SM_Krishna_PeacockCrown)",
+        "vyasa (T2)",
+        "ganesha (T2)"
+      ],
+      "props": [
+        "panchajanya_conch.fbx",
+        "KRK_ArjunaRatha"
+      ],
+      "concept_count": 20,
+      "yt_concepts": [
+        "YT003",
+        "YT075",
+        "YT147"
+      ],
+      "ig_concepts": [
+        "CON-0002",
+        "CON-0074",
+        "CON-0146",
+        "CON-0218",
+        "CON-0290",
+        "CON-0362"
+      ],
+      "c722_concepts": [
+        "CON-0002",
+        "CON-0074",
+        "CON-0146",
+        "CON-0218",
+        "CON-0290",
+        "CON-0362",
+        "REF-0050",
+        "REF-0196",
+        "REF-0317",
+        "_agent1",
+        "MISSING_SPEC_63"
+      ],
+      "lead_techniques": [
+        "layered glow montage",
+        "painted dot shader",
+        "turnaround sheet split",
+        "Ghatotkacha Battlefield Silhouette Reveal"
+      ]
+    },
+    {
+      "shot_id": "S3D-003",
+      "act": 0,
+      "start_s": 25.0,
+      "end_s": 37.5,
+      "dur_s": 12.5,
+      "env": "world/hermitage + world/kurukshetra (dawn volumetric fog, locked symmetry)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + SM_Krishna_PeacockCrown)",
+        "vyasa (T2)",
+        "ganesha (T2)"
+      ],
+      "props": [
+        "panchajanya_conch.fbx",
+        "KRK_ArjunaRatha"
+      ],
+      "concept_count": 19,
+      "yt_concepts": [
+        "YT004",
+        "YT076",
+        "YT148"
+      ],
+      "ig_concepts": [
+        "CON-0003",
+        "CON-0075",
+        "CON-0147",
+        "CON-0219",
+        "CON-0291",
+        "CON-0363"
+      ],
+      "c722_concepts": [
+        "CON-0003",
+        "CON-0075",
+        "CON-0147",
+        "CON-0219",
+        "CON-0291",
+        "CON-0363",
+        "REF-0054",
+        "REF-0197",
+        "REF-0318",
+        "_agent2"
+      ],
+      "lead_techniques": [
+        "yantra war machine",
+        "tunnel dread lamps",
+        "correctives and face controls",
+        "Colossal Vedic Gate Guardian Scale Shot"
+      ]
+    },
+    {
+      "shot_id": "S3D-004",
+      "act": 0,
+      "start_s": 37.5,
+      "end_s": 50.0,
+      "dur_s": 12.5,
+      "env": "world/hermitage + world/kurukshetra (dawn volumetric fog, locked symmetry)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + SM_Krishna_PeacockCrown)",
+        "vyasa (T2)",
+        "ganesha (T2)"
+      ],
+      "props": [
+        "panchajanya_conch.fbx",
+        "KRK_ArjunaRatha"
+      ],
+      "concept_count": 19,
+      "yt_concepts": [
+        "YT005",
+        "YT077",
+        "YT149"
+      ],
+      "ig_concepts": [
+        "CON-0004",
+        "CON-0076",
+        "CON-0148",
+        "CON-0220",
+        "CON-0292",
+        "CON-0364"
+      ],
+      "c722_concepts": [
+        "CON-0004",
+        "CON-0076",
+        "CON-0148",
+        "CON-0220",
+        "CON-0292",
+        "CON-0364",
+        "REF-0057",
+        "REF-0198",
+        "REF-0319",
+        "_agent3"
+      ],
+      "lead_techniques": [
+        "streaming lod city",
+        "dailies loop",
+        "high low bake and eyes",
+        "Aerial Agneyastra Descent"
+      ]
+    },
+    {
+      "shot_id": "S3D-005",
+      "act": 0,
+      "start_s": 50.0,
+      "end_s": 62.5,
+      "dur_s": 12.5,
+      "env": "world/hermitage + world/kurukshetra (dawn volumetric fog, locked symmetry)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + SM_Krishna_PeacockCrown)",
+        "vyasa (T2)",
+        "ganesha (T2)"
+      ],
+      "props": [
+        "panchajanya_conch.fbx",
+        "KRK_ArjunaRatha"
+      ],
+      "concept_count": 19,
+      "yt_concepts": [
+        "YT006",
+        "YT078",
+        "YT150"
+      ],
+      "ig_concepts": [
+        "CON-0005",
+        "CON-0077",
+        "CON-0149",
+        "CON-0221",
+        "CON-0293",
+        "CON-0365"
+      ],
+      "c722_concepts": [
+        "CON-0005",
+        "CON-0077",
+        "CON-0149",
+        "CON-0221",
+        "CON-0293",
+        "CON-0365",
+        "REF-0059",
+        "REF-0199",
+        "REF-0320",
+        "_agent4"
+      ],
+      "lead_techniques": [
+        "grey previs readability",
+        "per hero light rig",
+        "cast scale audit",
+        "Armor Bracing Under Agneyastra"
+      ]
+    },
+    {
+      "shot_id": "S3D-006",
+      "act": 0,
+      "start_s": 62.5,
+      "end_s": 75.0,
+      "dur_s": 12.5,
+      "env": "world/hermitage + world/kurukshetra (dawn volumetric fog, locked symmetry)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + SM_Krishna_PeacockCrown)",
+        "vyasa (T2)",
+        "ganesha (T2)"
+      ],
+      "props": [
+        "panchajanya_conch.fbx",
+        "KRK_ArjunaRatha"
+      ],
+      "concept_count": 19,
+      "yt_concepts": [
+        "YT007",
+        "YT079",
+        "YT151"
+      ],
+      "ig_concepts": [
+        "CON-0006",
+        "CON-0078",
+        "CON-0150",
+        "CON-0222",
+        "CON-0294",
+        "CON-0366"
+      ],
+      "c722_concepts": [
+        "CON-0006",
+        "CON-0078",
+        "CON-0150",
+        "CON-0222",
+        "CON-0294",
+        "CON-0366",
+        "REF-0062",
+        "REF-0200",
+        "REF-0321",
+        "_agent5"
+      ],
+      "lead_techniques": [
+        "mesh audit",
+        "master style prompt pack",
+        "painted ring halo fx",
+        "Divya-Drishti Tactical Storm Reveal"
+      ]
+    },
+    {
+      "shot_id": "S3D-007",
+      "act": 1,
+      "start_s": 75.0,
+      "end_s": 87.86,
+      "dur_s": 12.86,
+      "env": "world/hastinapur (sandstone gopurams, gold-key #FFC27A / blue-shadow #3E5A86)",
+      "cast": [
+        "bhishma (FBX)",
+        "dhritarashtra (FBX)",
+        "gandhari (FBX)",
+        "kunti (FBX)",
+        "vidura (T2)",
+        "balarama (T2)",
+        "ekalavya (T2)",
+        "parashurama (T2)"
+      ],
+      "props": [
+        "SM_HST_* 80+ modular palace kit"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT008",
+        "YT080"
+      ],
+      "ig_concepts": [
+        "CON-0007",
+        "CON-0079",
+        "CON-0151",
+        "CON-0223",
+        "CON-0295",
+        "CON-0367"
+      ],
+      "c722_concepts": [
+        "CON-0007",
+        "CON-0079",
+        "CON-0151",
+        "CON-0223",
+        "CON-0295",
+        "CON-0367",
+        "REF-0063",
+        "REF-0201",
+        "REF-0322",
+        "_s1"
+      ],
+      "lead_techniques": [
+        "lookdev light rig",
+        "ref pose kit",
+        "Vishwaroopa Silhouette Crowd Gaze",
+        "Playblast-First Heavy Wrestling Blocking"
+      ]
+    },
+    {
+      "shot_id": "S3D-008",
+      "act": 1,
+      "start_s": 87.86,
+      "end_s": 100.72,
+      "dur_s": 12.86,
+      "env": "world/hastinapur (sandstone gopurams, gold-key #FFC27A / blue-shadow #3E5A86)",
+      "cast": [
+        "bhishma (FBX)",
+        "dhritarashtra (FBX)",
+        "gandhari (FBX)",
+        "kunti (FBX)",
+        "vidura (T2)",
+        "balarama (T2)",
+        "ekalavya (T2)",
+        "parashurama (T2)"
+      ],
+      "props": [
+        "SM_HST_* 80+ modular palace kit"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT009",
+        "YT081"
+      ],
+      "ig_concepts": [
+        "CON-0008",
+        "CON-0080",
+        "CON-0152",
+        "CON-0224",
+        "CON-0296",
+        "CON-0368"
+      ],
+      "c722_concepts": [
+        "CON-0008",
+        "CON-0080",
+        "CON-0152",
+        "CON-0224",
+        "CON-0296",
+        "CON-0368",
+        "REF-0065",
+        "REF-0202",
+        "REF-0323",
+        "_s2"
+      ],
+      "lead_techniques": [
+        "principles pass",
+        "beat grade value check",
+        "Night War-Yajna Torch Line",
+        "Ground-Spike Radial Knockback Beat"
+      ]
+    },
+    {
+      "shot_id": "S3D-009",
+      "act": 1,
+      "start_s": 100.72,
+      "end_s": 113.58,
+      "dur_s": 12.86,
+      "env": "world/hastinapur (sandstone gopurams, gold-key #FFC27A / blue-shadow #3E5A86)",
+      "cast": [
+        "bhishma (FBX)",
+        "dhritarashtra (FBX)",
+        "gandhari (FBX)",
+        "kunti (FBX)",
+        "vidura (T2)",
+        "balarama (T2)",
+        "ekalavya (T2)",
+        "parashurama (T2)"
+      ],
+      "props": [
+        "SM_HST_* 80+ modular palace kit"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT010",
+        "YT082"
+      ],
+      "ig_concepts": [
+        "CON-0009",
+        "CON-0081",
+        "CON-0153",
+        "CON-0225",
+        "CON-0297",
+        "CON-0369"
+      ],
+      "c722_concepts": [
+        "CON-0009",
+        "CON-0081",
+        "CON-0153",
+        "CON-0225",
+        "CON-0297",
+        "CON-0369",
+        "REF-0066",
+        "REF-0203",
+        "REF-0324",
+        "_s3"
+      ],
+      "lead_techniques": [
+        "gp fx on twos",
+        "lac house collapse",
+        "Drona Emerging Through Chariot Dust",
+        "Low-Crouch Roar Over Downed Foe"
+      ]
+    },
+    {
+      "shot_id": "S3D-010",
+      "act": 1,
+      "start_s": 113.58,
+      "end_s": 126.44,
+      "dur_s": 12.86,
+      "env": "world/hastinapur (sandstone gopurams, gold-key #FFC27A / blue-shadow #3E5A86)",
+      "cast": [
+        "bhishma (FBX)",
+        "dhritarashtra (FBX)",
+        "gandhari (FBX)",
+        "kunti (FBX)",
+        "vidura (T2)",
+        "balarama (T2)",
+        "ekalavya (T2)",
+        "parashurama (T2)"
+      ],
+      "props": [
+        "SM_HST_* 80+ modular palace kit"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT011",
+        "YT083"
+      ],
+      "ig_concepts": [
+        "CON-0010",
+        "CON-0082",
+        "CON-0154",
+        "CON-0226",
+        "CON-0298",
+        "CON-0370"
+      ],
+      "c722_concepts": [
+        "CON-0010",
+        "CON-0082",
+        "CON-0154",
+        "CON-0226",
+        "CON-0298",
+        "CON-0370",
+        "REF-0068",
+        "REF-0206",
+        "REF-0325",
+        "_s4"
+      ],
+      "lead_techniques": [
+        "unlit painted set ref cube",
+        "gradient volume fog",
+        "Moonlit Palace Hall Ambush",
+        "White-Core Flame Blade Diagonal"
+      ]
+    },
+    {
+      "shot_id": "S3D-011",
+      "act": 1,
+      "start_s": 126.44,
+      "end_s": 139.3,
+      "dur_s": 12.86,
+      "env": "world/hastinapur (sandstone gopurams, gold-key #FFC27A / blue-shadow #3E5A86)",
+      "cast": [
+        "bhishma (FBX)",
+        "dhritarashtra (FBX)",
+        "gandhari (FBX)",
+        "kunti (FBX)",
+        "vidura (T2)",
+        "balarama (T2)",
+        "ekalavya (T2)",
+        "parashurama (T2)"
+      ],
+      "props": [
+        "SM_HST_* 80+ modular palace kit"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT012",
+        "YT084"
+      ],
+      "ig_concepts": [
+        "CON-0011",
+        "CON-0083",
+        "CON-0155",
+        "CON-0227",
+        "CON-0299",
+        "CON-0371"
+      ],
+      "c722_concepts": [
+        "CON-0011",
+        "CON-0083",
+        "CON-0155",
+        "CON-0227",
+        "CON-0299",
+        "CON-0371",
+        "REF-0069",
+        "REF-0207",
+        "REF-0326",
+        "_s5"
+      ],
+      "lead_techniques": [
+        "nla layer fix",
+        "chain moves one take",
+        "Spinning Uttariya Silk Slash Trail",
+        "Fractured Halo Ring Framing"
+      ]
+    },
+    {
+      "shot_id": "S3D-012",
+      "act": 1,
+      "start_s": 139.3,
+      "end_s": 152.16,
+      "dur_s": 12.86,
+      "env": "world/hastinapur (sandstone gopurams, gold-key #FFC27A / blue-shadow #3E5A86)",
+      "cast": [
+        "bhishma (FBX)",
+        "dhritarashtra (FBX)",
+        "gandhari (FBX)",
+        "kunti (FBX)",
+        "vidura (T2)",
+        "balarama (T2)",
+        "ekalavya (T2)",
+        "parashurama (T2)"
+      ],
+      "props": [
+        "SM_HST_* 80+ modular palace kit"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT013",
+        "YT085"
+      ],
+      "ig_concepts": [
+        "CON-0012",
+        "CON-0084",
+        "CON-0156",
+        "CON-0228",
+        "CON-0300",
+        "CON-0372"
+      ],
+      "c722_concepts": [
+        "CON-0012",
+        "CON-0084",
+        "CON-0156",
+        "CON-0228",
+        "CON-0300",
+        "CON-0372",
+        "REF-0072",
+        "REF-0208",
+        "REF-0327",
+        "MISSING_SPEC_01"
+      ],
+      "lead_techniques": [
+        "sculpt repair prep",
+        "dynamic paint ground",
+        "Fortress Parapet Cliffside Plunge",
+        "Ash-Desaturated Sky Fire Contrast"
+      ]
+    },
+    {
+      "shot_id": "S3D-013",
+      "act": 1,
+      "start_s": 152.16,
+      "end_s": 165.02,
+      "dur_s": 12.86,
+      "env": "world/hastinapur (sandstone gopurams, gold-key #FFC27A / blue-shadow #3E5A86)",
+      "cast": [
+        "bhishma (FBX)",
+        "dhritarashtra (FBX)",
+        "gandhari (FBX)",
+        "kunti (FBX)",
+        "vidura (T2)",
+        "balarama (T2)",
+        "ekalavya (T2)",
+        "parashurama (T2)"
+      ],
+      "props": [
+        "SM_HST_* 80+ modular palace kit"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT014",
+        "YT086"
+      ],
+      "ig_concepts": [
+        "CON-0013",
+        "CON-0085",
+        "CON-0157",
+        "CON-0229",
+        "CON-0301",
+        "CON-0373"
+      ],
+      "c722_concepts": [
+        "CON-0013",
+        "CON-0085",
+        "CON-0157",
+        "CON-0229",
+        "CON-0301",
+        "CON-0373",
+        "REF-0074",
+        "REF-0209",
+        "REF-0328",
+        "MISSING_SPEC_02"
+      ],
+      "lead_techniques": [
+        "key pose onion sheet",
+        "chariot speed cheat rig",
+        "360\u00b0 Citadel Gopuram Orbit Reveal",
+        "Blade-Brake Cliff Friction Trails"
+      ]
+    },
+    {
+      "shot_id": "S3D-014",
+      "act": 2,
+      "start_s": 165.02,
+      "end_s": 177.88,
+      "dur_s": 12.86,
+      "env": "world/indraprastha (optical-illusion colonnades, reflective crystal pools)",
+      "cast": [
+        "yudhishthira (FBX)",
+        "bhima (FBX)",
+        "arjuna (Style-B mustache-free)",
+        "nakula (FBX)",
+        "sahadeva (T2)",
+        "draupadi (GLB)",
+        "subhadra (FBX)",
+        "drupada (T2)"
+      ],
+      "props": [
+        "Maya Sabha reflective floor",
+        "palace lamps"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT015",
+        "YT087"
+      ],
+      "ig_concepts": [
+        "CON-0014",
+        "CON-0086",
+        "CON-0158",
+        "CON-0230",
+        "CON-0302",
+        "CON-0374"
+      ],
+      "c722_concepts": [
+        "CON-0014",
+        "CON-0086",
+        "CON-0158",
+        "CON-0230",
+        "CON-0302",
+        "CON-0374",
+        "REF-0076",
+        "REF-0210",
+        "REF-0329",
+        "MISSING_SPEC_03"
+      ],
+      "lead_techniques": [
+        "painterly set and post",
+        "cell bomb ground",
+        "Burning Varanavata Parapet Rescue",
+        "Aerial Town-to-Farmland Scale Layering"
+      ]
+    },
+    {
+      "shot_id": "S3D-015",
+      "act": 2,
+      "start_s": 177.88,
+      "end_s": 190.74,
+      "dur_s": 12.86,
+      "env": "world/indraprastha (optical-illusion colonnades, reflective crystal pools)",
+      "cast": [
+        "yudhishthira (FBX)",
+        "bhima (FBX)",
+        "arjuna (Style-B mustache-free)",
+        "nakula (FBX)",
+        "sahadeva (T2)",
+        "draupadi (GLB)",
+        "subhadra (FBX)",
+        "drupada (T2)"
+      ],
+      "props": [
+        "Maya Sabha reflective floor",
+        "palace lamps"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT016",
+        "YT088"
+      ],
+      "ig_concepts": [
+        "CON-0015",
+        "CON-0087",
+        "CON-0159",
+        "CON-0231",
+        "CON-0303",
+        "CON-0375"
+      ],
+      "c722_concepts": [
+        "CON-0015",
+        "CON-0087",
+        "CON-0159",
+        "CON-0231",
+        "CON-0303",
+        "CON-0375",
+        "REF-0077",
+        "REF-0211",
+        "REF-0330",
+        "MISSING_SPEC_04"
+      ],
+      "lead_techniques": [
+        "palette atlas",
+        "sky plate comp",
+        "Night Camp Banner-Raise Crane",
+        "Steep Canyon River Vertigo Tilt"
+      ]
+    },
+    {
+      "shot_id": "S3D-016",
+      "act": 2,
+      "start_s": 190.74,
+      "end_s": 203.6,
+      "dur_s": 12.86,
+      "env": "world/indraprastha (optical-illusion colonnades, reflective crystal pools)",
+      "cast": [
+        "yudhishthira (FBX)",
+        "bhima (FBX)",
+        "arjuna (Style-B mustache-free)",
+        "nakula (FBX)",
+        "sahadeva (T2)",
+        "draupadi (GLB)",
+        "subhadra (FBX)",
+        "drupada (T2)"
+      ],
+      "props": [
+        "Maya Sabha reflective floor",
+        "palace lamps"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT017",
+        "YT089"
+      ],
+      "ig_concepts": [
+        "CON-0016",
+        "CON-0088",
+        "CON-0160",
+        "CON-0232",
+        "CON-0304",
+        "CON-0376"
+      ],
+      "c722_concepts": [
+        "CON-0016",
+        "CON-0088",
+        "CON-0160",
+        "CON-0232",
+        "CON-0304",
+        "CON-0376",
+        "REF-0078",
+        "REF-0213",
+        "REF-0331",
+        "MISSING_SPEC_05"
+      ],
+      "lead_techniques": [
+        "depth layer passes",
+        "weathering masks",
+        "Diya-to-Vasavi-Shakti Match Cut",
+        "Two-Frame Solid-Gold Impact Silhouette"
+      ]
+    },
+    {
+      "shot_id": "S3D-017",
+      "act": 2,
+      "start_s": 203.6,
+      "end_s": 216.46,
+      "dur_s": 12.86,
+      "env": "world/indraprastha (optical-illusion colonnades, reflective crystal pools)",
+      "cast": [
+        "yudhishthira (FBX)",
+        "bhima (FBX)",
+        "arjuna (Style-B mustache-free)",
+        "nakula (FBX)",
+        "sahadeva (T2)",
+        "draupadi (GLB)",
+        "subhadra (FBX)",
+        "drupada (T2)"
+      ],
+      "props": [
+        "Maya Sabha reflective floor",
+        "palace lamps"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT018",
+        "YT090"
+      ],
+      "ig_concepts": [
+        "CON-0017",
+        "CON-0089",
+        "CON-0161",
+        "CON-0233",
+        "CON-0305",
+        "CON-0377"
+      ],
+      "c722_concepts": [
+        "CON-0017",
+        "CON-0089",
+        "CON-0161",
+        "CON-0233",
+        "CON-0305",
+        "CON-0377",
+        "REF-0079",
+        "REF-0216",
+        "REF-0332",
+        "MISSING_SPEC_06"
+      ],
+      "lead_techniques": [
+        "rig audit",
+        "crowd cards",
+        "Shattered Sky Omen Before War",
+        "Macro Divine Iris Glow Cut"
+      ]
+    },
+    {
+      "shot_id": "S3D-018",
+      "act": 2,
+      "start_s": 216.46,
+      "end_s": 229.32,
+      "dur_s": 12.86,
+      "env": "world/indraprastha (optical-illusion colonnades, reflective crystal pools)",
+      "cast": [
+        "yudhishthira (FBX)",
+        "bhima (FBX)",
+        "arjuna (Style-B mustache-free)",
+        "nakula (FBX)",
+        "sahadeva (T2)",
+        "draupadi (GLB)",
+        "subhadra (FBX)",
+        "drupada (T2)"
+      ],
+      "props": [
+        "Maya Sabha reflective floor",
+        "palace lamps"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT019",
+        "YT091"
+      ],
+      "ig_concepts": [
+        "CON-0018",
+        "CON-0090",
+        "CON-0162",
+        "CON-0234",
+        "CON-0306",
+        "CON-0378"
+      ],
+      "c722_concepts": [
+        "CON-0018",
+        "CON-0090",
+        "CON-0162",
+        "CON-0234",
+        "CON-0306",
+        "CON-0378",
+        "REF-0080",
+        "REF-0218",
+        "REF-0333",
+        "MISSING_SPEC_07"
+      ],
+      "lead_techniques": [
+        "box mannequins",
+        "muscle jiggle",
+        "Crimson Ash Ashwatthama Reveal",
+        "Anamorphic Flare Hand-Charge Beat"
+      ]
+    },
+    {
+      "shot_id": "S3D-019",
+      "act": 2,
+      "start_s": 229.32,
+      "end_s": 242.18,
+      "dur_s": 12.86,
+      "env": "world/indraprastha (optical-illusion colonnades, reflective crystal pools)",
+      "cast": [
+        "yudhishthira (FBX)",
+        "bhima (FBX)",
+        "arjuna (Style-B mustache-free)",
+        "nakula (FBX)",
+        "sahadeva (T2)",
+        "draupadi (GLB)",
+        "subhadra (FBX)",
+        "drupada (T2)"
+      ],
+      "props": [
+        "Maya Sabha reflective floor",
+        "palace lamps"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT020",
+        "YT092"
+      ],
+      "ig_concepts": [
+        "CON-0019",
+        "CON-0091",
+        "CON-0163",
+        "CON-0235",
+        "CON-0307",
+        "CON-0379"
+      ],
+      "c722_concepts": [
+        "CON-0019",
+        "CON-0091",
+        "CON-0163",
+        "CON-0235",
+        "CON-0307",
+        "CON-0379",
+        "REF-0082",
+        "REF-0221",
+        "REF-0334",
+        "MISSING_SPEC_08"
+      ],
+      "lead_techniques": [
+        "arc spacing check",
+        "camera only dressing",
+        "Hastinapur Sabha Cosmic Reveal",
+        "Bare-Foot Scorched Gravel Ember Step"
+      ]
+    },
+    {
+      "shot_id": "S3D-020",
+      "act": 2,
+      "start_s": 242.18,
+      "end_s": 255.04,
+      "dur_s": 12.86,
+      "env": "world/indraprastha (optical-illusion colonnades, reflective crystal pools)",
+      "cast": [
+        "yudhishthira (FBX)",
+        "bhima (FBX)",
+        "arjuna (Style-B mustache-free)",
+        "nakula (FBX)",
+        "sahadeva (T2)",
+        "draupadi (GLB)",
+        "subhadra (FBX)",
+        "drupada (T2)"
+      ],
+      "props": [
+        "Maya Sabha reflective floor",
+        "palace lamps"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT021",
+        "YT093"
+      ],
+      "ig_concepts": [
+        "CON-0020",
+        "CON-0092",
+        "CON-0164",
+        "CON-0236",
+        "CON-0308",
+        "CON-0380"
+      ],
+      "c722_concepts": [
+        "CON-0020",
+        "CON-0092",
+        "CON-0164",
+        "CON-0236",
+        "CON-0308",
+        "CON-0380",
+        "REF-0083",
+        "REF-0222",
+        "REF-0335",
+        "MISSING_SPEC_09"
+      ],
+      "lead_techniques": [
+        "phone ref and tracker",
+        "flat fire arc",
+        "Corridor Gold-Ornament Catch-Lights",
+        "Radial Fire-Vortex Hand Reach POV"
+      ]
+    },
+    {
+      "shot_id": "S3D-021",
+      "act": 3,
+      "start_s": 255.04,
+      "end_s": 267.9,
+      "dur_s": 12.86,
+      "env": "world/hastinapur interior sabha (neo-noir chiaroscuro split lighting, color drain)",
+      "cast": [
+        "shakuni (FBX)",
+        "duryodhana (FBX)",
+        "duhshasana (GLB)",
+        "draupadi (GLB)",
+        "yudhishthira (FBX)",
+        "karna (Style-B mustache-free)",
+        "vikarna (T2)"
+      ],
+      "props": [
+        "shakuni_dice.fbx (Pasa Die)",
+        "sabha throne & dice table"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT022",
+        "YT094"
+      ],
+      "ig_concepts": [
+        "CON-0021",
+        "CON-0093",
+        "CON-0165",
+        "CON-0237",
+        "CON-0309",
+        "CON-0381"
+      ],
+      "c722_concepts": [
+        "CON-0021",
+        "CON-0093",
+        "CON-0165",
+        "CON-0237",
+        "CON-0309",
+        "CON-0381",
+        "REF-0085",
+        "REF-0223",
+        "REF-0336",
+        "MISSING_SPEC_10"
+      ],
+      "lead_techniques": [
+        "scene budget audit",
+        "proxy breath skinbrush",
+        "Carved Sandstone Backdrop Depth",
+        "Monochromatic Crimson Eye-Glow Loom"
+      ]
+    },
+    {
+      "shot_id": "S3D-022",
+      "act": 3,
+      "start_s": 267.9,
+      "end_s": 280.76,
+      "dur_s": 12.86,
+      "env": "world/hastinapur interior sabha (neo-noir chiaroscuro split lighting, color drain)",
+      "cast": [
+        "shakuni (FBX)",
+        "duryodhana (FBX)",
+        "duhshasana (GLB)",
+        "draupadi (GLB)",
+        "yudhishthira (FBX)",
+        "karna (Style-B mustache-free)",
+        "vikarna (T2)"
+      ],
+      "props": [
+        "shakuni_dice.fbx (Pasa Die)",
+        "sabha throne & dice table"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT023",
+        "YT095"
+      ],
+      "ig_concepts": [
+        "CON-0022",
+        "CON-0094",
+        "CON-0166",
+        "CON-0238",
+        "CON-0310",
+        "CON-0382"
+      ],
+      "c722_concepts": [
+        "CON-0022",
+        "CON-0094",
+        "CON-0166",
+        "CON-0238",
+        "CON-0310",
+        "CON-0382",
+        "REF-0086",
+        "REF-0225",
+        "REF-0337",
+        "MISSING_SPEC_11"
+      ],
+      "lead_techniques": [
+        "insert cam rig gobo",
+        "light isolation eevee",
+        "Divyastra Radial God-Ray Detonation",
+        "S1E01 \"The Scribe\""
+      ]
+    },
+    {
+      "shot_id": "S3D-023",
+      "act": 3,
+      "start_s": 280.76,
+      "end_s": 293.62,
+      "dur_s": 12.86,
+      "env": "world/hastinapur interior sabha (neo-noir chiaroscuro split lighting, color drain)",
+      "cast": [
+        "shakuni (FBX)",
+        "duryodhana (FBX)",
+        "duhshasana (GLB)",
+        "draupadi (GLB)",
+        "yudhishthira (FBX)",
+        "karna (Style-B mustache-free)",
+        "vikarna (T2)"
+      ],
+      "props": [
+        "shakuni_dice.fbx (Pasa Die)",
+        "sabha throne & dice table"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT024",
+        "YT096"
+      ],
+      "ig_concepts": [
+        "CON-0023",
+        "CON-0095",
+        "CON-0167",
+        "CON-0239",
+        "CON-0311",
+        "CON-0383"
+      ],
+      "c722_concepts": [
+        "CON-0023",
+        "CON-0095",
+        "CON-0167",
+        "CON-0239",
+        "CON-0311",
+        "CON-0383",
+        "REF-0088",
+        "REF-0226",
+        "REF-0338",
+        "MISSING_SPEC_12"
+      ],
+      "lead_techniques": [
+        "shot detail map",
+        "parts to rig",
+        "Golden Astra Eye-Leading Trail",
+        "EP01 \"Arjuna vs Karna\""
+      ]
+    },
+    {
+      "shot_id": "S3D-024",
+      "act": 3,
+      "start_s": 293.62,
+      "end_s": 306.48,
+      "dur_s": 12.86,
+      "env": "world/hastinapur interior sabha (neo-noir chiaroscuro split lighting, color drain)",
+      "cast": [
+        "shakuni (FBX)",
+        "duryodhana (FBX)",
+        "duhshasana (GLB)",
+        "draupadi (GLB)",
+        "yudhishthira (FBX)",
+        "karna (Style-B mustache-free)",
+        "vikarna (T2)"
+      ],
+      "props": [
+        "shakuni_dice.fbx (Pasa Die)",
+        "sabha throne & dice table"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT025",
+        "YT097"
+      ],
+      "ig_concepts": [
+        "CON-0024",
+        "CON-0096",
+        "CON-0168",
+        "CON-0240",
+        "CON-0312",
+        "CON-0384"
+      ],
+      "c722_concepts": [
+        "CON-0024",
+        "CON-0096",
+        "CON-0168",
+        "CON-0240",
+        "CON-0312",
+        "CON-0384",
+        "REF-0090",
+        "REF-0227",
+        "REF-0339",
+        "MISSING_SPEC_13"
+      ],
+      "lead_techniques": [
+        "daily habit log",
+        "camera projected paintover",
+        "Circular Astra-Channeling Stance",
+        "EP01 \"Arjuna vs Karna\""
+      ]
+    },
+    {
+      "shot_id": "S3D-025",
+      "act": 3,
+      "start_s": 306.48,
+      "end_s": 319.34,
+      "dur_s": 12.86,
+      "env": "world/hastinapur interior sabha (neo-noir chiaroscuro split lighting, color drain)",
+      "cast": [
+        "shakuni (FBX)",
+        "duryodhana (FBX)",
+        "duhshasana (GLB)",
+        "draupadi (GLB)",
+        "yudhishthira (FBX)",
+        "karna (Style-B mustache-free)",
+        "vikarna (T2)"
+      ],
+      "props": [
+        "shakuni_dice.fbx (Pasa Die)",
+        "sabha throne & dice table"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT026",
+        "YT098"
+      ],
+      "ig_concepts": [
+        "CON-0025",
+        "CON-0097",
+        "CON-0169",
+        "CON-0241",
+        "CON-0313",
+        "CON-0385"
+      ],
+      "c722_concepts": [
+        "CON-0025",
+        "CON-0097",
+        "CON-0169",
+        "CON-0241",
+        "CON-0313",
+        "CON-0385",
+        "REF-0092",
+        "REF-0228",
+        "REF-0340",
+        "MISSING_SPEC_14"
+      ],
+      "lead_techniques": [
+        "colour models by beat",
+        "ascii plan blockout",
+        "Sunset Yamuna Stone Causeway",
+        "S1E01 hermitage forest lighting + EP01 high-velocity arrow trajectory staging"
+      ]
+    },
+    {
+      "shot_id": "S3D-026",
+      "act": 3,
+      "start_s": 319.34,
+      "end_s": 332.2,
+      "dur_s": 12.86,
+      "env": "world/hastinapur interior sabha (neo-noir chiaroscuro split lighting, color drain)",
+      "cast": [
+        "shakuni (FBX)",
+        "duryodhana (FBX)",
+        "duhshasana (GLB)",
+        "draupadi (GLB)",
+        "yudhishthira (FBX)",
+        "karna (Style-B mustache-free)",
+        "vikarna (T2)"
+      ],
+      "props": [
+        "shakuni_dice.fbx (Pasa Die)",
+        "sabha throne & dice table"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT027",
+        "YT099"
+      ],
+      "ig_concepts": [
+        "CON-0026",
+        "CON-0098",
+        "CON-0170",
+        "CON-0242",
+        "CON-0314",
+        "CON-0386"
+      ],
+      "c722_concepts": [
+        "CON-0026",
+        "CON-0098",
+        "CON-0170",
+        "CON-0242",
+        "CON-0314",
+        "CON-0386",
+        "REF-0096",
+        "REF-0231",
+        "REF-0341",
+        "MISSING_SPEC_15"
+      ],
+      "lead_techniques": [
+        "card forest and separation",
+        "reusable light systems",
+        "Curse Crack Propagation on Stone",
+        "EP01 \"Arjuna vs Karna\""
+      ]
+    },
+    {
+      "shot_id": "S3D-027",
+      "act": 3,
+      "start_s": 332.2,
+      "end_s": 345.06,
+      "dur_s": 12.86,
+      "env": "world/hastinapur interior sabha (neo-noir chiaroscuro split lighting, color drain)",
+      "cast": [
+        "shakuni (FBX)",
+        "duryodhana (FBX)",
+        "duhshasana (GLB)",
+        "draupadi (GLB)",
+        "yudhishthira (FBX)",
+        "karna (Style-B mustache-free)",
+        "vikarna (T2)"
+      ],
+      "props": [
+        "shakuni_dice.fbx (Pasa Die)",
+        "sabha throne & dice table"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT028",
+        "YT100"
+      ],
+      "ig_concepts": [
+        "CON-0027",
+        "CON-0099",
+        "CON-0171",
+        "CON-0243",
+        "CON-0315",
+        "CON-0387"
+      ],
+      "c722_concepts": [
+        "CON-0027",
+        "CON-0099",
+        "CON-0171",
+        "CON-0243",
+        "CON-0315",
+        "CON-0387",
+        "REF-0098",
+        "REF-0232",
+        "REF-0342",
+        "MISSING_SPEC_16"
+      ],
+      "lead_techniques": [
+        "blockout to backlit reveal",
+        "weight audit ik pin",
+        "Dusk Rim-Lit Portrait Reaction",
+        "EP01 \"Arjuna vs Karna\""
+      ]
+    },
+    {
+      "shot_id": "S3D-028",
+      "act": 4,
+      "start_s": 345.06,
+      "end_s": 357.56,
+      "dur_s": 12.5,
+      "env": "world/hermitage + Megascans forest clearing (45\u00b0 golden sunbeams, cool cyan mist)",
+      "cast": [
+        "arjuna (Style-B)",
+        "bhima (FBX)",
+        "draupadi (GLB)",
+        "shiva (T2)",
+        "hanuman (T2)",
+        "agni (T2)",
+        "vayu (T2)"
+      ],
+      "props": [
+        "KRK_Gandiva",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT029",
+        "YT101"
+      ],
+      "ig_concepts": [
+        "CON-0028",
+        "CON-0100",
+        "CON-0172",
+        "CON-0244",
+        "CON-0316",
+        "CON-0388"
+      ],
+      "c722_concepts": [
+        "CON-0028",
+        "CON-0100",
+        "CON-0172",
+        "CON-0244",
+        "CON-0316",
+        "CON-0388",
+        "REF-0099",
+        "REF-0233",
+        "REF-0343",
+        "MISSING_SPEC_17"
+      ],
+      "lead_techniques": [
+        "fire flicker and halation",
+        "squash control arrival",
+        "Garuda Banking Through Dawn Clouds",
+        "EP01 \"Arjuna vs Karna\""
+      ]
+    },
+    {
+      "shot_id": "S3D-029",
+      "act": 4,
+      "start_s": 357.56,
+      "end_s": 370.06,
+      "dur_s": 12.5,
+      "env": "world/hermitage + Megascans forest clearing (45\u00b0 golden sunbeams, cool cyan mist)",
+      "cast": [
+        "arjuna (Style-B)",
+        "bhima (FBX)",
+        "draupadi (GLB)",
+        "shiva (T2)",
+        "hanuman (T2)",
+        "agni (T2)",
+        "vayu (T2)"
+      ],
+      "props": [
+        "KRK_Gandiva",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT030",
+        "YT102"
+      ],
+      "ig_concepts": [
+        "CON-0029",
+        "CON-0101",
+        "CON-0173",
+        "CON-0245",
+        "CON-0317",
+        "CON-0389"
+      ],
+      "c722_concepts": [
+        "CON-0029",
+        "CON-0101",
+        "CON-0173",
+        "CON-0245",
+        "CON-0317",
+        "CON-0389",
+        "REF-0100",
+        "REF-0235",
+        "REF-0344",
+        "MISSING_SPEC_18"
+      ],
+      "lead_techniques": [
+        "insert shadow reflection passes",
+        "rig three layer audit",
+        "Kurukshetra Ill-Omen Vulture Swarm",
+        "EP01 \"Arjuna vs Karna\""
+      ]
+    },
+    {
+      "shot_id": "S3D-030",
+      "act": 4,
+      "start_s": 370.06,
+      "end_s": 382.56,
+      "dur_s": 12.5,
+      "env": "world/hermitage + Megascans forest clearing (45\u00b0 golden sunbeams, cool cyan mist)",
+      "cast": [
+        "arjuna (Style-B)",
+        "bhima (FBX)",
+        "draupadi (GLB)",
+        "shiva (T2)",
+        "hanuman (T2)",
+        "agni (T2)",
+        "vayu (T2)"
+      ],
+      "props": [
+        "KRK_Gandiva",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT031",
+        "YT103"
+      ],
+      "ig_concepts": [
+        "CON-0030",
+        "CON-0102",
+        "CON-0174",
+        "CON-0246",
+        "CON-0318",
+        "CON-0390"
+      ],
+      "c722_concepts": [
+        "CON-0030",
+        "CON-0102",
+        "CON-0174",
+        "CON-0246",
+        "CON-0318",
+        "CON-0390",
+        "REF-0101",
+        "REF-0236",
+        "REF-0345",
+        "MISSING_SPEC_19"
+      ],
+      "lead_techniques": [
+        "semantic labels and splat backdrop",
+        "stepped per cut and linked lights",
+        "Avian Wing-Feather SSS Shader Standard",
+        "S1E01 mystical river/divine aura FX & EP01 Nagastra/water-serpent VFX reference"
+      ]
+    },
+    {
+      "shot_id": "S3D-031",
+      "act": 4,
+      "start_s": 382.56,
+      "end_s": 395.06,
+      "dur_s": 12.5,
+      "env": "world/hermitage + Megascans forest clearing (45\u00b0 golden sunbeams, cool cyan mist)",
+      "cast": [
+        "arjuna (Style-B)",
+        "bhima (FBX)",
+        "draupadi (GLB)",
+        "shiva (T2)",
+        "hanuman (T2)",
+        "agni (T2)",
+        "vayu (T2)"
+      ],
+      "props": [
+        "KRK_Gandiva",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT032",
+        "YT104"
+      ],
+      "ig_concepts": [
+        "CON-0031",
+        "CON-0103",
+        "CON-0175",
+        "CON-0247",
+        "CON-0319",
+        "CON-0391"
+      ],
+      "c722_concepts": [
+        "CON-0031",
+        "CON-0103",
+        "CON-0175",
+        "CON-0247",
+        "CON-0319",
+        "CON-0391",
+        "REF-0102",
+        "REF-0237",
+        "REF-0346",
+        "MISSING_SPEC_20"
+      ],
+      "lead_techniques": [
+        "free virtual camera",
+        "keys holds interp",
+        "Vajra vs. Agneyastra Color Duel",
+        "EP01 \"Arjuna vs Karna\""
+      ]
+    },
+    {
+      "shot_id": "S3D-032",
+      "act": 4,
+      "start_s": 395.06,
+      "end_s": 407.56,
+      "dur_s": 12.5,
+      "env": "world/hermitage + Megascans forest clearing (45\u00b0 golden sunbeams, cool cyan mist)",
+      "cast": [
+        "arjuna (Style-B)",
+        "bhima (FBX)",
+        "draupadi (GLB)",
+        "shiva (T2)",
+        "hanuman (T2)",
+        "agni (T2)",
+        "vayu (T2)"
+      ],
+      "props": [
+        "KRK_Gandiva",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 18,
+      "yt_concepts": [
+        "YT033",
+        "YT105"
+      ],
+      "ig_concepts": [
+        "CON-0032",
+        "CON-0104",
+        "CON-0176",
+        "CON-0248",
+        "CON-0320",
+        "CON-0392"
+      ],
+      "c722_concepts": [
+        "CON-0032",
+        "CON-0104",
+        "CON-0176",
+        "CON-0248",
+        "CON-0320",
+        "CON-0392",
+        "REF-0103",
+        "REF-0238",
+        "REF-0347",
+        "MISSING_SPEC_21"
+      ],
+      "lead_techniques": [
+        "petal manifestation",
+        "pinned cloth layers",
+        "Impact-Frame Starburst Flash",
+        "EP01 \"Arjuna vs Karna\""
+      ]
+    },
+    {
+      "shot_id": "S3D-033",
+      "act": 4,
+      "start_s": 407.56,
+      "end_s": 420.06,
+      "dur_s": 12.5,
+      "env": "world/hermitage + Megascans forest clearing (45\u00b0 golden sunbeams, cool cyan mist)",
+      "cast": [
+        "arjuna (Style-B)",
+        "bhima (FBX)",
+        "draupadi (GLB)",
+        "shiva (T2)",
+        "hanuman (T2)",
+        "agni (T2)",
+        "vayu (T2)"
+      ],
+      "props": [
+        "KRK_Gandiva",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT034",
+        "YT106"
+      ],
+      "ig_concepts": [
+        "CON-0033",
+        "CON-0105",
+        "CON-0177",
+        "CON-0249",
+        "CON-0321"
+      ],
+      "c722_concepts": [
+        "CON-0033",
+        "CON-0105",
+        "CON-0177",
+        "CON-0249",
+        "CON-0321",
+        "REF-0001",
+        "REF-0104",
+        "REF-0239",
+        "REF-0348",
+        "MISSING_SPEC_22"
+      ],
+      "lead_techniques": [
+        "backups and mood curve",
+        "plan to set agent loop",
+        "Forearm Energy-Gauntlet Framing",
+        "EP01 \"Arjuna vs Karna\""
+      ]
+    },
+    {
+      "shot_id": "S3D-034",
+      "act": 5,
+      "start_s": 420.06,
+      "end_s": 432.92,
+      "dur_s": 12.86,
+      "env": "world/hastinapur sabha -> cosmic starfield reveal (gold emissive halo, volumetric dust)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + PeacockCrown)",
+        "duryodhana (FBX)",
+        "bhishma (FBX)",
+        "karna (Style-B)",
+        "brahma (T2)",
+        "indra (T2)",
+        "surya (T2)"
+      ],
+      "props": [
+        "Vishvarupa multi-arm halo rig"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT035",
+        "YT107"
+      ],
+      "ig_concepts": [
+        "CON-0034",
+        "CON-0106",
+        "CON-0178",
+        "CON-0250",
+        "CON-0322"
+      ],
+      "c722_concepts": [
+        "CON-0034",
+        "CON-0106",
+        "CON-0178",
+        "CON-0250",
+        "CON-0322",
+        "REF-0002",
+        "REF-0108",
+        "REF-0240",
+        "REF-0349",
+        "MISSING_SPEC_23"
+      ],
+      "lead_techniques": [
+        "eyelines and sim preroll",
+        "growing asymmetry bands",
+        "Luminous Yantra Temple Tapasya",
+        "S1E01 \"The Scribe\""
+      ]
+    },
+    {
+      "shot_id": "S3D-035",
+      "act": 5,
+      "start_s": 432.92,
+      "end_s": 445.78,
+      "dur_s": 12.86,
+      "env": "world/hastinapur sabha -> cosmic starfield reveal (gold emissive halo, volumetric dust)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + PeacockCrown)",
+        "duryodhana (FBX)",
+        "bhishma (FBX)",
+        "karna (Style-B)",
+        "brahma (T2)",
+        "indra (T2)",
+        "surya (T2)"
+      ],
+      "props": [
+        "Vishvarupa multi-arm halo rig"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT036",
+        "YT108"
+      ],
+      "ig_concepts": [
+        "CON-0035",
+        "CON-0107",
+        "CON-0179",
+        "CON-0251",
+        "CON-0323"
+      ],
+      "c722_concepts": [
+        "CON-0035",
+        "CON-0107",
+        "CON-0179",
+        "CON-0251",
+        "CON-0323",
+        "REF-0003",
+        "REF-0109",
+        "REF-0241",
+        "REF-0350",
+        "MISSING_SPEC_24"
+      ],
+      "lead_techniques": [
+        "deep focus living layers",
+        "parts first creature rig loop",
+        "Symmetrical Multi-Arm Vishwaroopa Unfold",
+        "EP01 \"Arjuna vs Karna\""
+      ]
+    },
+    {
+      "shot_id": "S3D-036",
+      "act": 5,
+      "start_s": 445.78,
+      "end_s": 458.64,
+      "dur_s": 12.86,
+      "env": "world/hastinapur sabha -> cosmic starfield reveal (gold emissive halo, volumetric dust)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + PeacockCrown)",
+        "duryodhana (FBX)",
+        "bhishma (FBX)",
+        "karna (Style-B)",
+        "brahma (T2)",
+        "indra (T2)",
+        "surya (T2)"
+      ],
+      "props": [
+        "Vishvarupa multi-arm halo rig"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT037",
+        "YT109"
+      ],
+      "ig_concepts": [
+        "CON-0036",
+        "CON-0108",
+        "CON-0180",
+        "CON-0252",
+        "CON-0324"
+      ],
+      "c722_concepts": [
+        "CON-0036",
+        "CON-0108",
+        "CON-0180",
+        "CON-0252",
+        "CON-0324",
+        "REF-0004",
+        "REF-0112",
+        "REF-0242",
+        "REF-0351",
+        "MISSING_SPEC_25"
+      ],
+      "lead_techniques": [
+        "prop weight and grip layers",
+        "scale cues kit",
+        "Monochrome Rim Look-Dev Pass",
+        "S1E01 \"The Scribe\""
+      ]
+    },
+    {
+      "shot_id": "S3D-037",
+      "act": 5,
+      "start_s": 458.64,
+      "end_s": 471.5,
+      "dur_s": 12.86,
+      "env": "world/hastinapur sabha -> cosmic starfield reveal (gold emissive halo, volumetric dust)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + PeacockCrown)",
+        "duryodhana (FBX)",
+        "bhishma (FBX)",
+        "karna (Style-B)",
+        "brahma (T2)",
+        "indra (T2)",
+        "surya (T2)"
+      ],
+      "props": [
+        "Vishvarupa multi-arm halo rig"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT038",
+        "YT110"
+      ],
+      "ig_concepts": [
+        "CON-0037",
+        "CON-0109",
+        "CON-0181",
+        "CON-0253",
+        "CON-0325"
+      ],
+      "c722_concepts": [
+        "CON-0037",
+        "CON-0109",
+        "CON-0181",
+        "CON-0253",
+        "CON-0325",
+        "REF-0005",
+        "REF-0113",
+        "REF-0244",
+        "REF-0352",
+        "MISSING_SPEC_26"
+      ],
+      "lead_techniques": [
+        "comp relight passes",
+        "matte phone reference ghost",
+        "Kiritamukuta & Pleated Silk Blueprint",
+        "Bridges S1E01 (sage gravitas/silhouette) & EP01 (dawn/counsel amidst battlefield smok"
+      ]
+    },
+    {
+      "shot_id": "S3D-038",
+      "act": 5,
+      "start_s": 471.5,
+      "end_s": 484.36,
+      "dur_s": 12.86,
+      "env": "world/hastinapur sabha -> cosmic starfield reveal (gold emissive halo, volumetric dust)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + PeacockCrown)",
+        "duryodhana (FBX)",
+        "bhishma (FBX)",
+        "karna (Style-B)",
+        "brahma (T2)",
+        "indra (T2)",
+        "surya (T2)"
+      ],
+      "props": [
+        "Vishvarupa multi-arm halo rig"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT039",
+        "YT111"
+      ],
+      "ig_concepts": [
+        "CON-0038",
+        "CON-0110",
+        "CON-0182",
+        "CON-0254",
+        "CON-0326"
+      ],
+      "c722_concepts": [
+        "CON-0038",
+        "CON-0110",
+        "CON-0182",
+        "CON-0254",
+        "CON-0326",
+        "REF-0006",
+        "REF-0114",
+        "REF-0246",
+        "REF-0353",
+        "MISSING_SPEC_27"
+      ],
+      "lead_techniques": [
+        "map overlay set layout",
+        "pass outputs and photography template",
+        "Ink-Wash Parva Title Sequence",
+        "EP01 \"Arjuna vs Karna\""
+      ]
+    },
+    {
+      "shot_id": "S3D-039",
+      "act": 5,
+      "start_s": 484.36,
+      "end_s": 497.22,
+      "dur_s": 12.86,
+      "env": "world/hastinapur sabha -> cosmic starfield reveal (gold emissive halo, volumetric dust)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + PeacockCrown)",
+        "duryodhana (FBX)",
+        "bhishma (FBX)",
+        "karna (Style-B)",
+        "brahma (T2)",
+        "indra (T2)",
+        "surya (T2)"
+      ],
+      "props": [
+        "Vishvarupa multi-arm halo rig"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT040",
+        "YT112"
+      ],
+      "ig_concepts": [
+        "CON-0039",
+        "CON-0111",
+        "CON-0183",
+        "CON-0255",
+        "CON-0327"
+      ],
+      "c722_concepts": [
+        "CON-0039",
+        "CON-0111",
+        "CON-0183",
+        "CON-0255",
+        "CON-0327",
+        "REF-0007",
+        "REF-0116",
+        "REF-0247",
+        "REF-0354",
+        "MISSING_SPEC_28"
+      ],
+      "lead_techniques": [
+        "arcane mask lighting",
+        "honest render label",
+        "Divine Apparition Scale Hierarchy",
+        "EP01 \"Arjuna vs Karna\""
+      ]
+    },
+    {
+      "shot_id": "S3D-040",
+      "act": 5,
+      "start_s": 497.22,
+      "end_s": 510.08,
+      "dur_s": 12.86,
+      "env": "world/hastinapur sabha -> cosmic starfield reveal (gold emissive halo, volumetric dust)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + PeacockCrown)",
+        "duryodhana (FBX)",
+        "bhishma (FBX)",
+        "karna (Style-B)",
+        "brahma (T2)",
+        "indra (T2)",
+        "surya (T2)"
+      ],
+      "props": [
+        "Vishvarupa multi-arm halo rig"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT041",
+        "YT113"
+      ],
+      "ig_concepts": [
+        "CON-0040",
+        "CON-0112",
+        "CON-0184",
+        "CON-0256",
+        "CON-0328"
+      ],
+      "c722_concepts": [
+        "CON-0040",
+        "CON-0112",
+        "CON-0184",
+        "CON-0256",
+        "CON-0328",
+        "REF-0008",
+        "REF-0117",
+        "REF-0251",
+        "REF-0355",
+        "MISSING_SPEC_29"
+      ],
+      "lead_techniques": [
+        "screen direction check",
+        "silhouette value keys and camera budget",
+        "Shami Tree Weapon Awakening",
+        "EP01 \"Arjuna vs Karna\""
+      ]
+    },
+    {
+      "shot_id": "S3D-041",
+      "act": 6,
+      "start_s": 510.08,
+      "end_s": 523.2,
+      "dur_s": 13.12,
+      "env": "world/kurukshetra (eye-level chariot stillness, gold key #FFC27A, blue shadow #3E5A86)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + A2F3D CSV)",
+        "arjuna (SK_MHI_Arjuna + A2F3D CSV)",
+        "sanjaya (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_Gandiva",
+        "panchajanya_conch.fbx"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT042",
+        "YT114"
+      ],
+      "ig_concepts": [
+        "CON-0041",
+        "CON-0113",
+        "CON-0185",
+        "CON-0257",
+        "CON-0329"
+      ],
+      "c722_concepts": [
+        "CON-0041",
+        "CON-0113",
+        "CON-0185",
+        "CON-0257",
+        "CON-0329",
+        "REF-0009",
+        "REF-0118",
+        "REF-0253",
+        "REF-0356",
+        "MISSING_SPEC_30"
+      ],
+      "lead_techniques": [
+        "hero head to metahuman",
+        "gandiva object biography",
+        "Divyastra Ground Shockwave Pulse",
+        "Astra release impact-frame flashes (e.g., Brahmastra/Pashupatastra) in stylized comba"
+      ]
+    },
+    {
+      "shot_id": "S3D-042",
+      "act": 6,
+      "start_s": 523.2,
+      "end_s": 536.32,
+      "dur_s": 13.12,
+      "env": "world/kurukshetra (eye-level chariot stillness, gold key #FFC27A, blue shadow #3E5A86)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + A2F3D CSV)",
+        "arjuna (SK_MHI_Arjuna + A2F3D CSV)",
+        "sanjaya (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_Gandiva",
+        "panchajanya_conch.fbx"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT043",
+        "YT115"
+      ],
+      "ig_concepts": [
+        "CON-0042",
+        "CON-0114",
+        "CON-0186",
+        "CON-0258",
+        "CON-0330"
+      ],
+      "c722_concepts": [
+        "CON-0042",
+        "CON-0114",
+        "CON-0186",
+        "CON-0258",
+        "CON-0330",
+        "REF-0010",
+        "REF-0119",
+        "REF-0254",
+        "REF-0357",
+        "MISSING_SPEC_31"
+      ],
+      "lead_techniques": [
+        "secondary wiggle bake",
+        "indra varuna light registers",
+        "Real-Time EEVEE Mist Look-Dev Template",
+        "Arjuna/Karna anatomical sculpting, sacred-thread draping, and non-AI 3D lookdev"
+      ]
+    },
+    {
+      "shot_id": "S3D-043",
+      "act": 6,
+      "start_s": 536.32,
+      "end_s": 549.44,
+      "dur_s": 13.12,
+      "env": "world/kurukshetra (eye-level chariot stillness, gold key #FFC27A, blue shadow #3E5A86)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + A2F3D CSV)",
+        "arjuna (SK_MHI_Arjuna + A2F3D CSV)",
+        "sanjaya (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_Gandiva",
+        "panchajanya_conch.fbx"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT044",
+        "YT116"
+      ],
+      "ig_concepts": [
+        "CON-0043",
+        "CON-0115",
+        "CON-0187",
+        "CON-0259",
+        "CON-0331"
+      ],
+      "c722_concepts": [
+        "CON-0043",
+        "CON-0115",
+        "CON-0187",
+        "CON-0259",
+        "CON-0331",
+        "REF-0011",
+        "REF-0120",
+        "REF-0256",
+        "REF-0364",
+        "MISSING_SPEC_32"
+      ],
+      "lead_techniques": [
+        "uneven timing chart",
+        "camera only previs",
+        "Colossal Temple-Bell Archway Fly-Through",
+        "OTS bow-draw framing for Arjuna/Krishna chariot standoff against the Kaurava line"
+      ]
+    },
+    {
+      "shot_id": "S3D-044",
+      "act": 6,
+      "start_s": 549.44,
+      "end_s": 562.56,
+      "dur_s": 13.12,
+      "env": "world/kurukshetra (eye-level chariot stillness, gold key #FFC27A, blue shadow #3E5A86)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + A2F3D CSV)",
+        "arjuna (SK_MHI_Arjuna + A2F3D CSV)",
+        "sanjaya (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_Gandiva",
+        "panchajanya_conch.fbx"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT045",
+        "YT117"
+      ],
+      "ig_concepts": [
+        "CON-0044",
+        "CON-0116",
+        "CON-0188",
+        "CON-0260",
+        "CON-0332"
+      ],
+      "c722_concepts": [
+        "CON-0044",
+        "CON-0116",
+        "CON-0188",
+        "CON-0260",
+        "CON-0332",
+        "REF-0012",
+        "REF-0121",
+        "REF-0257",
+        "REF-0365",
+        "MISSING_SPEC_33"
+      ],
+      "lead_techniques": [
+        "scale atmosphere layers",
+        "daily drill gp",
+        "Gopuram Corridor Earthquake Flight",
+        "Karna kavacha-kundala silhouette and foreground/background selective-contrast framing"
+      ]
+    },
+    {
+      "shot_id": "S3D-045",
+      "act": 6,
+      "start_s": 562.56,
+      "end_s": 575.68,
+      "dur_s": 13.12,
+      "env": "world/kurukshetra (eye-level chariot stillness, gold key #FFC27A, blue shadow #3E5A86)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + A2F3D CSV)",
+        "arjuna (SK_MHI_Arjuna + A2F3D CSV)",
+        "sanjaya (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_Gandiva",
+        "panchajanya_conch.fbx"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT046",
+        "YT118"
+      ],
+      "ig_concepts": [
+        "CON-0045",
+        "CON-0117",
+        "CON-0189",
+        "CON-0261",
+        "CON-0333"
+      ],
+      "c722_concepts": [
+        "CON-0045",
+        "CON-0117",
+        "CON-0189",
+        "CON-0261",
+        "CON-0333",
+        "REF-0013",
+        "REF-0122",
+        "REF-0258",
+        "REF-0366",
+        "MISSING_SPEC_34"
+      ],
+      "lead_techniques": [
+        "aov photo stack",
+        "clay base library",
+        "City-Over-Mist Establish Push",
+        "Swargarohini / Pandava Himalayan exile establishing shot palette and aerial scale"
+      ]
+    },
+    {
+      "shot_id": "S3D-046",
+      "act": 6,
+      "start_s": 575.68,
+      "end_s": 588.8,
+      "dur_s": 13.12,
+      "env": "world/kurukshetra (eye-level chariot stillness, gold key #FFC27A, blue shadow #3E5A86)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + A2F3D CSV)",
+        "arjuna (SK_MHI_Arjuna + A2F3D CSV)",
+        "sanjaya (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_Gandiva",
+        "panchajanya_conch.fbx"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT047",
+        "YT119"
+      ],
+      "ig_concepts": [
+        "CON-0046",
+        "CON-0118",
+        "CON-0190",
+        "CON-0262",
+        "CON-0334"
+      ],
+      "c722_concepts": [
+        "CON-0046",
+        "CON-0118",
+        "CON-0190",
+        "CON-0262",
+        "CON-0334",
+        "REF-0014",
+        "REF-0123",
+        "REF-0259",
+        "REF-0367",
+        "MISSING_SPEC_35"
+      ],
+      "lead_techniques": [
+        "negative prompt split",
+        "height lineup anchor stills",
+        "Himalayan Fort Roof & Banner Vista",
+        "River/water deity lookdev (Ganga/Matsya luminescence) & South Asian mythic framing"
+      ]
+    },
+    {
+      "shot_id": "S3D-047",
+      "act": 6,
+      "start_s": 588.8,
+      "end_s": 601.92,
+      "dur_s": 13.12,
+      "env": "world/kurukshetra (eye-level chariot stillness, gold key #FFC27A, blue shadow #3E5A86)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + A2F3D CSV)",
+        "arjuna (SK_MHI_Arjuna + A2F3D CSV)",
+        "sanjaya (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_Gandiva",
+        "panchajanya_conch.fbx"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT048",
+        "YT120"
+      ],
+      "ig_concepts": [
+        "CON-0047",
+        "CON-0119",
+        "CON-0191",
+        "CON-0263",
+        "CON-0335"
+      ],
+      "c722_concepts": [
+        "CON-0047",
+        "CON-0119",
+        "CON-0191",
+        "CON-0263",
+        "CON-0335",
+        "REF-0015",
+        "REF-0125",
+        "REF-0260",
+        "REF-0368",
+        "MISSING_SPEC_36"
+      ],
+      "lead_techniques": [
+        "camera move library",
+        "camera brief to blender",
+        "Garuda Worm's-Eye Wingspan Reveal",
+        "Gurukul training duel or Bhishma\u2013Parashurama reed-field standoff staging"
+      ]
+    },
+    {
+      "shot_id": "S3D-048",
+      "act": 6,
+      "start_s": 601.92,
+      "end_s": 615.04,
+      "dur_s": 13.12,
+      "env": "world/kurukshetra (eye-level chariot stillness, gold key #FFC27A, blue shadow #3E5A86)",
+      "cast": [
+        "krishna (SK_MHI_Krishna + A2F3D CSV)",
+        "arjuna (SK_MHI_Arjuna + A2F3D CSV)",
+        "sanjaya (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_Gandiva",
+        "panchajanya_conch.fbx"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT049",
+        "YT121"
+      ],
+      "ig_concepts": [
+        "CON-0048",
+        "CON-0120",
+        "CON-0192",
+        "CON-0264",
+        "CON-0336"
+      ],
+      "c722_concepts": [
+        "CON-0048",
+        "CON-0120",
+        "CON-0192",
+        "CON-0264",
+        "CON-0336",
+        "REF-0016",
+        "REF-0129",
+        "REF-0262",
+        "REF-0369",
+        "MISSING_SPEC_37"
+      ],
+      "lead_techniques": [
+        "plate match haze",
+        "shot folders and logs",
+        "2-Frame Graphic Outline Impact Cut",
+        "Vanaparva / Khandava forest clearing background painting & multi-plane depth"
+      ]
+    },
+    {
+      "shot_id": "S3D-049",
+      "act": 7,
+      "start_s": 615.04,
+      "end_s": 627.04,
+      "dur_s": 12.0,
+      "env": "world/kurukshetra (day dust charge -> crimson torch-lit night battle)",
+      "cast": [
+        "drona (GLB)",
+        "abhimanyu (GLB)",
+        "ghatotkacha (T2)",
+        "dhrishtadyumna (T2)",
+        "shikhandi (T2)",
+        "satyaki (T2)",
+        "jayadratha (T2)",
+        "kripa (T2)",
+        "kritavarma (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT050",
+        "YT122"
+      ],
+      "ig_concepts": [
+        "CON-0049",
+        "CON-0121",
+        "CON-0193",
+        "CON-0265",
+        "CON-0337"
+      ],
+      "c722_concepts": [
+        "CON-0049",
+        "CON-0121",
+        "CON-0193",
+        "CON-0265",
+        "CON-0337",
+        "REF-0017",
+        "REF-0130",
+        "REF-0264",
+        "REF-0370",
+        "MISSING_SPEC_38"
+      ],
+      "lead_techniques": [
+        "raster vs trace bench",
+        "naga sculpt parts and paintover passes",
+        "Alambusha / Rakshasa Commander Armor Kit",
+        "Pacing & structural transition from Dyuta Sabh\u0101 (dice game) to Kurukshetra"
+      ]
+    },
+    {
+      "shot_id": "S3D-050",
+      "act": 7,
+      "start_s": 627.04,
+      "end_s": 639.04,
+      "dur_s": 12.0,
+      "env": "world/kurukshetra (day dust charge -> crimson torch-lit night battle)",
+      "cast": [
+        "drona (GLB)",
+        "abhimanyu (GLB)",
+        "ghatotkacha (T2)",
+        "dhrishtadyumna (T2)",
+        "shikhandi (T2)",
+        "satyaki (T2)",
+        "jayadratha (T2)",
+        "kripa (T2)",
+        "kritavarma (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT051",
+        "YT123"
+      ],
+      "ig_concepts": [
+        "CON-0050",
+        "CON-0122",
+        "CON-0194",
+        "CON-0266",
+        "CON-0338"
+      ],
+      "c722_concepts": [
+        "CON-0050",
+        "CON-0122",
+        "CON-0194",
+        "CON-0266",
+        "CON-0338",
+        "REF-0018",
+        "REF-0131",
+        "REF-0268",
+        "REF-0371",
+        "MISSING_SPEC_39"
+      ],
+      "lead_techniques": [
+        "tiny net light mask",
+        "rig picker",
+        "Aged Indian Bronze + Verdigris Shader",
+        "Karna Day 17 sunken-wheel stance, costume palette, and banner/mist composition"
+      ]
+    },
+    {
+      "shot_id": "S3D-051",
+      "act": 7,
+      "start_s": 639.04,
+      "end_s": 651.04,
+      "dur_s": 12.0,
+      "env": "world/kurukshetra (day dust charge -> crimson torch-lit night battle)",
+      "cast": [
+        "drona (GLB)",
+        "abhimanyu (GLB)",
+        "ghatotkacha (T2)",
+        "dhrishtadyumna (T2)",
+        "shikhandi (T2)",
+        "satyaki (T2)",
+        "jayadratha (T2)",
+        "kripa (T2)",
+        "kritavarma (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT052",
+        "YT124"
+      ],
+      "ig_concepts": [
+        "CON-0051",
+        "CON-0123",
+        "CON-0195",
+        "CON-0267",
+        "CON-0339"
+      ],
+      "c722_concepts": [
+        "CON-0051",
+        "CON-0123",
+        "CON-0195",
+        "CON-0267",
+        "CON-0339",
+        "REF-0019",
+        "REF-0132",
+        "REF-0270",
+        "REF-0372",
+        "MISSING_SPEC_40"
+      ],
+      "lead_techniques": [
+        "alpha fringe check",
+        "unimate inbetween",
+        "Infantry Guard Chest-Strap Silhouette",
+        "Bhishma Parva Day 9 (\"Krishna breaking his vow with the chariot wheel\") keyframe & ra"
+      ]
+    },
+    {
+      "shot_id": "S3D-052",
+      "act": 7,
+      "start_s": 651.04,
+      "end_s": 663.04,
+      "dur_s": 12.0,
+      "env": "world/kurukshetra (day dust charge -> crimson torch-lit night battle)",
+      "cast": [
+        "drona (GLB)",
+        "abhimanyu (GLB)",
+        "ghatotkacha (T2)",
+        "dhrishtadyumna (T2)",
+        "shikhandi (T2)",
+        "satyaki (T2)",
+        "jayadratha (T2)",
+        "kripa (T2)",
+        "kritavarma (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT053",
+        "YT125"
+      ],
+      "ig_concepts": [
+        "CON-0052",
+        "CON-0124",
+        "CON-0196",
+        "CON-0268",
+        "CON-0340"
+      ],
+      "c722_concepts": [
+        "CON-0052",
+        "CON-0124",
+        "CON-0196",
+        "CON-0268",
+        "CON-0340",
+        "REF-0020",
+        "REF-0133",
+        "REF-0273",
+        "REF-0373",
+        "MISSING_SPEC_41"
+      ],
+      "lead_techniques": [
+        "bounce roughness ladder",
+        "painted layers parallax",
+        "Macro War-Elephant Shoulder Grip",
+        "Title-card / Surya-halo iconography motif for Karna's character intro"
+      ]
+    },
+    {
+      "shot_id": "S3D-053",
+      "act": 7,
+      "start_s": 663.04,
+      "end_s": 675.04,
+      "dur_s": 12.0,
+      "env": "world/kurukshetra (day dust charge -> crimson torch-lit night battle)",
+      "cast": [
+        "drona (GLB)",
+        "abhimanyu (GLB)",
+        "ghatotkacha (T2)",
+        "dhrishtadyumna (T2)",
+        "shikhandi (T2)",
+        "satyaki (T2)",
+        "jayadratha (T2)",
+        "kripa (T2)",
+        "kritavarma (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT054",
+        "YT126"
+      ],
+      "ig_concepts": [
+        "CON-0053",
+        "CON-0125",
+        "CON-0197",
+        "CON-0269",
+        "CON-0341"
+      ],
+      "c722_concepts": [
+        "CON-0053",
+        "CON-0125",
+        "CON-0197",
+        "CON-0269",
+        "CON-0341",
+        "REF-0021",
+        "REF-0134",
+        "REF-0275",
+        "REF-0374",
+        "MISSING_SPEC_42"
+      ],
+      "lead_techniques": [
+        "many lights sampling",
+        "hero wardrobe",
+        "90\u00b0 Citadel Rampart Plunge",
+        "Frontal 4-horse ratha charge composition for Arjuna's battle entry"
+      ]
+    },
+    {
+      "shot_id": "S3D-054",
+      "act": 7,
+      "start_s": 675.04,
+      "end_s": 687.04,
+      "dur_s": 12.0,
+      "env": "world/kurukshetra (day dust charge -> crimson torch-lit night battle)",
+      "cast": [
+        "drona (GLB)",
+        "abhimanyu (GLB)",
+        "ghatotkacha (T2)",
+        "dhrishtadyumna (T2)",
+        "shikhandi (T2)",
+        "satyaki (T2)",
+        "jayadratha (T2)",
+        "kripa (T2)",
+        "kritavarma (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT055",
+        "YT127"
+      ],
+      "ig_concepts": [
+        "CON-0054",
+        "CON-0126",
+        "CON-0198",
+        "CON-0270",
+        "CON-0342"
+      ],
+      "c722_concepts": [
+        "CON-0054",
+        "CON-0126",
+        "CON-0198",
+        "CON-0270",
+        "CON-0342",
+        "REF-0022",
+        "REF-0135",
+        "REF-0278",
+        "REF-0375",
+        "MISSING_SPEC_43"
+      ],
+      "lead_techniques": [
+        "lookdev test chamber",
+        "battle atmosphere",
+        "Shattering Pillar Whip-Pan",
+        "Virata Parva solo-standoff pacing & dust-obscured whip-pan transitions"
+      ]
+    },
+    {
+      "shot_id": "S3D-055",
+      "act": 7,
+      "start_s": 687.04,
+      "end_s": 699.04,
+      "dur_s": 12.0,
+      "env": "world/kurukshetra (day dust charge -> crimson torch-lit night battle)",
+      "cast": [
+        "drona (GLB)",
+        "abhimanyu (GLB)",
+        "ghatotkacha (T2)",
+        "dhrishtadyumna (T2)",
+        "shikhandi (T2)",
+        "satyaki (T2)",
+        "jayadratha (T2)",
+        "kripa (T2)",
+        "kritavarma (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT056",
+        "YT128"
+      ],
+      "ig_concepts": [
+        "CON-0055",
+        "CON-0127",
+        "CON-0199",
+        "CON-0271",
+        "CON-0343"
+      ],
+      "c722_concepts": [
+        "CON-0055",
+        "CON-0127",
+        "CON-0199",
+        "CON-0271",
+        "CON-0343",
+        "REF-0023",
+        "REF-0140",
+        "REF-0298",
+        "REF-0376",
+        "MISSING_SPEC_44"
+      ],
+      "lead_techniques": [
+        "lambert gold blue shader",
+        "crowd motion variety",
+        "Pashupatastra Midnight Torana Portal",
+        "Bhagavad Gita Ch"
+      ]
+    },
+    {
+      "shot_id": "S3D-056",
+      "act": 7,
+      "start_s": 699.04,
+      "end_s": 711.04,
+      "dur_s": 12.0,
+      "env": "world/kurukshetra (day dust charge -> crimson torch-lit night battle)",
+      "cast": [
+        "drona (GLB)",
+        "abhimanyu (GLB)",
+        "ghatotkacha (T2)",
+        "dhrishtadyumna (T2)",
+        "shikhandi (T2)",
+        "satyaki (T2)",
+        "jayadratha (T2)",
+        "kripa (T2)",
+        "kritavarma (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT057",
+        "YT129"
+      ],
+      "ig_concepts": [
+        "CON-0056",
+        "CON-0128",
+        "CON-0200",
+        "CON-0272",
+        "CON-0344"
+      ],
+      "c722_concepts": [
+        "CON-0056",
+        "CON-0128",
+        "CON-0200",
+        "CON-0272",
+        "CON-0344",
+        "REF-0024",
+        "REF-0141",
+        "REF-0299",
+        "REF-0377",
+        "MISSING_SPEC_45"
+      ],
+      "lead_techniques": [
+        "arrow ballistics",
+        "wrap to base head",
+        "Kurukshetra Broken Gate Vigil",
+        "Volumetric fog & overgrown stone-staircase depth for Vanaparva ashram or Indrakila Sh"
+      ]
+    },
+    {
+      "shot_id": "S3D-057",
+      "act": 7,
+      "start_s": 711.04,
+      "end_s": 723.04,
+      "dur_s": 12.0,
+      "env": "world/kurukshetra (day dust charge -> crimson torch-lit night battle)",
+      "cast": [
+        "drona (GLB)",
+        "abhimanyu (GLB)",
+        "ghatotkacha (T2)",
+        "dhrishtadyumna (T2)",
+        "shikhandi (T2)",
+        "satyaki (T2)",
+        "jayadratha (T2)",
+        "kripa (T2)",
+        "kritavarma (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT058",
+        "YT130"
+      ],
+      "ig_concepts": [
+        "CON-0057",
+        "CON-0129",
+        "CON-0201",
+        "CON-0273",
+        "CON-0345"
+      ],
+      "c722_concepts": [
+        "CON-0057",
+        "CON-0129",
+        "CON-0201",
+        "CON-0273",
+        "CON-0345",
+        "REF-0025",
+        "REF-0142",
+        "REF-0300",
+        "REF-0378",
+        "MISSING_SPEC_46"
+      ],
+      "lead_techniques": [
+        "face flipbook rig",
+        "ganga river water",
+        "Episode Key-Art Poster Composition Template",
+        "Painterly *Arcane*-style shader/lookdev & magical energy FX benchmark for Kurukshetra"
+      ]
+    },
+    {
+      "shot_id": "S3D-058",
+      "act": 7,
+      "start_s": 723.04,
+      "end_s": 735.04,
+      "dur_s": 12.0,
+      "env": "world/kurukshetra (day dust charge -> crimson torch-lit night battle)",
+      "cast": [
+        "drona (GLB)",
+        "abhimanyu (GLB)",
+        "ghatotkacha (T2)",
+        "dhrishtadyumna (T2)",
+        "shikhandi (T2)",
+        "satyaki (T2)",
+        "jayadratha (T2)",
+        "kripa (T2)",
+        "kritavarma (T2)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_BhimaGada"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT059",
+        "YT131"
+      ],
+      "ig_concepts": [
+        "CON-0058",
+        "CON-0130",
+        "CON-0202",
+        "CON-0274",
+        "CON-0346"
+      ],
+      "c722_concepts": [
+        "CON-0058",
+        "CON-0130",
+        "CON-0202",
+        "CON-0274",
+        "CON-0346",
+        "REF-0026",
+        "REF-0143",
+        "REF-0301",
+        "REF-0379",
+        "MISSING_SPEC_47"
+      ],
+      "lead_techniques": [
+        "lens ladder",
+        "crew long run",
+        "45\u00b0 Canopy Sunbeam Dvaita Clearing",
+        "High-contrast sepia/crimson color-grade & speed-ramp combat reference"
+      ]
+    },
+    {
+      "shot_id": "S3D-059",
+      "act": 8,
+      "start_s": 735.04,
+      "end_s": 746.15,
+      "dur_s": 11.11,
+      "env": "world/kurukshetra sunset (#E8792E behind Karna, 2s silence drop, non-gore sun climax)",
+      "cast": [
+        "arjuna (Style-B mustache-free, LEFT ->)",
+        "karna (Style-B mustache-free, RIGHT <-)",
+        "krishna (SK_MHI_Krishna)",
+        "surya (T2)",
+        "kunti (FBX)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_Gandiva"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT060",
+        "YT132"
+      ],
+      "ig_concepts": [
+        "CON-0059",
+        "CON-0131",
+        "CON-0203",
+        "CON-0275",
+        "CON-0347"
+      ],
+      "c722_concepts": [
+        "CON-0059",
+        "CON-0131",
+        "CON-0203",
+        "CON-0275",
+        "CON-0347",
+        "REF-0027",
+        "REF-0146",
+        "REF-0302",
+        "REF-0380",
+        "MISSING_SPEC_48"
+      ],
+      "lead_techniques": [
+        "sc01 transition plan",
+        "previz beats",
+        "Glowing Messenger Sprite in Mist",
+        "Karna POV inner-monologue / Surya-lineage motif using fiery ring-of-light framing"
+      ]
+    },
+    {
+      "shot_id": "S3D-060",
+      "act": 8,
+      "start_s": 746.15,
+      "end_s": 757.26,
+      "dur_s": 11.11,
+      "env": "world/kurukshetra sunset (#E8792E behind Karna, 2s silence drop, non-gore sun climax)",
+      "cast": [
+        "arjuna (Style-B mustache-free, LEFT ->)",
+        "karna (Style-B mustache-free, RIGHT <-)",
+        "krishna (SK_MHI_Krishna)",
+        "surya (T2)",
+        "kunti (FBX)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_Gandiva"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT061",
+        "YT133"
+      ],
+      "ig_concepts": [
+        "CON-0060",
+        "CON-0132",
+        "CON-0204",
+        "CON-0276",
+        "CON-0348"
+      ],
+      "c722_concepts": [
+        "CON-0060",
+        "CON-0132",
+        "CON-0204",
+        "CON-0276",
+        "CON-0348",
+        "REF-0028",
+        "REF-0147",
+        "REF-0303",
+        "REF-0381",
+        "MISSING_SPEC_49"
+      ],
+      "lead_techniques": [
+        "chariot path and projection",
+        "harappan grid town",
+        "Painted Multiplane Parallax Card Workflow",
+        "Story beat reference for Day 17 Karna vs Arjuna bow-duel (cutting Gandiva's string 11"
+      ]
+    },
+    {
+      "shot_id": "S3D-061",
+      "act": 8,
+      "start_s": 757.26,
+      "end_s": 768.37,
+      "dur_s": 11.11,
+      "env": "world/kurukshetra sunset (#E8792E behind Karna, 2s silence drop, non-gore sun climax)",
+      "cast": [
+        "arjuna (Style-B mustache-free, LEFT ->)",
+        "karna (Style-B mustache-free, RIGHT <-)",
+        "krishna (SK_MHI_Krishna)",
+        "surya (T2)",
+        "kunti (FBX)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_Gandiva"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT062",
+        "YT134"
+      ],
+      "ig_concepts": [
+        "CON-0061",
+        "CON-0133",
+        "CON-0205",
+        "CON-0277",
+        "CON-0349"
+      ],
+      "c722_concepts": [
+        "CON-0061",
+        "CON-0133",
+        "CON-0205",
+        "CON-0277",
+        "CON-0349",
+        "REF-0029",
+        "REF-0148",
+        "REF-0304",
+        "REF-0382",
+        "MISSING_SPEC_50"
+      ],
+      "lead_techniques": [
+        "sculpt paint reference sheet",
+        "scale giants lineup",
+        "Draupadi / Subhadra Silk & Jewelry Palette",
+        "Classic shot/reverse-shot dialogue & emotional beat pacing for the final Karna vs Arj"
+      ]
+    },
+    {
+      "shot_id": "S3D-062",
+      "act": 8,
+      "start_s": 768.37,
+      "end_s": 779.48,
+      "dur_s": 11.11,
+      "env": "world/kurukshetra sunset (#E8792E behind Karna, 2s silence drop, non-gore sun climax)",
+      "cast": [
+        "arjuna (Style-B mustache-free, LEFT ->)",
+        "karna (Style-B mustache-free, RIGHT <-)",
+        "krishna (SK_MHI_Krishna)",
+        "surya (T2)",
+        "kunti (FBX)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_Gandiva"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT063",
+        "YT135"
+      ],
+      "ig_concepts": [
+        "CON-0062",
+        "CON-0134",
+        "CON-0206",
+        "CON-0278",
+        "CON-0350"
+      ],
+      "c722_concepts": [
+        "CON-0062",
+        "CON-0134",
+        "CON-0206",
+        "CON-0278",
+        "CON-0350",
+        "REF-0030",
+        "REF-0149",
+        "REF-0305",
+        "REF-0383",
+        "MISSING_SPEC_51"
+      ],
+      "lead_techniques": [
+        "agent asset loop",
+        "hybrid 3d set 2d figure",
+        "Palace Lounge Takia & Kalash Props",
+        "Rapid Kurukshetra / Himalayan terrain blockout using Gaea heightmaps + Blender asset"
+      ]
+    },
+    {
+      "shot_id": "S3D-063",
+      "act": 8,
+      "start_s": 779.48,
+      "end_s": 790.59,
+      "dur_s": 11.11,
+      "env": "world/kurukshetra sunset (#E8792E behind Karna, 2s silence drop, non-gore sun climax)",
+      "cast": [
+        "arjuna (Style-B mustache-free, LEFT ->)",
+        "karna (Style-B mustache-free, RIGHT <-)",
+        "krishna (SK_MHI_Krishna)",
+        "surya (T2)",
+        "kunti (FBX)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_Gandiva"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT064",
+        "YT136"
+      ],
+      "ig_concepts": [
+        "CON-0063",
+        "CON-0135",
+        "CON-0207",
+        "CON-0279",
+        "CON-0351"
+      ],
+      "c722_concepts": [
+        "CON-0063",
+        "CON-0135",
+        "CON-0207",
+        "CON-0279",
+        "CON-0351",
+        "REF-0031",
+        "REF-0150",
+        "REF-0306",
+        "REF-0384",
+        "MISSING_SPEC_52"
+      ],
+      "lead_techniques": [
+        "first 15s hook audit",
+        "vo first agent cut",
+        "Warm Peach-Gold Subsurface Portrait Key",
+        "Overgrown ancient ruin / fallen colossal Asura or Yaksha statue discovery in Vanaparv"
+      ]
+    },
+    {
+      "shot_id": "S3D-064",
+      "act": 8,
+      "start_s": 790.59,
+      "end_s": 801.7,
+      "dur_s": 11.11,
+      "env": "world/kurukshetra sunset (#E8792E behind Karna, 2s silence drop, non-gore sun climax)",
+      "cast": [
+        "arjuna (Style-B mustache-free, LEFT ->)",
+        "karna (Style-B mustache-free, RIGHT <-)",
+        "krishna (SK_MHI_Krishna)",
+        "surya (T2)",
+        "kunti (FBX)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_Gandiva"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT065",
+        "YT137"
+      ],
+      "ig_concepts": [
+        "CON-0064",
+        "CON-0136",
+        "CON-0208",
+        "CON-0280",
+        "CON-0352"
+      ],
+      "c722_concepts": [
+        "CON-0064",
+        "CON-0136",
+        "CON-0208",
+        "CON-0280",
+        "CON-0352",
+        "REF-0032",
+        "REF-0155",
+        "REF-0307",
+        "REF-0385",
+        "MISSING_SPEC_53"
+      ],
+      "lead_techniques": [
+        "expression far read check",
+        "agent light loop",
+        "Arrow-Fletching Depth Lead-In",
+        "Stri Parva / Day 18 aftermath"
+      ]
+    },
+    {
+      "shot_id": "S3D-065",
+      "act": 8,
+      "start_s": 801.7,
+      "end_s": 812.81,
+      "dur_s": 11.11,
+      "env": "world/kurukshetra sunset (#E8792E behind Karna, 2s silence drop, non-gore sun climax)",
+      "cast": [
+        "arjuna (Style-B mustache-free, LEFT ->)",
+        "karna (Style-B mustache-free, RIGHT <-)",
+        "krishna (SK_MHI_Krishna)",
+        "surya (T2)",
+        "kunti (FBX)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_Gandiva"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT066",
+        "YT138"
+      ],
+      "ig_concepts": [
+        "CON-0065",
+        "CON-0137",
+        "CON-0209",
+        "CON-0281",
+        "CON-0353"
+      ],
+      "c722_concepts": [
+        "CON-0065",
+        "CON-0137",
+        "CON-0209",
+        "CON-0281",
+        "CON-0353",
+        "REF-0034",
+        "REF-0162",
+        "REF-0308",
+        "REF-0386",
+        "MISSING_SPEC_54"
+      ],
+      "lead_techniques": [
+        "scene weight budget",
+        "vista reveal fortress",
+        "Luminous Tripundra / Tilak Bloom",
+        "Opening credits / Dashavatara or cosmic lineage 2.5D parallax montage technique"
+      ]
+    },
+    {
+      "shot_id": "S3D-066",
+      "act": 8,
+      "start_s": 812.81,
+      "end_s": 823.92,
+      "dur_s": 11.11,
+      "env": "world/kurukshetra sunset (#E8792E behind Karna, 2s silence drop, non-gore sun climax)",
+      "cast": [
+        "arjuna (Style-B mustache-free, LEFT ->)",
+        "karna (Style-B mustache-free, RIGHT <-)",
+        "krishna (SK_MHI_Krishna)",
+        "surya (T2)",
+        "kunti (FBX)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_Gandiva"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT067",
+        "YT139"
+      ],
+      "ig_concepts": [
+        "CON-0066",
+        "CON-0138",
+        "CON-0210",
+        "CON-0282",
+        "CON-0354"
+      ],
+      "c722_concepts": [
+        "CON-0066",
+        "CON-0138",
+        "CON-0210",
+        "CON-0282",
+        "CON-0354",
+        "REF-0035",
+        "REF-0163",
+        "REF-0309",
+        "REF-0387",
+        "MISSING_SPEC_55"
+      ],
+      "lead_techniques": [
+        "cine light recipes",
+        "painted hull twos",
+        "Submerged Caustic God-Ray Reveal",
+        "Commander inspection / Duryodhana or Bhishma walking before the Akshauhini ranks at d"
+      ]
+    },
+    {
+      "shot_id": "S3D-067",
+      "act": 8,
+      "start_s": 823.92,
+      "end_s": 835.03,
+      "dur_s": 11.11,
+      "env": "world/kurukshetra sunset (#E8792E behind Karna, 2s silence drop, non-gore sun climax)",
+      "cast": [
+        "arjuna (Style-B mustache-free, LEFT ->)",
+        "karna (Style-B mustache-free, RIGHT <-)",
+        "krishna (SK_MHI_Krishna)",
+        "surya (T2)",
+        "kunti (FBX)"
+      ],
+      "props": [
+        "KRK_ArjunaRatha",
+        "KRK_KarnaRatha",
+        "KRK_Gandiva"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT068",
+        "YT140"
+      ],
+      "ig_concepts": [
+        "CON-0067",
+        "CON-0139",
+        "CON-0211",
+        "CON-0283",
+        "CON-0355"
+      ],
+      "c722_concepts": [
+        "CON-0067",
+        "CON-0139",
+        "CON-0211",
+        "CON-0283",
+        "CON-0355",
+        "REF-0036",
+        "REF-0173",
+        "REF-0310",
+        "REF-0388",
+        "MISSING_SPEC_56"
+      ],
+      "lead_techniques": [
+        "hut kit blockout",
+        "image to blockout",
+        "Hollow-Tree Natural Frame Safe Haven",
+        "Real-world reference for Agneyastra / burning Khandava forest / Day 14 night-battle t"
+      ]
+    },
+    {
+      "shot_id": "S3D-068",
+      "act": 9,
+      "start_s": 835.03,
+      "end_s": 848.03,
+      "dur_s": 13.0,
+      "env": "world/kurukshetra dawn aftermath (desaturated ash horizon, rising gold embers)",
+      "cast": [
+        "ashvatthama (GLB)",
+        "gandhari (FBX)",
+        "krishna (SK_MHI_Krishna)",
+        "yudhishthira (FBX)",
+        "yuyutsu (T2)",
+        "yama (T2)"
+      ],
+      "props": [
+        "panchajanya_conch.fbx",
+        "3D stone-carved gold MAHABHARATA title"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT069",
+        "YT141"
+      ],
+      "ig_concepts": [
+        "CON-0068",
+        "CON-0140",
+        "CON-0212",
+        "CON-0284",
+        "CON-0356"
+      ],
+      "c722_concepts": [
+        "CON-0068",
+        "CON-0140",
+        "CON-0212",
+        "CON-0284",
+        "CON-0356",
+        "REF-0041",
+        "REF-0176",
+        "REF-0311",
+        "REF-0389",
+        "MISSING_SPEC_57"
+      ],
+      "lead_techniques": [
+        "wiggle followthrough",
+        "gp sketch over set",
+        "Overhead Maw Vault Scale Shot",
+        "Hanuman on Arjuna's Kapidhwaja banner / Bhima\u2013Hanuman Vanaparva meeting close-up & cr"
+      ]
+    },
+    {
+      "shot_id": "S3D-069",
+      "act": 9,
+      "start_s": 848.03,
+      "end_s": 861.03,
+      "dur_s": 13.0,
+      "env": "world/kurukshetra dawn aftermath (desaturated ash horizon, rising gold embers)",
+      "cast": [
+        "ashvatthama (GLB)",
+        "gandhari (FBX)",
+        "krishna (SK_MHI_Krishna)",
+        "yudhishthira (FBX)",
+        "yuyutsu (T2)",
+        "yama (T2)"
+      ],
+      "props": [
+        "panchajanya_conch.fbx",
+        "3D stone-carved gold MAHABHARATA title"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT070",
+        "YT142"
+      ],
+      "ig_concepts": [
+        "CON-0069",
+        "CON-0141",
+        "CON-0213",
+        "CON-0285",
+        "CON-0357"
+      ],
+      "c722_concepts": [
+        "CON-0069",
+        "CON-0141",
+        "CON-0213",
+        "CON-0285",
+        "CON-0357",
+        "REF-0042",
+        "REF-0178",
+        "REF-0312",
+        "REF-0390",
+        "MISSING_SPEC_58"
+      ],
+      "lead_techniques": [
+        "gp fx on twos",
+        "colossal reveal backview",
+        "Mossy Fallen-Log Chase Diagonal",
+        "Scale contrast between colossal Vishwaroopa torso/lotus and tiny kneeling Arjuna in b"
+      ]
+    },
+    {
+      "shot_id": "S3D-070",
+      "act": 9,
+      "start_s": 861.03,
+      "end_s": 874.03,
+      "dur_s": 13.0,
+      "env": "world/kurukshetra dawn aftermath (desaturated ash horizon, rising gold embers)",
+      "cast": [
+        "ashvatthama (GLB)",
+        "gandhari (FBX)",
+        "krishna (SK_MHI_Krishna)",
+        "yudhishthira (FBX)",
+        "yuyutsu (T2)",
+        "yama (T2)"
+      ],
+      "props": [
+        "panchajanya_conch.fbx",
+        "3D stone-carved gold MAHABHARATA title"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT071",
+        "YT143"
+      ],
+      "ig_concepts": [
+        "CON-0070",
+        "CON-0142",
+        "CON-0214",
+        "CON-0286",
+        "CON-0358"
+      ],
+      "c722_concepts": [
+        "CON-0070",
+        "CON-0142",
+        "CON-0214",
+        "CON-0286",
+        "CON-0358",
+        "REF-0043",
+        "REF-0180",
+        "REF-0313",
+        "REF-0391",
+        "MISSING_SPEC_59"
+      ],
+      "lead_techniques": [
+        "deform stretch map",
+        "html title subtitle cards",
+        "Card-Based Astra & Ember Layering",
+        "Heavyweight physicality & foreshortening reference for Bhima or Ghatotkacha grappling"
+      ]
+    },
+    {
+      "shot_id": "S3D-071",
+      "act": 9,
+      "start_s": 874.03,
+      "end_s": 887.03,
+      "dur_s": 13.0,
+      "env": "world/kurukshetra dawn aftermath (desaturated ash horizon, rising gold embers)",
+      "cast": [
+        "ashvatthama (GLB)",
+        "gandhari (FBX)",
+        "krishna (SK_MHI_Krishna)",
+        "yudhishthira (FBX)",
+        "yuyutsu (T2)",
+        "yama (T2)"
+      ],
+      "props": [
+        "panchajanya_conch.fbx",
+        "3D stone-carved gold MAHABHARATA title"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT072",
+        "YT144"
+      ],
+      "ig_concepts": [
+        "CON-0071",
+        "CON-0143",
+        "CON-0215",
+        "CON-0287",
+        "CON-0359"
+      ],
+      "c722_concepts": [
+        "CON-0071",
+        "CON-0143",
+        "CON-0215",
+        "CON-0287",
+        "CON-0359",
+        "REF-0044",
+        "REF-0182",
+        "REF-0314",
+        "REF-0392",
+        "MISSING_SPEC_60"
+      ],
+      "lead_techniques": [
+        "fx frame budget",
+        "blend file xray",
+        "Noise-Driven Bounce Light Sync",
+        "Aerial shockwave & lightning-trail FX for Indrastra / Vajra / Karna's Shakti Astra di"
+      ]
+    },
+    {
+      "shot_id": "S3D-072",
+      "act": 9,
+      "start_s": 887.03,
+      "end_s": 900.03,
+      "dur_s": 13.0,
+      "env": "world/kurukshetra dawn aftermath (desaturated ash horizon, rising gold embers)",
+      "cast": [
+        "ashvatthama (GLB)",
+        "gandhari (FBX)",
+        "krishna (SK_MHI_Krishna)",
+        "yudhishthira (FBX)",
+        "yuyutsu (T2)",
+        "yama (T2)"
+      ],
+      "props": [
+        "panchajanya_conch.fbx",
+        "3D stone-carved gold MAHABHARATA title"
+      ],
+      "concept_count": 17,
+      "yt_concepts": [
+        "YT073",
+        "YT145"
+      ],
+      "ig_concepts": [
+        "CON-0072",
+        "CON-0144",
+        "CON-0216",
+        "CON-0288",
+        "CON-0360"
+      ],
+      "c722_concepts": [
+        "CON-0072",
+        "CON-0144",
+        "CON-0216",
+        "CON-0288",
+        "CON-0360",
+        "REF-0046",
+        "REF-0183",
+        "REF-0315",
+        "REF-0393",
+        "MISSING_SPEC_61"
+      ],
+      "lead_techniques": [
+        "prop sheet review loop",
+        "multiview turnaround inputs",
+        "Multi-Depth VFX Card Sandwich",
+        "Mantra-invocation mudra close-up (Drona/Ashwatthama invoking Brahmastra on a blade of"
+      ]
+    }
+  ]
+}

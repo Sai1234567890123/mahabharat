@@ -1,0 +1,5681 @@
+{
+  "title": "Mahabharat \u2014 15-Minute Master Trailer",
+  "duration_s": 900,
+  "acts": [
+    {
+      "act": 0,
+      "title": "Cold Open: The Silence Before Dawn",
+      "start_s": 0,
+      "end_s": 75,
+      "shots": 28,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog"
+    },
+    {
+      "act": 1,
+      "title": "The Bloodline & Hastinapur",
+      "start_s": 75,
+      "end_s": 165,
+      "shots": 34,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting"
+    },
+    {
+      "act": 2,
+      "title": "Indraprastha & The Maya Sabha",
+      "start_s": 165,
+      "end_s": 255,
+      "shots": 36,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni"
+    },
+    {
+      "act": 3,
+      "title": "The Game of Dice & The Oath",
+      "start_s": 255,
+      "end_s": 345,
+      "shots": 38,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow"
+    },
+    {
+      "act": 4,
+      "title": "Exile, Forest & Penance",
+      "start_s": 345,
+      "end_s": 420,
+      "shots": 30,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals"
+    },
+    {
+      "act": 5,
+      "title": "The Peace Mission & Vishvarupa",
+      "start_s": 420,
+      "end_s": 510,
+      "shots": 34,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts"
+    },
+    {
+      "act": 6,
+      "title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 510,
+      "end_s": 615,
+      "shots": 40,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)"
+    },
+    {
+      "act": 7,
+      "title": "The War Unleashed",
+      "start_s": 615,
+      "end_s": 735,
+      "shots": 48,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots"
+    },
+    {
+      "act": 8,
+      "title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 735,
+      "end_s": 835,
+      "shots": 48,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax"
+    },
+    {
+      "act": 9,
+      "title": "Title Reveal & Post-Credits Button",
+      "start_s": 835,
+      "end_s": 900,
+      "shots": 24,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade"
+    }
+  ],
+  "total_shots": 360,
+  "total_mapped_items": 1264,
+  "counts": {
+    "youtube_studies": 150,
+    "instagram_concepts": 392,
+    "concept_rebuilds": 722,
+    "yt_tsv_pass": 214,
+    "yt_tsv_non_exit0": 25
+  },
+  "shots": [
+    {
+      "shot_id": "MT001",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 0.0,
+      "end_s": 2.68,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT002",
+        "CON-0271",
+        "CON-0258",
+        "REF-0240"
+      ]
+    },
+    {
+      "shot_id": "MT002",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 2.68,
+      "end_s": 5.36,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT012",
+        "CON-0358",
+        "CON-0268",
+        "REF-0257"
+      ]
+    },
+    {
+      "shot_id": "MT003",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 5.36,
+      "end_s": 8.04,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT022",
+        "CON-0388",
+        "CON-0278",
+        "REF-0278"
+      ]
+    },
+    {
+      "shot_id": "MT004",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 8.04,
+      "end_s": 10.71,
+      "dur_s": 2.67,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT032",
+        "CON-0008",
+        "CON-0288",
+        "REF-0307"
+      ]
+    },
+    {
+      "shot_id": "MT005",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 10.71,
+      "end_s": 13.39,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT064",
+        "CON-0018",
+        "CON-0298",
+        "REF-0317"
+      ]
+    },
+    {
+      "shot_id": "MT006",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 13.39,
+      "end_s": 16.07,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT075",
+        "CON-0028",
+        "CON-0308",
+        "REF-0327"
+      ]
+    },
+    {
+      "shot_id": "MT007",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 16.07,
+      "end_s": 18.75,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT079",
+        "CON-0038",
+        "CON-0318",
+        "REF-0337"
+      ]
+    },
+    {
+      "shot_id": "MT008",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 18.75,
+      "end_s": 21.43,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT092",
+        "CON-0048",
+        "CON-0328",
+        "REF-0347"
+      ]
+    },
+    {
+      "shot_id": "MT009",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 21.43,
+      "end_s": 24.11,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT095",
+        "CON-0058",
+        "CON-0338",
+        "REF-0357"
+      ]
+    },
+    {
+      "shot_id": "MT010",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 24.11,
+      "end_s": 26.79,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT100",
+        "CON-0068",
+        "CON-0348",
+        "REF-0373"
+      ]
+    },
+    {
+      "shot_id": "MT011",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 26.79,
+      "end_s": 29.46,
+      "dur_s": 2.67,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT102",
+        "CON-0078",
+        "CON-0358",
+        "REF-0383"
+      ]
+    },
+    {
+      "shot_id": "MT012",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 29.46,
+      "end_s": 32.14,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT111",
+        "CON-0088",
+        "CON-0368",
+        "REF-0393"
+      ]
+    },
+    {
+      "shot_id": "MT013",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 32.14,
+      "end_s": 34.82,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT122",
+        "CON-0098",
+        "CON-0378",
+        "_s4"
+      ]
+    },
+    {
+      "shot_id": "MT014",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 34.82,
+      "end_s": 37.5,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT132",
+        "CON-0108",
+        "CON-0388",
+        "MISSING_SPEC_09"
+      ]
+    },
+    {
+      "shot_id": "MT015",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 37.5,
+      "end_s": 40.18,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0011",
+        "CON-0118",
+        "REF-0006",
+        "MISSING_SPEC_19"
+      ]
+    },
+    {
+      "shot_id": "MT016",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 40.18,
+      "end_s": 42.86,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0014",
+        "CON-0128",
+        "REF-0016",
+        "MISSING_SPEC_29"
+      ]
+    },
+    {
+      "shot_id": "MT017",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 42.86,
+      "end_s": 45.54,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0051",
+        "CON-0138",
+        "REF-0026",
+        "MISSING_SPEC_39"
+      ]
+    },
+    {
+      "shot_id": "MT018",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 45.54,
+      "end_s": 48.21,
+      "dur_s": 2.67,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0081",
+        "CON-0148",
+        "REF-0041",
+        "MISSING_SPEC_49"
+      ]
+    },
+    {
+      "shot_id": "MT019",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 48.21,
+      "end_s": 50.89,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0126",
+        "CON-0158",
+        "REF-0062",
+        "MISSING_SPEC_59"
+      ]
+    },
+    {
+      "shot_id": "MT020",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 50.89,
+      "end_s": 53.57,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0138",
+        "CON-0168",
+        "REF-0078"
+      ]
+    },
+    {
+      "shot_id": "MT021",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 53.57,
+      "end_s": 56.25,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0157",
+        "CON-0178",
+        "REF-0096"
+      ]
+    },
+    {
+      "shot_id": "MT022",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 56.25,
+      "end_s": 58.93,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0191",
+        "CON-0188",
+        "REF-0112"
+      ]
+    },
+    {
+      "shot_id": "MT023",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 58.93,
+      "end_s": 61.61,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0208",
+        "CON-0198",
+        "REF-0123"
+      ]
+    },
+    {
+      "shot_id": "MT024",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 61.61,
+      "end_s": 64.29,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0211",
+        "CON-0208",
+        "REF-0141"
+      ]
+    },
+    {
+      "shot_id": "MT025",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 64.29,
+      "end_s": 66.96,
+      "dur_s": 2.67,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0221",
+        "CON-0218",
+        "REF-0163"
+      ]
+    },
+    {
+      "shot_id": "MT026",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 66.96,
+      "end_s": 69.64,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0227",
+        "CON-0228",
+        "REF-0198"
+      ]
+    },
+    {
+      "shot_id": "MT027",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 69.64,
+      "end_s": 72.32,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0248",
+        "CON-0238",
+        "REF-0210"
+      ]
+    },
+    {
+      "shot_id": "MT028",
+      "act": 0,
+      "act_title": "Cold Open: The Silence Before Dawn",
+      "start_s": 72.32,
+      "end_s": 75.0,
+      "dur_s": 2.68,
+      "beat": "Kurukshetra dust, Panchajanya conch, Vyasa dictating to Ganesha, locked symmetrical frames, dawn fog",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0265",
+        "CON-0248",
+        "REF-0227"
+      ]
+    },
+    {
+      "shot_id": "MT029",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 75.0,
+      "end_s": 77.65,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT005",
+        "CON-0172",
+        "CON-0169",
+        "REF-0199"
+      ]
+    },
+    {
+      "shot_id": "MT030",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 77.65,
+      "end_s": 80.29,
+      "dur_s": 2.64,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT019",
+        "CON-0174",
+        "CON-0179",
+        "REF-0211"
+      ]
+    },
+    {
+      "shot_id": "MT031",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 80.29,
+      "end_s": 82.94,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT023",
+        "CON-0188",
+        "CON-0189",
+        "REF-0228"
+      ]
+    },
+    {
+      "shot_id": "MT032",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 82.94,
+      "end_s": 85.59,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT031",
+        "CON-0192",
+        "CON-0199",
+        "REF-0241"
+      ]
+    },
+    {
+      "shot_id": "MT033",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 85.59,
+      "end_s": 88.24,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT034",
+        "CON-0204",
+        "CON-0209",
+        "REF-0258"
+      ]
+    },
+    {
+      "shot_id": "MT034",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 88.24,
+      "end_s": 90.88,
+      "dur_s": 2.64,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT038",
+        "CON-0212",
+        "CON-0219",
+        "REF-0298"
+      ]
+    },
+    {
+      "shot_id": "MT035",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 90.88,
+      "end_s": 93.53,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT043",
+        "CON-0231",
+        "CON-0229",
+        "REF-0308"
+      ]
+    },
+    {
+      "shot_id": "MT036",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 93.53,
+      "end_s": 96.18,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT063",
+        "CON-0235",
+        "CON-0239",
+        "REF-0318"
+      ]
+    },
+    {
+      "shot_id": "MT037",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 96.18,
+      "end_s": 98.82,
+      "dur_s": 2.64,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT066",
+        "CON-0242",
+        "CON-0249",
+        "REF-0328"
+      ]
+    },
+    {
+      "shot_id": "MT038",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 98.82,
+      "end_s": 101.47,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT068",
+        "CON-0296",
+        "CON-0259",
+        "REF-0338"
+      ]
+    },
+    {
+      "shot_id": "MT039",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 101.47,
+      "end_s": 104.12,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT073",
+        "CON-0312",
+        "CON-0269",
+        "REF-0348"
+      ]
+    },
+    {
+      "shot_id": "MT040",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 104.12,
+      "end_s": 106.76,
+      "dur_s": 2.64,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT076",
+        "CON-0339",
+        "CON-0279",
+        "REF-0364"
+      ]
+    },
+    {
+      "shot_id": "MT041",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 106.76,
+      "end_s": 109.41,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT089",
+        "CON-0340",
+        "CON-0289",
+        "REF-0374"
+      ]
+    },
+    {
+      "shot_id": "MT042",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 109.41,
+      "end_s": 112.06,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT103",
+        "CON-0362",
+        "CON-0299",
+        "REF-0384"
+      ]
+    },
+    {
+      "shot_id": "MT043",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 112.06,
+      "end_s": 114.71,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT106",
+        "CON-0368",
+        "CON-0309",
+        "REF-0395"
+      ]
+    },
+    {
+      "shot_id": "MT044",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 114.71,
+      "end_s": 117.35,
+      "dur_s": 2.64,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT114",
+        "CON-0372",
+        "CON-0319",
+        "_s5"
+      ]
+    },
+    {
+      "shot_id": "MT045",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 117.35,
+      "end_s": 120.0,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT121",
+        "CON-0386",
+        "CON-0329",
+        "MISSING_SPEC_10"
+      ]
+    },
+    {
+      "shot_id": "MT046",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 120.0,
+      "end_s": 122.65,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT123",
+        "CON-0392",
+        "CON-0339",
+        "MISSING_SPEC_20"
+      ]
+    },
+    {
+      "shot_id": "MT047",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 122.65,
+      "end_s": 125.29,
+      "dur_s": 2.64,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT133",
+        "CON-0009",
+        "CON-0349",
+        "MISSING_SPEC_30"
+      ]
+    },
+    {
+      "shot_id": "MT048",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 125.29,
+      "end_s": 127.94,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT138",
+        "CON-0019",
+        "CON-0359",
+        "MISSING_SPEC_40"
+      ]
+    },
+    {
+      "shot_id": "MT049",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 127.94,
+      "end_s": 130.59,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT143",
+        "CON-0029",
+        "CON-0369",
+        "MISSING_SPEC_50"
+      ]
+    },
+    {
+      "shot_id": "MT050",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 130.59,
+      "end_s": 133.24,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0012",
+        "CON-0039",
+        "CON-0379",
+        "MISSING_SPEC_60"
+      ]
+    },
+    {
+      "shot_id": "MT051",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 133.24,
+      "end_s": 135.88,
+      "dur_s": 2.64,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0013",
+        "CON-0049",
+        "CON-0389"
+      ]
+    },
+    {
+      "shot_id": "MT052",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 135.88,
+      "end_s": 138.53,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0020",
+        "CON-0059",
+        "REF-0007"
+      ]
+    },
+    {
+      "shot_id": "MT053",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 138.53,
+      "end_s": 141.18,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0022",
+        "CON-0069",
+        "REF-0017"
+      ]
+    },
+    {
+      "shot_id": "MT054",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 141.18,
+      "end_s": 143.82,
+      "dur_s": 2.64,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0023",
+        "CON-0079",
+        "REF-0027"
+      ]
+    },
+    {
+      "shot_id": "MT055",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 143.82,
+      "end_s": 146.47,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0037",
+        "CON-0089",
+        "REF-0042"
+      ]
+    },
+    {
+      "shot_id": "MT056",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 146.47,
+      "end_s": 149.12,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0044",
+        "CON-0099",
+        "REF-0063"
+      ]
+    },
+    {
+      "shot_id": "MT057",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 149.12,
+      "end_s": 151.76,
+      "dur_s": 2.64,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0062",
+        "CON-0109",
+        "REF-0079"
+      ]
+    },
+    {
+      "shot_id": "MT058",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 151.76,
+      "end_s": 154.41,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0082",
+        "CON-0119",
+        "REF-0098"
+      ]
+    },
+    {
+      "shot_id": "MT059",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 154.41,
+      "end_s": 157.06,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0086",
+        "CON-0129",
+        "REF-0113"
+      ]
+    },
+    {
+      "shot_id": "MT060",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 157.06,
+      "end_s": 159.71,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0088",
+        "CON-0139",
+        "REF-0125"
+      ]
+    },
+    {
+      "shot_id": "MT061",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 159.71,
+      "end_s": 162.35,
+      "dur_s": 2.64,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0108",
+        "CON-0149",
+        "REF-0142"
+      ]
+    },
+    {
+      "shot_id": "MT062",
+      "act": 1,
+      "act_title": "The Bloodline & Hastinapur",
+      "start_s": 162.35,
+      "end_s": 165.0,
+      "dur_s": 2.65,
+      "beat": "SM_HST_* 80+ modular palace kit, Bhishma's vow, Kuru princes, gold-key/blue-shadow royal lighting",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0156",
+        "CON-0159",
+        "REF-0173"
+      ]
+    },
+    {
+      "shot_id": "MT063",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 165.0,
+      "end_s": 167.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT014",
+        "CON-0140",
+        "REF-0176"
+      ]
+    },
+    {
+      "shot_id": "MT064",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 167.5,
+      "end_s": 170.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT044",
+        "CON-0150",
+        "REF-0200"
+      ]
+    },
+    {
+      "shot_id": "MT065",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 170.0,
+      "end_s": 172.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT054",
+        "CON-0160",
+        "REF-0213"
+      ]
+    },
+    {
+      "shot_id": "MT066",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 172.5,
+      "end_s": 175.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT084",
+        "CON-0170",
+        "REF-0231"
+      ]
+    },
+    {
+      "shot_id": "MT067",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 175.0,
+      "end_s": 177.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT094",
+        "CON-0180",
+        "REF-0242"
+      ]
+    },
+    {
+      "shot_id": "MT068",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 177.5,
+      "end_s": 180.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT104",
+        "CON-0190",
+        "REF-0259"
+      ]
+    },
+    {
+      "shot_id": "MT069",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 180.0,
+      "end_s": 182.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT112",
+        "CON-0200",
+        "REF-0299"
+      ]
+    },
+    {
+      "shot_id": "MT070",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 182.5,
+      "end_s": 185.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT124",
+        "CON-0210",
+        "REF-0309"
+      ]
+    },
+    {
+      "shot_id": "MT071",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 185.0,
+      "end_s": 187.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0021",
+        "CON-0220",
+        "REF-0319"
+      ]
+    },
+    {
+      "shot_id": "MT072",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 187.5,
+      "end_s": 190.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0027",
+        "CON-0230",
+        "REF-0329"
+      ]
+    },
+    {
+      "shot_id": "MT073",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 190.0,
+      "end_s": 192.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0053",
+        "CON-0240",
+        "REF-0339"
+      ]
+    },
+    {
+      "shot_id": "MT074",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 192.5,
+      "end_s": 195.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0113",
+        "CON-0250",
+        "REF-0349"
+      ]
+    },
+    {
+      "shot_id": "MT075",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 195.0,
+      "end_s": 197.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0167",
+        "CON-0260",
+        "REF-0365"
+      ]
+    },
+    {
+      "shot_id": "MT076",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 197.5,
+      "end_s": 200.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0173",
+        "CON-0270",
+        "REF-0375"
+      ]
+    },
+    {
+      "shot_id": "MT077",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 200.0,
+      "end_s": 202.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0203",
+        "CON-0280",
+        "REF-0385"
+      ]
+    },
+    {
+      "shot_id": "MT078",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 202.5,
+      "end_s": 205.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0243",
+        "CON-0290",
+        "_agent1"
+      ]
+    },
+    {
+      "shot_id": "MT079",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 205.0,
+      "end_s": 207.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0262",
+        "CON-0300",
+        "MISSING_SPEC_01"
+      ]
+    },
+    {
+      "shot_id": "MT080",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 207.5,
+      "end_s": 210.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0301",
+        "CON-0310",
+        "MISSING_SPEC_11"
+      ]
+    },
+    {
+      "shot_id": "MT081",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 210.0,
+      "end_s": 212.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0311",
+        "CON-0320",
+        "MISSING_SPEC_21"
+      ]
+    },
+    {
+      "shot_id": "MT082",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 212.5,
+      "end_s": 215.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0333",
+        "CON-0330",
+        "MISSING_SPEC_31"
+      ]
+    },
+    {
+      "shot_id": "MT083",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 215.0,
+      "end_s": 217.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0341",
+        "CON-0340",
+        "MISSING_SPEC_41"
+      ]
+    },
+    {
+      "shot_id": "MT084",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 217.5,
+      "end_s": 220.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0354",
+        "CON-0350",
+        "MISSING_SPEC_51"
+      ]
+    },
+    {
+      "shot_id": "MT085",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 220.0,
+      "end_s": 222.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0363",
+        "CON-0360",
+        "MISSING_SPEC_61"
+      ]
+    },
+    {
+      "shot_id": "MT086",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 222.5,
+      "end_s": 225.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0010",
+        "CON-0370"
+      ]
+    },
+    {
+      "shot_id": "MT087",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 225.0,
+      "end_s": 227.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0020",
+        "CON-0380"
+      ]
+    },
+    {
+      "shot_id": "MT088",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 227.5,
+      "end_s": 230.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0030",
+        "CON-0390"
+      ]
+    },
+    {
+      "shot_id": "MT089",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 230.0,
+      "end_s": 232.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0040",
+        "REF-0008"
+      ]
+    },
+    {
+      "shot_id": "MT090",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 232.5,
+      "end_s": 235.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0050",
+        "REF-0018"
+      ]
+    },
+    {
+      "shot_id": "MT091",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 235.0,
+      "end_s": 237.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0060",
+        "REF-0028"
+      ]
+    },
+    {
+      "shot_id": "MT092",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 237.5,
+      "end_s": 240.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0070",
+        "REF-0043"
+      ]
+    },
+    {
+      "shot_id": "MT093",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 240.0,
+      "end_s": 242.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0080",
+        "REF-0065"
+      ]
+    },
+    {
+      "shot_id": "MT094",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 242.5,
+      "end_s": 245.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0090",
+        "REF-0080"
+      ]
+    },
+    {
+      "shot_id": "MT095",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 245.0,
+      "end_s": 247.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0100",
+        "REF-0099"
+      ]
+    },
+    {
+      "shot_id": "MT096",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 247.5,
+      "end_s": 250.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0110",
+        "REF-0114"
+      ]
+    },
+    {
+      "shot_id": "MT097",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 250.0,
+      "end_s": 252.5,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0120",
+        "REF-0129"
+      ]
+    },
+    {
+      "shot_id": "MT098",
+      "act": 2,
+      "act_title": "Indraprastha & The Maya Sabha",
+      "start_s": 252.5,
+      "end_s": 255.0,
+      "dur_s": 2.5,
+      "beat": "Reflective illusion hall, Draupadi, Yudhishthira, Bhima, Duryodhana, Shakuni",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0130",
+        "REF-0143"
+      ]
+    },
+    {
+      "shot_id": "MT099",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 255.0,
+      "end_s": 257.37,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT015",
+        "CON-0051",
+        "REF-0044"
+      ]
+    },
+    {
+      "shot_id": "MT100",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 257.37,
+      "end_s": 259.74,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT025",
+        "CON-0061",
+        "REF-0066"
+      ]
+    },
+    {
+      "shot_id": "MT101",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 259.74,
+      "end_s": 262.11,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT030",
+        "CON-0071",
+        "REF-0082"
+      ]
+    },
+    {
+      "shot_id": "MT102",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 262.11,
+      "end_s": 264.47,
+      "dur_s": 2.36,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT040",
+        "CON-0081",
+        "REF-0100"
+      ]
+    },
+    {
+      "shot_id": "MT103",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 264.47,
+      "end_s": 266.84,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT055",
+        "CON-0091",
+        "REF-0116"
+      ]
+    },
+    {
+      "shot_id": "MT104",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 266.84,
+      "end_s": 269.21,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT056",
+        "CON-0101",
+        "REF-0130"
+      ]
+    },
+    {
+      "shot_id": "MT105",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 269.21,
+      "end_s": 271.58,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT065",
+        "CON-0111",
+        "REF-0146"
+      ]
+    },
+    {
+      "shot_id": "MT106",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 271.58,
+      "end_s": 273.95,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT096",
+        "CON-0121",
+        "REF-0178"
+      ]
+    },
+    {
+      "shot_id": "MT107",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 273.95,
+      "end_s": 276.32,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT098",
+        "CON-0131",
+        "REF-0201"
+      ]
+    },
+    {
+      "shot_id": "MT108",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 276.32,
+      "end_s": 278.68,
+      "dur_s": 2.36,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT105",
+        "CON-0141",
+        "REF-0216"
+      ]
+    },
+    {
+      "shot_id": "MT109",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 278.68,
+      "end_s": 281.05,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT119",
+        "CON-0151",
+        "REF-0232"
+      ]
+    },
+    {
+      "shot_id": "MT110",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 281.05,
+      "end_s": 283.42,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT125",
+        "CON-0161",
+        "REF-0244"
+      ]
+    },
+    {
+      "shot_id": "MT111",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 283.42,
+      "end_s": 285.79,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT145",
+        "CON-0171",
+        "REF-0260"
+      ]
+    },
+    {
+      "shot_id": "MT112",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 285.79,
+      "end_s": 288.16,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0004",
+        "CON-0181",
+        "REF-0300"
+      ]
+    },
+    {
+      "shot_id": "MT113",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 288.16,
+      "end_s": 290.53,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0054",
+        "CON-0191",
+        "REF-0310"
+      ]
+    },
+    {
+      "shot_id": "MT114",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 290.53,
+      "end_s": 292.89,
+      "dur_s": 2.36,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0061",
+        "CON-0201",
+        "REF-0320"
+      ]
+    },
+    {
+      "shot_id": "MT115",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 292.89,
+      "end_s": 295.26,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0130",
+        "CON-0211",
+        "REF-0330"
+      ]
+    },
+    {
+      "shot_id": "MT116",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 295.26,
+      "end_s": 297.63,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0213",
+        "CON-0221",
+        "REF-0340"
+      ]
+    },
+    {
+      "shot_id": "MT117",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 297.63,
+      "end_s": 300.0,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0215",
+        "CON-0231",
+        "REF-0350"
+      ]
+    },
+    {
+      "shot_id": "MT118",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 300.0,
+      "end_s": 302.37,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0230",
+        "CON-0241",
+        "REF-0366"
+      ]
+    },
+    {
+      "shot_id": "MT119",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 302.37,
+      "end_s": 304.74,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0234",
+        "CON-0251",
+        "REF-0376"
+      ]
+    },
+    {
+      "shot_id": "MT120",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 304.74,
+      "end_s": 307.11,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0241",
+        "CON-0261",
+        "REF-0386"
+      ]
+    },
+    {
+      "shot_id": "MT121",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 307.11,
+      "end_s": 309.47,
+      "dur_s": 2.36,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0274",
+        "CON-0271",
+        "_agent2"
+      ]
+    },
+    {
+      "shot_id": "MT122",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 309.47,
+      "end_s": 311.84,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0285",
+        "CON-0281",
+        "MISSING_SPEC_02"
+      ]
+    },
+    {
+      "shot_id": "MT123",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 311.84,
+      "end_s": 314.21,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0286",
+        "CON-0291",
+        "MISSING_SPEC_12"
+      ]
+    },
+    {
+      "shot_id": "MT124",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 314.21,
+      "end_s": 316.58,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0308",
+        "CON-0301",
+        "MISSING_SPEC_22"
+      ]
+    },
+    {
+      "shot_id": "MT125",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 316.58,
+      "end_s": 318.95,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0321",
+        "CON-0311",
+        "MISSING_SPEC_32"
+      ]
+    },
+    {
+      "shot_id": "MT126",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 318.95,
+      "end_s": 321.32,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0337",
+        "CON-0321",
+        "MISSING_SPEC_42"
+      ]
+    },
+    {
+      "shot_id": "MT127",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 321.32,
+      "end_s": 323.68,
+      "dur_s": 2.36,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0344",
+        "CON-0331",
+        "MISSING_SPEC_52"
+      ]
+    },
+    {
+      "shot_id": "MT128",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 323.68,
+      "end_s": 326.05,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0353",
+        "CON-0341",
+        "MISSING_SPEC_62"
+      ]
+    },
+    {
+      "shot_id": "MT129",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 326.05,
+      "end_s": 328.42,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0379",
+        "CON-0351"
+      ]
+    },
+    {
+      "shot_id": "MT130",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 328.42,
+      "end_s": 330.79,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0384",
+        "CON-0361"
+      ]
+    },
+    {
+      "shot_id": "MT131",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 330.79,
+      "end_s": 333.16,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0389",
+        "CON-0371"
+      ]
+    },
+    {
+      "shot_id": "MT132",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 333.16,
+      "end_s": 335.53,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0001",
+        "CON-0381"
+      ]
+    },
+    {
+      "shot_id": "MT133",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 335.53,
+      "end_s": 337.89,
+      "dur_s": 2.36,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0011",
+        "CON-0391"
+      ]
+    },
+    {
+      "shot_id": "MT134",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 337.89,
+      "end_s": 340.26,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0021",
+        "REF-0009"
+      ]
+    },
+    {
+      "shot_id": "MT135",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 340.26,
+      "end_s": 342.63,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0031",
+        "REF-0019"
+      ]
+    },
+    {
+      "shot_id": "MT136",
+      "act": 3,
+      "act_title": "The Game of Dice & The Oath",
+      "start_s": 342.63,
+      "end_s": 345.0,
+      "dur_s": 2.37,
+      "beat": "Live UE 5.9 MetaHuman RigLogic close-ups, dice table, color drain, Draupadi's vow",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0041",
+        "REF-0029"
+      ]
+    },
+    {
+      "shot_id": "MT137",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 345.0,
+      "end_s": 347.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT006",
+        "CON-0155",
+        "CON-0062",
+        "CON-0362",
+        "MISSING_SPEC_03"
+      ]
+    },
+    {
+      "shot_id": "MT138",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 347.5,
+      "end_s": 350.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT016",
+        "CON-0169",
+        "CON-0072",
+        "CON-0372",
+        "MISSING_SPEC_13"
+      ]
+    },
+    {
+      "shot_id": "MT139",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 350.0,
+      "end_s": 352.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT027",
+        "CON-0171",
+        "CON-0082",
+        "CON-0382",
+        "MISSING_SPEC_23"
+      ]
+    },
+    {
+      "shot_id": "MT140",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 352.5,
+      "end_s": 355.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT036",
+        "CON-0185",
+        "CON-0092",
+        "CON-0392",
+        "MISSING_SPEC_33"
+      ]
+    },
+    {
+      "shot_id": "MT141",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 355.0,
+      "end_s": 357.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT039",
+        "CON-0195",
+        "CON-0102",
+        "REF-0010",
+        "MISSING_SPEC_43"
+      ]
+    },
+    {
+      "shot_id": "MT142",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 357.5,
+      "end_s": 360.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT046",
+        "CON-0201",
+        "CON-0112",
+        "REF-0020",
+        "MISSING_SPEC_53"
+      ]
+    },
+    {
+      "shot_id": "MT143",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 360.0,
+      "end_s": 362.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT050",
+        "CON-0205",
+        "CON-0122",
+        "REF-0030",
+        "MISSING_SPEC_63"
+      ]
+    },
+    {
+      "shot_id": "MT144",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 362.5,
+      "end_s": 365.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT081",
+        "CON-0225",
+        "CON-0132",
+        "REF-0046"
+      ]
+    },
+    {
+      "shot_id": "MT145",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 365.0,
+      "end_s": 367.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT083",
+        "CON-0229",
+        "CON-0142",
+        "REF-0068"
+      ]
+    },
+    {
+      "shot_id": "MT146",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 367.5,
+      "end_s": 370.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT116",
+        "CON-0232",
+        "CON-0152",
+        "REF-0083"
+      ]
+    },
+    {
+      "shot_id": "MT147",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 370.0,
+      "end_s": 372.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT130",
+        "CON-0256",
+        "CON-0162",
+        "REF-0101"
+      ]
+    },
+    {
+      "shot_id": "MT148",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 372.5,
+      "end_s": 375.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT136",
+        "CON-0294",
+        "CON-0172",
+        "REF-0117"
+      ]
+    },
+    {
+      "shot_id": "MT149",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 375.0,
+      "end_s": 377.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT146",
+        "CON-0295",
+        "CON-0182",
+        "REF-0131"
+      ]
+    },
+    {
+      "shot_id": "MT150",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 377.5,
+      "end_s": 380.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0018",
+        "CON-0307",
+        "CON-0192",
+        "REF-0147"
+      ]
+    },
+    {
+      "shot_id": "MT151",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 380.0,
+      "end_s": 382.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0038",
+        "CON-0314",
+        "CON-0202",
+        "REF-0180"
+      ]
+    },
+    {
+      "shot_id": "MT152",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 382.5,
+      "end_s": 385.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0040",
+        "CON-0322",
+        "CON-0212",
+        "REF-0202"
+      ]
+    },
+    {
+      "shot_id": "MT153",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 385.0,
+      "end_s": 387.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0042",
+        "CON-0331",
+        "CON-0222",
+        "REF-0218"
+      ]
+    },
+    {
+      "shot_id": "MT154",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 387.5,
+      "end_s": 390.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0045",
+        "CON-0335",
+        "CON-0232",
+        "REF-0233"
+      ]
+    },
+    {
+      "shot_id": "MT155",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 390.0,
+      "end_s": 392.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0058",
+        "CON-0338",
+        "CON-0242",
+        "REF-0246"
+      ]
+    },
+    {
+      "shot_id": "MT156",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 392.5,
+      "end_s": 395.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0059",
+        "CON-0345",
+        "CON-0252",
+        "REF-0262"
+      ]
+    },
+    {
+      "shot_id": "MT157",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 395.0,
+      "end_s": 397.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0060",
+        "CON-0355",
+        "CON-0262",
+        "REF-0301"
+      ]
+    },
+    {
+      "shot_id": "MT158",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 397.5,
+      "end_s": 400.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0066",
+        "CON-0357",
+        "CON-0272",
+        "REF-0311"
+      ]
+    },
+    {
+      "shot_id": "MT159",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 400.0,
+      "end_s": 402.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0067",
+        "CON-0367",
+        "CON-0282",
+        "REF-0321"
+      ]
+    },
+    {
+      "shot_id": "MT160",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 402.5,
+      "end_s": 405.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0075",
+        "CON-0383",
+        "CON-0292",
+        "REF-0331"
+      ]
+    },
+    {
+      "shot_id": "MT161",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 405.0,
+      "end_s": 407.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0085",
+        "CON-0002",
+        "CON-0302",
+        "REF-0341"
+      ]
+    },
+    {
+      "shot_id": "MT162",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 407.5,
+      "end_s": 410.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0118",
+        "CON-0012",
+        "CON-0312",
+        "REF-0351"
+      ]
+    },
+    {
+      "shot_id": "MT163",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 410.0,
+      "end_s": 412.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0119",
+        "CON-0022",
+        "CON-0322",
+        "REF-0367"
+      ]
+    },
+    {
+      "shot_id": "MT164",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 412.5,
+      "end_s": 415.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0120",
+        "CON-0032",
+        "CON-0332",
+        "REF-0377"
+      ]
+    },
+    {
+      "shot_id": "MT165",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 415.0,
+      "end_s": 417.5,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0128",
+        "CON-0042",
+        "CON-0342",
+        "REF-0387"
+      ]
+    },
+    {
+      "shot_id": "MT166",
+      "act": 4,
+      "act_title": "Exile, Forest & Penance",
+      "start_s": 417.5,
+      "end_s": 420.0,
+      "dur_s": 2.5,
+      "beat": "hermitage_set.blend, Megascans forest, Pashupatastra penance, Bhima vs Rakshasa, Quaternius animals",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0134",
+        "CON-0052",
+        "CON-0352",
+        "_agent3"
+      ]
+    },
+    {
+      "shot_id": "MT167",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 420.0,
+      "end_s": 422.65,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT003",
+        "CON-0026",
+        "CON-0180",
+        "CON-0352",
+        "CON-0273",
+        "REF-0352"
+      ]
+    },
+    {
+      "shot_id": "MT168",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 422.65,
+      "end_s": 425.29,
+      "dur_s": 2.64,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT007",
+        "CON-0028",
+        "CON-0182",
+        "CON-0361",
+        "CON-0283",
+        "REF-0368"
+      ]
+    },
+    {
+      "shot_id": "MT169",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 425.29,
+      "end_s": 427.94,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT017",
+        "CON-0032",
+        "CON-0184",
+        "CON-0366",
+        "CON-0293",
+        "REF-0378"
+      ]
+    },
+    {
+      "shot_id": "MT170",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 427.94,
+      "end_s": 430.59,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT028",
+        "CON-0035",
+        "CON-0186",
+        "CON-0374",
+        "CON-0303",
+        "REF-0388"
+      ]
+    },
+    {
+      "shot_id": "MT171",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 430.59,
+      "end_s": 433.24,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT029",
+        "CON-0036",
+        "CON-0196",
+        "CON-0376",
+        "CON-0313",
+        "_agent4"
+      ]
+    },
+    {
+      "shot_id": "MT172",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 433.24,
+      "end_s": 435.88,
+      "dur_s": 2.64,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT033",
+        "CON-0039",
+        "CON-0202",
+        "CON-0382",
+        "CON-0323",
+        "MISSING_SPEC_04"
+      ]
+    },
+    {
+      "shot_id": "MT173",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 435.88,
+      "end_s": 438.53,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT037",
+        "CON-0041",
+        "CON-0206",
+        "CON-0390",
+        "CON-0333",
+        "MISSING_SPEC_14"
+      ]
+    },
+    {
+      "shot_id": "MT174",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 438.53,
+      "end_s": 441.18,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT045",
+        "CON-0043",
+        "CON-0214",
+        "CON-0003",
+        "CON-0343",
+        "MISSING_SPEC_24"
+      ]
+    },
+    {
+      "shot_id": "MT175",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 441.18,
+      "end_s": 443.82,
+      "dur_s": 2.64,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT047",
+        "CON-0047",
+        "CON-0224",
+        "CON-0013",
+        "CON-0353",
+        "MISSING_SPEC_34"
+      ]
+    },
+    {
+      "shot_id": "MT176",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 443.82,
+      "end_s": 446.47,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT067",
+        "CON-0057",
+        "CON-0226",
+        "CON-0023",
+        "CON-0363",
+        "MISSING_SPEC_44"
+      ]
+    },
+    {
+      "shot_id": "MT177",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 446.47,
+      "end_s": 449.12,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT069",
+        "CON-0065",
+        "CON-0233",
+        "CON-0033",
+        "CON-0373",
+        "MISSING_SPEC_54"
+      ]
+    },
+    {
+      "shot_id": "MT178",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 449.12,
+      "end_s": 451.76,
+      "dur_s": 2.64,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT074",
+        "CON-0076",
+        "CON-0236",
+        "CON-0043",
+        "CON-0383"
+      ]
+    },
+    {
+      "shot_id": "MT179",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 451.76,
+      "end_s": 454.41,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT077",
+        "CON-0077",
+        "CON-0239",
+        "CON-0053",
+        "REF-0001"
+      ]
+    },
+    {
+      "shot_id": "MT180",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 454.41,
+      "end_s": 457.06,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT087",
+        "CON-0078",
+        "CON-0251",
+        "CON-0063",
+        "REF-0011"
+      ]
+    },
+    {
+      "shot_id": "MT181",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 457.06,
+      "end_s": 459.71,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT097",
+        "CON-0083",
+        "CON-0255",
+        "CON-0073",
+        "REF-0021"
+      ]
+    },
+    {
+      "shot_id": "MT182",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 459.71,
+      "end_s": 462.35,
+      "dur_s": 2.64,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT107",
+        "CON-0089",
+        "CON-0257",
+        "CON-0083",
+        "REF-0031"
+      ]
+    },
+    {
+      "shot_id": "MT183",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 462.35,
+      "end_s": 465.0,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT109",
+        "CON-0092",
+        "CON-0261",
+        "CON-0093",
+        "REF-0049"
+      ]
+    },
+    {
+      "shot_id": "MT184",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 465.0,
+      "end_s": 467.65,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT115",
+        "CON-0102",
+        "CON-0264",
+        "CON-0103",
+        "REF-0069"
+      ]
+    },
+    {
+      "shot_id": "MT185",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 467.65,
+      "end_s": 470.29,
+      "dur_s": 2.64,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT120",
+        "CON-0106",
+        "CON-0268",
+        "CON-0113",
+        "REF-0085"
+      ]
+    },
+    {
+      "shot_id": "MT186",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 470.29,
+      "end_s": 472.94,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT126",
+        "CON-0129",
+        "CON-0279",
+        "CON-0123",
+        "REF-0102"
+      ]
+    },
+    {
+      "shot_id": "MT187",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 472.94,
+      "end_s": 475.59,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT134",
+        "CON-0135",
+        "CON-0283",
+        "CON-0133",
+        "REF-0118"
+      ]
+    },
+    {
+      "shot_id": "MT188",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 475.59,
+      "end_s": 478.24,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT135",
+        "CON-0137",
+        "CON-0287",
+        "CON-0143",
+        "REF-0132"
+      ]
+    },
+    {
+      "shot_id": "MT189",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 478.24,
+      "end_s": 480.88,
+      "dur_s": 2.64,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT137",
+        "CON-0141",
+        "CON-0290",
+        "CON-0153",
+        "REF-0148"
+      ]
+    },
+    {
+      "shot_id": "MT190",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 480.88,
+      "end_s": 483.53,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT142",
+        "CON-0144",
+        "CON-0291",
+        "CON-0163",
+        "REF-0182"
+      ]
+    },
+    {
+      "shot_id": "MT191",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 483.53,
+      "end_s": 486.18,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT144",
+        "CON-0145",
+        "CON-0300",
+        "CON-0173",
+        "REF-0203"
+      ]
+    },
+    {
+      "shot_id": "MT192",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 486.18,
+      "end_s": 488.82,
+      "dur_s": 2.64,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT147",
+        "CON-0146",
+        "CON-0316",
+        "CON-0183",
+        "REF-0221"
+      ]
+    },
+    {
+      "shot_id": "MT193",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 488.82,
+      "end_s": 491.47,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "YT151",
+        "CON-0147",
+        "CON-0323",
+        "CON-0193",
+        "REF-0235"
+      ]
+    },
+    {
+      "shot_id": "MT194",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 491.47,
+      "end_s": 494.12,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "CON-0002",
+        "CON-0150",
+        "CON-0325",
+        "CON-0203",
+        "REF-0247"
+      ]
+    },
+    {
+      "shot_id": "MT195",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 494.12,
+      "end_s": 496.76,
+      "dur_s": 2.64,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "CON-0003",
+        "CON-0151",
+        "CON-0334",
+        "CON-0213",
+        "REF-0264"
+      ]
+    },
+    {
+      "shot_id": "MT196",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 496.76,
+      "end_s": 499.41,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "CON-0005",
+        "CON-0153",
+        "CON-0342",
+        "CON-0223",
+        "REF-0302"
+      ]
+    },
+    {
+      "shot_id": "MT197",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 499.41,
+      "end_s": 502.06,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "CON-0006",
+        "CON-0154",
+        "CON-0343",
+        "CON-0233",
+        "REF-0312"
+      ]
+    },
+    {
+      "shot_id": "MT198",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 502.06,
+      "end_s": 504.71,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "CON-0007",
+        "CON-0165",
+        "CON-0346",
+        "CON-0243",
+        "REF-0322"
+      ]
+    },
+    {
+      "shot_id": "MT199",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 504.71,
+      "end_s": 507.35,
+      "dur_s": 2.64,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "CON-0016",
+        "CON-0168",
+        "CON-0347",
+        "CON-0253",
+        "REF-0332"
+      ]
+    },
+    {
+      "shot_id": "MT200",
+      "act": 5,
+      "act_title": "The Peace Mission & Vishvarupa",
+      "start_s": 507.35,
+      "end_s": 510.0,
+      "dur_s": 2.65,
+      "beat": "SK_MHI_Krishna close-up speech, colossal Vishvarupa cosmic reveal, negative-flash impact cuts",
+      "hero_rig": "SK_MHI_Krishna",
+      "mapped_items": [
+        "CON-0019",
+        "CON-0175",
+        "CON-0351",
+        "CON-0263",
+        "REF-0342"
+      ]
+    },
+    {
+      "shot_id": "MT201",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 510.0,
+      "end_s": 512.62,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT008",
+        "CON-0327",
+        "CON-0344"
+      ]
+    },
+    {
+      "shot_id": "MT202",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 512.62,
+      "end_s": 515.25,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT013",
+        "CON-0329",
+        "CON-0354"
+      ]
+    },
+    {
+      "shot_id": "MT203",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 515.25,
+      "end_s": 517.88,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT018",
+        "CON-0356",
+        "CON-0364"
+      ]
+    },
+    {
+      "shot_id": "MT204",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 517.88,
+      "end_s": 520.5,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT024",
+        "CON-0364",
+        "CON-0374"
+      ]
+    },
+    {
+      "shot_id": "MT205",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 520.5,
+      "end_s": 523.12,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT042",
+        "CON-0387",
+        "CON-0384"
+      ]
+    },
+    {
+      "shot_id": "MT206",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 523.12,
+      "end_s": 525.75,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT048",
+        "CON-0391",
+        "REF-0002"
+      ]
+    },
+    {
+      "shot_id": "MT207",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 525.75,
+      "end_s": 528.38,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT053",
+        "CON-0004",
+        "REF-0012"
+      ]
+    },
+    {
+      "shot_id": "MT208",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 528.38,
+      "end_s": 531.0,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT058",
+        "CON-0014",
+        "REF-0022"
+      ]
+    },
+    {
+      "shot_id": "MT209",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 531.0,
+      "end_s": 533.62,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT061",
+        "CON-0024",
+        "REF-0032"
+      ]
+    },
+    {
+      "shot_id": "MT210",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 533.62,
+      "end_s": 536.25,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT078",
+        "CON-0034",
+        "REF-0050"
+      ]
+    },
+    {
+      "shot_id": "MT211",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 536.25,
+      "end_s": 538.88,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT086",
+        "CON-0044",
+        "REF-0072"
+      ]
+    },
+    {
+      "shot_id": "MT212",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 538.88,
+      "end_s": 541.5,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT088",
+        "CON-0054",
+        "REF-0086"
+      ]
+    },
+    {
+      "shot_id": "MT213",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 541.5,
+      "end_s": 544.12,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT108",
+        "CON-0064",
+        "REF-0103"
+      ]
+    },
+    {
+      "shot_id": "MT214",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 544.12,
+      "end_s": 546.75,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT118",
+        "CON-0074",
+        "REF-0119"
+      ]
+    },
+    {
+      "shot_id": "MT215",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 546.75,
+      "end_s": 549.38,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT128",
+        "CON-0084",
+        "REF-0133"
+      ]
+    },
+    {
+      "shot_id": "MT216",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 549.38,
+      "end_s": 552.0,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT148",
+        "CON-0094",
+        "REF-0149"
+      ]
+    },
+    {
+      "shot_id": "MT217",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 552.0,
+      "end_s": 554.62,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "YT149",
+        "CON-0104",
+        "REF-0183"
+      ]
+    },
+    {
+      "shot_id": "MT218",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 554.62,
+      "end_s": 557.25,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0009",
+        "CON-0114",
+        "REF-0206"
+      ]
+    },
+    {
+      "shot_id": "MT219",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 557.25,
+      "end_s": 559.88,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0030",
+        "CON-0124",
+        "REF-0222"
+      ]
+    },
+    {
+      "shot_id": "MT220",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 559.88,
+      "end_s": 562.5,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0033",
+        "CON-0134",
+        "REF-0236"
+      ]
+    },
+    {
+      "shot_id": "MT221",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 562.5,
+      "end_s": 565.12,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0063",
+        "CON-0144",
+        "REF-0251"
+      ]
+    },
+    {
+      "shot_id": "MT222",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 565.12,
+      "end_s": 567.75,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0071",
+        "CON-0154",
+        "REF-0268"
+      ]
+    },
+    {
+      "shot_id": "MT223",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 567.75,
+      "end_s": 570.38,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0115",
+        "CON-0164",
+        "REF-0303"
+      ]
+    },
+    {
+      "shot_id": "MT224",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 570.38,
+      "end_s": 573.0,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0125",
+        "CON-0174",
+        "REF-0313"
+      ]
+    },
+    {
+      "shot_id": "MT225",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 573.0,
+      "end_s": 575.62,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0127",
+        "CON-0184",
+        "REF-0323"
+      ]
+    },
+    {
+      "shot_id": "MT226",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 575.62,
+      "end_s": 578.25,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0177",
+        "CON-0194",
+        "REF-0333"
+      ]
+    },
+    {
+      "shot_id": "MT227",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 578.25,
+      "end_s": 580.88,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0183",
+        "CON-0204",
+        "REF-0343"
+      ]
+    },
+    {
+      "shot_id": "MT228",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 580.88,
+      "end_s": 583.5,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0190",
+        "CON-0214",
+        "REF-0353"
+      ]
+    },
+    {
+      "shot_id": "MT229",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 583.5,
+      "end_s": 586.12,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0197",
+        "CON-0224",
+        "REF-0369"
+      ]
+    },
+    {
+      "shot_id": "MT230",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 586.12,
+      "end_s": 588.75,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0218",
+        "CON-0234",
+        "REF-0379"
+      ]
+    },
+    {
+      "shot_id": "MT231",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 588.75,
+      "end_s": 591.38,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0237",
+        "CON-0244",
+        "REF-0389"
+      ]
+    },
+    {
+      "shot_id": "MT232",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 591.38,
+      "end_s": 594.0,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0238",
+        "CON-0254",
+        "_agent5"
+      ]
+    },
+    {
+      "shot_id": "MT233",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 594.0,
+      "end_s": 596.62,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0246",
+        "CON-0264",
+        "MISSING_SPEC_05"
+      ]
+    },
+    {
+      "shot_id": "MT234",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 596.62,
+      "end_s": 599.25,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0258",
+        "CON-0274",
+        "MISSING_SPEC_15"
+      ]
+    },
+    {
+      "shot_id": "MT235",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 599.25,
+      "end_s": 601.88,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0263",
+        "CON-0284",
+        "MISSING_SPEC_25"
+      ]
+    },
+    {
+      "shot_id": "MT236",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 601.88,
+      "end_s": 604.5,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0266",
+        "CON-0294",
+        "MISSING_SPEC_35"
+      ]
+    },
+    {
+      "shot_id": "MT237",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 604.5,
+      "end_s": 607.12,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0272",
+        "CON-0304",
+        "MISSING_SPEC_45"
+      ]
+    },
+    {
+      "shot_id": "MT238",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 607.12,
+      "end_s": 609.75,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0278",
+        "CON-0314",
+        "MISSING_SPEC_55"
+      ]
+    },
+    {
+      "shot_id": "MT239",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 609.75,
+      "end_s": 612.38,
+      "dur_s": 2.63,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0289",
+        "CON-0324"
+      ]
+    },
+    {
+      "shot_id": "MT240",
+      "act": 6,
+      "act_title": "The Bhagavad Gita on the Battlefield",
+      "start_s": 612.38,
+      "end_s": 615.0,
+      "dur_s": 2.62,
+      "beat": "KRK_ArjunaRatha + SK_MHI_Krishna & SK_MHI_Arjuna live talking dialogue (Audio2Face-3D-v3.0)",
+      "hero_rig": "SK_MHI_Krishna + SK_MHI_Arjuna",
+      "mapped_items": [
+        "CON-0320",
+        "CON-0334"
+      ]
+    },
+    {
+      "shot_id": "MT241",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 615.0,
+      "end_s": 617.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT004",
+        "CON-0139",
+        "CON-0302",
+        "CON-0315"
+      ]
+    },
+    {
+      "shot_id": "MT242",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 617.5,
+      "end_s": 620.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT009",
+        "CON-0140",
+        "CON-0305",
+        "CON-0325"
+      ]
+    },
+    {
+      "shot_id": "MT243",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 620.0,
+      "end_s": 622.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT010",
+        "CON-0142",
+        "CON-0313",
+        "CON-0335"
+      ]
+    },
+    {
+      "shot_id": "MT244",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 622.5,
+      "end_s": 625.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT035",
+        "CON-0148",
+        "CON-0318",
+        "CON-0345"
+      ]
+    },
+    {
+      "shot_id": "MT245",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 625.0,
+      "end_s": 627.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT049",
+        "CON-0149",
+        "CON-0328",
+        "CON-0355"
+      ]
+    },
+    {
+      "shot_id": "MT246",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 627.5,
+      "end_s": 630.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT051",
+        "CON-0152",
+        "CON-0332",
+        "CON-0365"
+      ]
+    },
+    {
+      "shot_id": "MT247",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 630.0,
+      "end_s": 632.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT052",
+        "CON-0159",
+        "CON-0336",
+        "CON-0375"
+      ]
+    },
+    {
+      "shot_id": "MT248",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 632.5,
+      "end_s": 635.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT057",
+        "CON-0160",
+        "CON-0349",
+        "CON-0385"
+      ]
+    },
+    {
+      "shot_id": "MT249",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 635.0,
+      "end_s": 637.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT059",
+        "CON-0161",
+        "CON-0350",
+        "REF-0003"
+      ]
+    },
+    {
+      "shot_id": "MT250",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 637.5,
+      "end_s": 640.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT062",
+        "CON-0162",
+        "CON-0360",
+        "REF-0013"
+      ]
+    },
+    {
+      "shot_id": "MT251",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 640.0,
+      "end_s": 642.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT070",
+        "CON-0164",
+        "CON-0371",
+        "REF-0023"
+      ]
+    },
+    {
+      "shot_id": "MT252",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 642.5,
+      "end_s": 645.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT072",
+        "CON-0166",
+        "CON-0373",
+        "REF-0034"
+      ]
+    },
+    {
+      "shot_id": "MT253",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 645.0,
+      "end_s": 647.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT082",
+        "CON-0170",
+        "CON-0375",
+        "REF-0054"
+      ]
+    },
+    {
+      "shot_id": "MT254",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 647.5,
+      "end_s": 650.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT093",
+        "CON-0178",
+        "CON-0378",
+        "REF-0074"
+      ]
+    },
+    {
+      "shot_id": "MT255",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 650.0,
+      "end_s": 652.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT099",
+        "CON-0179",
+        "CON-0380",
+        "REF-0088"
+      ]
+    },
+    {
+      "shot_id": "MT256",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 652.5,
+      "end_s": 655.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT101",
+        "CON-0181",
+        "CON-0381",
+        "REF-0104"
+      ]
+    },
+    {
+      "shot_id": "MT257",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 655.0,
+      "end_s": 657.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT113",
+        "CON-0187",
+        "CON-0385",
+        "REF-0120"
+      ]
+    },
+    {
+      "shot_id": "MT258",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 657.5,
+      "end_s": 660.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT117",
+        "CON-0193",
+        "CON-0005",
+        "REF-0134"
+      ]
+    },
+    {
+      "shot_id": "MT259",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 660.0,
+      "end_s": 662.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT127",
+        "CON-0194",
+        "CON-0015",
+        "REF-0150"
+      ]
+    },
+    {
+      "shot_id": "MT260",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 662.5,
+      "end_s": 665.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT129",
+        "CON-0198",
+        "CON-0025",
+        "REF-0195"
+      ]
+    },
+    {
+      "shot_id": "MT261",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 665.0,
+      "end_s": 667.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT139",
+        "CON-0217",
+        "CON-0035",
+        "REF-0207"
+      ]
+    },
+    {
+      "shot_id": "MT262",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 667.5,
+      "end_s": 670.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0008",
+        "CON-0219",
+        "CON-0045",
+        "REF-0223"
+      ]
+    },
+    {
+      "shot_id": "MT263",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 670.0,
+      "end_s": 672.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0010",
+        "CON-0222",
+        "CON-0055",
+        "REF-0237"
+      ]
+    },
+    {
+      "shot_id": "MT264",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 672.5,
+      "end_s": 675.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0015",
+        "CON-0223",
+        "CON-0065",
+        "REF-0253"
+      ]
+    },
+    {
+      "shot_id": "MT265",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 675.0,
+      "end_s": 677.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0017",
+        "CON-0228",
+        "CON-0075",
+        "REF-0270"
+      ]
+    },
+    {
+      "shot_id": "MT266",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 677.5,
+      "end_s": 680.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0024",
+        "CON-0240",
+        "CON-0085",
+        "REF-0304"
+      ]
+    },
+    {
+      "shot_id": "MT267",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 680.0,
+      "end_s": 682.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0029",
+        "CON-0244",
+        "CON-0095",
+        "REF-0314"
+      ]
+    },
+    {
+      "shot_id": "MT268",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 682.5,
+      "end_s": 685.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0031",
+        "CON-0245",
+        "CON-0105",
+        "REF-0324"
+      ]
+    },
+    {
+      "shot_id": "MT269",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 685.0,
+      "end_s": 687.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0034",
+        "CON-0247",
+        "CON-0115",
+        "REF-0334"
+      ]
+    },
+    {
+      "shot_id": "MT270",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 687.5,
+      "end_s": 690.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0046",
+        "CON-0250",
+        "CON-0125",
+        "REF-0344"
+      ]
+    },
+    {
+      "shot_id": "MT271",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 690.0,
+      "end_s": 692.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0048",
+        "CON-0252",
+        "CON-0135",
+        "REF-0354"
+      ]
+    },
+    {
+      "shot_id": "MT272",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 692.5,
+      "end_s": 695.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0049",
+        "CON-0253",
+        "CON-0145",
+        "REF-0370"
+      ]
+    },
+    {
+      "shot_id": "MT273",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 695.0,
+      "end_s": 697.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0052",
+        "CON-0259",
+        "CON-0155",
+        "REF-0380"
+      ]
+    },
+    {
+      "shot_id": "MT274",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 697.5,
+      "end_s": 700.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0056",
+        "CON-0260",
+        "CON-0165",
+        "REF-0390"
+      ]
+    },
+    {
+      "shot_id": "MT275",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 700.0,
+      "end_s": 702.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0064",
+        "CON-0267",
+        "CON-0175",
+        "_s1"
+      ]
+    },
+    {
+      "shot_id": "MT276",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 702.5,
+      "end_s": 705.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0068",
+        "CON-0269",
+        "CON-0185",
+        "MISSING_SPEC_06"
+      ]
+    },
+    {
+      "shot_id": "MT277",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 705.0,
+      "end_s": 707.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0072",
+        "CON-0270",
+        "CON-0195",
+        "MISSING_SPEC_16"
+      ]
+    },
+    {
+      "shot_id": "MT278",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 707.5,
+      "end_s": 710.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0073",
+        "CON-0273",
+        "CON-0205",
+        "MISSING_SPEC_26"
+      ]
+    },
+    {
+      "shot_id": "MT279",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 710.0,
+      "end_s": 712.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0074",
+        "CON-0275",
+        "CON-0215",
+        "MISSING_SPEC_36"
+      ]
+    },
+    {
+      "shot_id": "MT280",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 712.5,
+      "end_s": 715.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0084",
+        "CON-0276",
+        "CON-0225",
+        "MISSING_SPEC_46"
+      ]
+    },
+    {
+      "shot_id": "MT281",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 715.0,
+      "end_s": 717.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0087",
+        "CON-0277",
+        "CON-0235",
+        "MISSING_SPEC_56"
+      ]
+    },
+    {
+      "shot_id": "MT282",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 717.5,
+      "end_s": 720.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0091",
+        "CON-0281",
+        "CON-0245"
+      ]
+    },
+    {
+      "shot_id": "MT283",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 720.0,
+      "end_s": 722.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0094",
+        "CON-0282",
+        "CON-0255"
+      ]
+    },
+    {
+      "shot_id": "MT284",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 722.5,
+      "end_s": 725.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0097",
+        "CON-0284",
+        "CON-0265"
+      ]
+    },
+    {
+      "shot_id": "MT285",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 725.0,
+      "end_s": 727.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0109",
+        "CON-0288",
+        "CON-0275"
+      ]
+    },
+    {
+      "shot_id": "MT286",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 727.5,
+      "end_s": 730.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0117",
+        "CON-0292",
+        "CON-0285"
+      ]
+    },
+    {
+      "shot_id": "MT287",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 730.0,
+      "end_s": 732.5,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0121",
+        "CON-0293",
+        "CON-0295"
+      ]
+    },
+    {
+      "shot_id": "MT288",
+      "act": 7,
+      "act_title": "The War Unleashed",
+      "start_s": 732.5,
+      "end_s": 735.0,
+      "dur_s": 2.5,
+      "beat": "Yantra war machines, Chakravyuha, GP 2D astra FX on twos, Niagara fire/spells, elephants & chariots",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0136",
+        "CON-0298",
+        "CON-0305"
+      ]
+    },
+    {
+      "shot_id": "MT289",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 735.0,
+      "end_s": 737.08,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "YT020",
+        "CON-0303",
+        "CON-0346"
+      ]
+    },
+    {
+      "shot_id": "MT290",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 737.08,
+      "end_s": 739.17,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "YT026",
+        "CON-0304",
+        "CON-0356"
+      ]
+    },
+    {
+      "shot_id": "MT291",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 739.17,
+      "end_s": 741.25,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "YT060",
+        "CON-0306",
+        "CON-0366"
+      ]
+    },
+    {
+      "shot_id": "MT292",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 741.25,
+      "end_s": 743.33,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "YT080",
+        "CON-0309",
+        "CON-0376"
+      ]
+    },
+    {
+      "shot_id": "MT293",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 743.33,
+      "end_s": 745.42,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "YT085",
+        "CON-0310",
+        "CON-0386"
+      ]
+    },
+    {
+      "shot_id": "MT294",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 745.42,
+      "end_s": 747.5,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "YT090",
+        "CON-0315",
+        "REF-0004"
+      ]
+    },
+    {
+      "shot_id": "MT295",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 747.5,
+      "end_s": 749.58,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "YT110",
+        "CON-0317",
+        "REF-0014"
+      ]
+    },
+    {
+      "shot_id": "MT296",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 749.58,
+      "end_s": 751.67,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "YT140",
+        "CON-0319",
+        "REF-0024"
+      ]
+    },
+    {
+      "shot_id": "MT297",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 751.67,
+      "end_s": 753.75,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "YT150",
+        "CON-0326",
+        "REF-0035"
+      ]
+    },
+    {
+      "shot_id": "MT298",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 753.75,
+      "end_s": 755.83,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0001",
+        "CON-0330",
+        "REF-0057"
+      ]
+    },
+    {
+      "shot_id": "MT299",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 755.83,
+      "end_s": 757.92,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0025",
+        "CON-0348",
+        "REF-0076"
+      ]
+    },
+    {
+      "shot_id": "MT300",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 757.92,
+      "end_s": 760.0,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0069",
+        "CON-0359",
+        "REF-0090"
+      ]
+    },
+    {
+      "shot_id": "MT301",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 760.0,
+      "end_s": 762.08,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0095",
+        "CON-0369",
+        "REF-0108"
+      ]
+    },
+    {
+      "shot_id": "MT302",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 762.08,
+      "end_s": 764.17,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0096",
+        "CON-0377",
+        "REF-0121"
+      ]
+    },
+    {
+      "shot_id": "MT303",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 764.17,
+      "end_s": 766.25,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0098",
+        "CON-0006",
+        "REF-0135"
+      ]
+    },
+    {
+      "shot_id": "MT304",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 766.25,
+      "end_s": 768.33,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0099",
+        "CON-0016",
+        "REF-0155"
+      ]
+    },
+    {
+      "shot_id": "MT305",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 768.33,
+      "end_s": 770.42,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0100",
+        "CON-0026",
+        "REF-0196"
+      ]
+    },
+    {
+      "shot_id": "MT306",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 770.42,
+      "end_s": 772.5,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0101",
+        "CON-0036",
+        "REF-0208"
+      ]
+    },
+    {
+      "shot_id": "MT307",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 772.5,
+      "end_s": 774.58,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0103",
+        "CON-0046",
+        "REF-0225"
+      ]
+    },
+    {
+      "shot_id": "MT308",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 774.58,
+      "end_s": 776.67,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0104",
+        "CON-0056",
+        "REF-0238"
+      ]
+    },
+    {
+      "shot_id": "MT309",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 776.67,
+      "end_s": 778.75,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0105",
+        "CON-0066",
+        "REF-0254"
+      ]
+    },
+    {
+      "shot_id": "MT310",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 778.75,
+      "end_s": 780.83,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0107",
+        "CON-0076",
+        "REF-0273"
+      ]
+    },
+    {
+      "shot_id": "MT311",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 780.83,
+      "end_s": 782.92,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0110",
+        "CON-0086",
+        "REF-0305"
+      ]
+    },
+    {
+      "shot_id": "MT312",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 782.92,
+      "end_s": 785.0,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0111",
+        "CON-0096",
+        "REF-0315"
+      ]
+    },
+    {
+      "shot_id": "MT313",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 785.0,
+      "end_s": 787.08,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0112",
+        "CON-0106",
+        "REF-0325"
+      ]
+    },
+    {
+      "shot_id": "MT314",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 787.08,
+      "end_s": 789.17,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0114",
+        "CON-0116",
+        "REF-0335"
+      ]
+    },
+    {
+      "shot_id": "MT315",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 789.17,
+      "end_s": 791.25,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0116",
+        "CON-0126",
+        "REF-0345"
+      ]
+    },
+    {
+      "shot_id": "MT316",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 791.25,
+      "end_s": 793.33,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0122",
+        "CON-0136",
+        "REF-0355"
+      ]
+    },
+    {
+      "shot_id": "MT317",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 793.33,
+      "end_s": 795.42,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0123",
+        "CON-0146",
+        "REF-0371"
+      ]
+    },
+    {
+      "shot_id": "MT318",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 795.42,
+      "end_s": 797.5,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0124",
+        "CON-0156",
+        "REF-0381"
+      ]
+    },
+    {
+      "shot_id": "MT319",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 797.5,
+      "end_s": 799.58,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0131",
+        "CON-0166",
+        "REF-0391"
+      ]
+    },
+    {
+      "shot_id": "MT320",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 799.58,
+      "end_s": 801.67,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0132",
+        "CON-0176",
+        "_s2"
+      ]
+    },
+    {
+      "shot_id": "MT321",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 801.67,
+      "end_s": 803.75,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0133",
+        "CON-0186",
+        "MISSING_SPEC_07"
+      ]
+    },
+    {
+      "shot_id": "MT322",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 803.75,
+      "end_s": 805.83,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0143",
+        "CON-0196",
+        "MISSING_SPEC_17"
+      ]
+    },
+    {
+      "shot_id": "MT323",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 805.83,
+      "end_s": 807.92,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0158",
+        "CON-0206",
+        "MISSING_SPEC_27"
+      ]
+    },
+    {
+      "shot_id": "MT324",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 807.92,
+      "end_s": 810.0,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0163",
+        "CON-0216",
+        "MISSING_SPEC_37"
+      ]
+    },
+    {
+      "shot_id": "MT325",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 810.0,
+      "end_s": 812.08,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0176",
+        "CON-0226",
+        "MISSING_SPEC_47"
+      ]
+    },
+    {
+      "shot_id": "MT326",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 812.08,
+      "end_s": 814.17,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0189",
+        "CON-0236",
+        "MISSING_SPEC_57"
+      ]
+    },
+    {
+      "shot_id": "MT327",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 814.17,
+      "end_s": 816.25,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0199",
+        "CON-0246"
+      ]
+    },
+    {
+      "shot_id": "MT328",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 816.25,
+      "end_s": 818.33,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0200",
+        "CON-0256"
+      ]
+    },
+    {
+      "shot_id": "MT329",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 818.33,
+      "end_s": 820.42,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0207",
+        "CON-0266"
+      ]
+    },
+    {
+      "shot_id": "MT330",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 820.42,
+      "end_s": 822.5,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0209",
+        "CON-0276"
+      ]
+    },
+    {
+      "shot_id": "MT331",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 822.5,
+      "end_s": 824.58,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0210",
+        "CON-0286"
+      ]
+    },
+    {
+      "shot_id": "MT332",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 824.58,
+      "end_s": 826.67,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0216",
+        "CON-0296"
+      ]
+    },
+    {
+      "shot_id": "MT333",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 826.67,
+      "end_s": 828.75,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0249",
+        "CON-0306"
+      ]
+    },
+    {
+      "shot_id": "MT334",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 828.75,
+      "end_s": 830.83,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0254",
+        "CON-0316"
+      ]
+    },
+    {
+      "shot_id": "MT335",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 830.83,
+      "end_s": 832.92,
+      "dur_s": 2.09,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0297",
+        "CON-0326"
+      ]
+    },
+    {
+      "shot_id": "MT336",
+      "act": 8,
+      "act_title": "Arjuna vs Karna \u2014 Fall of the Sun",
+      "start_s": 832.92,
+      "end_s": 835.0,
+      "dur_s": 2.08,
+      "beat": "Locked screen direction (Arjuna/Krishna LEFT->, Karna RIGHT<-, sunset #E8792E), 2s silence drop, non-gore sun climax",
+      "hero_rig": "arjuna_ue5_styleB + karna_ue5_styleB + SK_MHI_Karna_Clean",
+      "mapped_items": [
+        "CON-0299",
+        "CON-0336"
+      ]
+    },
+    {
+      "shot_id": "MT337",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 835.0,
+      "end_s": 837.71,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT011",
+        "CON-0057",
+        "CON-0297",
+        "REF-0239"
+      ]
+    },
+    {
+      "shot_id": "MT338",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 837.71,
+      "end_s": 840.42,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT021",
+        "CON-0067",
+        "CON-0307",
+        "REF-0256"
+      ]
+    },
+    {
+      "shot_id": "MT339",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 840.42,
+      "end_s": 843.12,
+      "dur_s": 2.7,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT041",
+        "CON-0077",
+        "CON-0317",
+        "REF-0275"
+      ]
+    },
+    {
+      "shot_id": "MT340",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 843.12,
+      "end_s": 845.83,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT071",
+        "CON-0087",
+        "CON-0327",
+        "REF-0306"
+      ]
+    },
+    {
+      "shot_id": "MT341",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 845.83,
+      "end_s": 848.54,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT091",
+        "CON-0097",
+        "CON-0337",
+        "REF-0316"
+      ]
+    },
+    {
+      "shot_id": "MT342",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 848.54,
+      "end_s": 851.25,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT131",
+        "CON-0107",
+        "CON-0347",
+        "REF-0326"
+      ]
+    },
+    {
+      "shot_id": "MT343",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 851.25,
+      "end_s": 853.96,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "YT141",
+        "CON-0117",
+        "CON-0357",
+        "REF-0336"
+      ]
+    },
+    {
+      "shot_id": "MT344",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 853.96,
+      "end_s": 856.67,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0050",
+        "CON-0127",
+        "CON-0367",
+        "REF-0346"
+      ]
+    },
+    {
+      "shot_id": "MT345",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 856.67,
+      "end_s": 859.38,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0055",
+        "CON-0137",
+        "CON-0377",
+        "REF-0356"
+      ]
+    },
+    {
+      "shot_id": "MT346",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 859.38,
+      "end_s": 862.08,
+      "dur_s": 2.7,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0070",
+        "CON-0147",
+        "CON-0387",
+        "REF-0372"
+      ]
+    },
+    {
+      "shot_id": "MT347",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 862.08,
+      "end_s": 864.79,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0079",
+        "CON-0157",
+        "REF-0005",
+        "REF-0382"
+      ]
+    },
+    {
+      "shot_id": "MT348",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 864.79,
+      "end_s": 867.5,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0080",
+        "CON-0167",
+        "REF-0015",
+        "REF-0392"
+      ]
+    },
+    {
+      "shot_id": "MT349",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 867.5,
+      "end_s": 870.21,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0090",
+        "CON-0177",
+        "REF-0025",
+        "_s3"
+      ]
+    },
+    {
+      "shot_id": "MT350",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 870.21,
+      "end_s": 872.92,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0093",
+        "CON-0187",
+        "REF-0036",
+        "MISSING_SPEC_08"
+      ]
+    },
+    {
+      "shot_id": "MT351",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 872.92,
+      "end_s": 875.62,
+      "dur_s": 2.7,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0220",
+        "CON-0197",
+        "REF-0059",
+        "MISSING_SPEC_18"
+      ]
+    },
+    {
+      "shot_id": "MT352",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 875.62,
+      "end_s": 878.33,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0280",
+        "CON-0207",
+        "REF-0077",
+        "MISSING_SPEC_28"
+      ]
+    },
+    {
+      "shot_id": "MT353",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 878.33,
+      "end_s": 881.04,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0324",
+        "CON-0217",
+        "REF-0092",
+        "MISSING_SPEC_38"
+      ]
+    },
+    {
+      "shot_id": "MT354",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 881.04,
+      "end_s": 883.75,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0365",
+        "CON-0227",
+        "REF-0109",
+        "MISSING_SPEC_48"
+      ]
+    },
+    {
+      "shot_id": "MT355",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 883.75,
+      "end_s": 886.46,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0370",
+        "CON-0237",
+        "REF-0122",
+        "MISSING_SPEC_58"
+      ]
+    },
+    {
+      "shot_id": "MT356",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 886.46,
+      "end_s": 889.17,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0007",
+        "CON-0247",
+        "REF-0140"
+      ]
+    },
+    {
+      "shot_id": "MT357",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 889.17,
+      "end_s": 891.88,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0017",
+        "CON-0257",
+        "REF-0162"
+      ]
+    },
+    {
+      "shot_id": "MT358",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 891.88,
+      "end_s": 894.58,
+      "dur_s": 2.7,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0027",
+        "CON-0267",
+        "REF-0197"
+      ]
+    },
+    {
+      "shot_id": "MT359",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 894.58,
+      "end_s": 897.29,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0037",
+        "CON-0277",
+        "REF-0209"
+      ]
+    },
+    {
+      "shot_id": "MT360",
+      "act": 9,
+      "act_title": "Title Reveal & Post-Credits Button",
+      "start_s": 897.29,
+      "end_s": 900.0,
+      "dur_s": 2.71,
+      "beat": "Painted 3D title reveal, Ashvatthama night-eyes button, final conch & orchestral drum/choir fade",
+      "hero_rig": "Full 18-Hero Cast",
+      "mapped_items": [
+        "CON-0047",
+        "CON-0287",
+        "REF-0226"
+      ]
+    }
+  ]
+}

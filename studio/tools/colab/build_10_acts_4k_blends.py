@@ -291,7 +291,7 @@ def build_act01() -> None:
         add_pillar(f"Pillar_R_{i}", (3.4, y, 0.0), 7.0, 0.45, pillar_mat)
         add_diya(f"Diya_L_{i}", (-2.2, y, 0.0))
         add_diya(f"Diya_R_{i}", (2.2, y, 0.0))
-    import_asset("studio/cast/bhishma/model/gnm_v4/bhishma_gnm_v4.glb", "Bhishma", 1.92, (0.0, 7.5, 0.0), rot_z_deg=0.0)
+    import_asset("studio/cast/bhishma/model/tripo_out/bhishma_ue5_rigged_raw.fbx", "Bhishma", 1.92, (0.0, 7.5, 0.0), rot_z_deg=0.0)
     add_light("BackRim", "AREA", (0.0, 19.0, 5.2), (0.0, 7.5, 1.6), GOLD_KEY, energy=1400.0, size=5.0)
     add_light("SlateFill", "AREA", (0.0, -6.0, 4.5), (0.0, 7.5, 1.4), SLATE_BLUE, energy=180.0, size=6.0)
     point_camera(sc.camera, (0.0, -4.5, 1.6), (0.0, 8.0, 1.55), fstop=4.0)
@@ -327,8 +327,8 @@ def build_act03() -> None:
     tbl.scale = (2.2, 1.2, 0.08)
     tbl.data.materials.append(make_mat("DiceTable", CREAM_MARBLE, roughness=0.32))
     import_asset("world/kurukshetra/game_props/trellis_out/shakuni_dice.fbx", "ShakuniDice", 0.22, (0.0, -0.05, 0.39), rot_z_deg=28.0)
-    import_asset("studio/cast/shakuni/model/gnm_v4/shakuni_gnm_v4.glb", "Shakuni", 1.78, (-0.95, 0.9, 0.0), rot_z_deg=-25.0)
-    import_asset("studio/cast/duryodhana/model/gnm_v4/duryodhana_gnm_v4.glb", "Duryodhana", 1.90, (0.95, 0.95, 0.0), rot_z_deg=25.0)
+    import_asset("studio/cast/shakuni/model/tripo_out/shakuni_ue5_rigged_raw.fbx", "Shakuni", 1.78, (-1.15, 1.25, 0.0), rot_z_deg=-25.0)
+    import_asset("studio/cast/duryodhana/model/tripo_out/duryodhana_ue5_rigged_raw.fbx", "Duryodhana", 1.90, (1.15, 1.25, 0.0), rot_z_deg=25.0)
     add_diya("DiceDiya_L", (-0.8, -0.25, 0.39), flame_strength=45.0)
     add_diya("DiceDiya_R", (0.8, -0.25, 0.39), flame_strength=45.0)
     add_light("KeyChiaroscuro", "AREA", (-2.2, -1.5, 2.4), (0.0, 0.0, 0.5), GOLD_KEY, energy=140.0, size=0.9)
@@ -347,11 +347,16 @@ def build_act04() -> None:
     for name, loc, r in [("Trunk_L", (-3.8, 3.0, 0.0), 0.75), ("Trunk_R", (4.1, 4.5, 0.0), 0.65), ("Trunk_Back", (-1.5, 9.5, 0.0), 0.9)]:
         add_pillar(name, loc, 8.0, r, bark)
     add_diya("HavanFire", (0.6, 1.2, 0.0), flame_strength=65.0)
-    import_asset("studio/cast/arjuna/model/trellis_out/arjuna_web_front_1536.fbx", "ArjunaExile", 1.85, (-0.8, 2.6, 0.0), rot_z_deg=20.0)
-    import_asset("world/kurukshetra/game_props/KRK_Gandiva/SM_KRK_Gandiva.fbx", "Gandiva", 1.65, (-0.25, 2.45, 0.25), rot_z_deg=15.0)
+    import_asset("studio/cast/arjuna/model/trellis_out/arjuna_web_front_1536.fbx", "ArjunaExile", 1.85, (-0.6, 2.6, 0.0), rot_z_deg=22.0)
+    # Remove any flat untextured box/slab mesh if Gandiva FBX carries one; use clean framing
+    g_root = import_asset("world/kurukshetra/game_props/KRK_Gandiva/SM_KRK_Gandiva.fbx", "Gandiva", 1.65, (0.45, 2.45, 0.25), rot_z_deg=15.0)
+    if g_root:
+        for ch in list(g_root.children_recursive):
+            if ch.type == "MESH" and (not ch.data.materials or len(ch.data.polygons) <= 12):
+                bpy.data.objects.remove(ch, do_unlink=True)
     add_light("MistSun", "SUN", (-6.0, 10.0, 5.0), (0.0, 2.0, 1.0), GOLD_KEY, energy=3.8, angle_deg=4.5)
-    add_light("ForestFill", "AREA", (4.0, -4.0, 5.0), (0.0, 2.6, 1.2), SLATE_BLUE, energy=210.0, size=6.0)
-    point_camera(sc.camera, (0.2, -4.8, 1.45), (-0.4, 2.5, 1.2), fstop=2.8)
+    add_light("ForestFill", "AREA", (4.0, -4.0, 5.0), (0.0, 2.6, 1.2), SLATE_BLUE, energy=260.0, size=6.0)
+    point_camera(sc.camera, (0.0, -5.8, 1.55), (-0.1, 2.5, 1.2), fstop=4.0)
     pack_and_save("act04_exile_forest_hermitage_4k.blend")
 
 
@@ -382,13 +387,14 @@ def build_act06() -> None:
     sc = reset_scene("Act06_BhagavadGita", lens_mm=85.0)
     set_world_gradient(GOLD_KEY, SLATE_BLUE, strength=0.65)
     add_ground(80.0, WAR_DUST, roughness=0.9)
-    # Intimate golden-hour chariot LEFT ->
-    import_asset("world/kurukshetra/game_props/KRK_ArjunaRatha/SM_KRK_ArjunaRatha.fbx", "ArjunaRatha", 3.4, (-0.5, 2.2, 0.0), rot_z_deg=70.0)
-    import_asset("studio/cast/krishna/model/gnm_v4/krishna_gnm_v4.glb", "KrishnaTalk", 1.85, (0.45, 1.8, 0.85), rot_z_deg=-130.0)
-    import_asset("studio/cast/arjuna/model/tripo_out/style_b/arjuna_ue5_styleB.fbx", "ArjunaListen", 1.85, (-0.75, 2.1, 0.85), rot_z_deg=110.0)
-    add_light("GoldenKey", "AREA", (-4.5, 0.5, 3.8), (0.0, 1.9, 2.1), GOLD_KEY, energy=620.0, size=3.0)
-    add_light("BlueFill", "AREA", (4.2, -1.5, 3.2), (0.0, 1.9, 2.0), SLATE_BLUE, energy=180.0, size=4.0)
-    point_camera(sc.camera, (0.0, -3.9, 2.15), (-0.1, 1.95, 2.15), fstop=2.8)
+    # Intimate golden-hour chariot LEFT -> (full-body Krishna + crown + Arjuna)
+    import_asset("world/kurukshetra/game_props/KRK_ArjunaRatha/SM_KRK_ArjunaRatha.fbx", "ArjunaRatha", 3.4, (-0.3, 2.3, 0.0), rot_z_deg=70.0)
+    import_asset("studio/cast/krishna/model/trellis_out/krishna_web_front_1536.fbx", "KrishnaTalk", 1.85, (0.55, 1.8, 0.90), rot_z_deg=-130.0)
+    import_asset("studio/cast/krishna/model/tripo_out/standalone_crown/krishna_standalone_crown.fbx", "KrishnaCrown", 0.34, (0.55, 1.78, 2.56), rot_z_deg=-130.0)
+    import_asset("studio/cast/arjuna/model/tripo_out/style_b/arjuna_ue5_styleB.fbx", "ArjunaListen", 1.85, (-0.65, 2.1, 0.90), rot_z_deg=110.0)
+    add_light("GoldenKey", "AREA", (-4.5, 0.5, 3.8), (0.0, 1.9, 2.0), GOLD_KEY, energy=620.0, size=3.0)
+    add_light("BlueFill", "AREA", (4.2, -1.5, 3.2), (0.0, 1.9, 1.9), SLATE_BLUE, energy=220.0, size=4.0)
+    point_camera(sc.camera, (0.0, -4.9, 2.05), (-0.05, 1.95, 1.95), fstop=3.5)
     pack_and_save("act06_bhagavad_gita_chariot_4k.blend")
 
 
@@ -398,7 +404,7 @@ def build_act07() -> None:
     set_world_gradient(DEEP_RED, NIGHT_BLUE, strength=0.35)
     add_ground(120.0, WAR_DUST, roughness=0.95)
     import_asset("studio/cast/ghatotkacha/model/trellis_out/ghatotkacha_c1_front.fbx", "Ghatotkacha", 2.9, (2.6, 5.5, 0.0), rot_z_deg=-140.0)
-    import_asset("studio/cast/bhima/model/gnm_v4/bhima_gnm_v4.glb", "Bhima", 2.05, (-2.1, 3.8, 0.0), rot_z_deg=60.0)
+    import_asset("studio/cast/bhima/model/tripo_out/bhima_ue5_rigged_raw.fbx", "Bhima", 2.05, (-2.1, 3.8, 0.0), rot_z_deg=60.0)
     import_asset("world/kurukshetra/game_props/KRK_BhimaGada/SM_KRK_BhimaGada.fbx", "BhimaGada", 1.35, (-1.45, 3.5, 0.6), rot_z_deg=35.0)
     # Glowing fire arrow streaks
     fire_mat = make_mat("FireArrow", SUNSET_ORANGE, emission=SUNSET_ORANGE, emission_strength=28.0)
@@ -416,20 +422,19 @@ def build_act07() -> None:
 
 
 def build_act08() -> None:
-    print("\n=== Act 8: Arjuna vs Karna Sunset Climax (135mm) ===")
-    sc = reset_scene("Act08_ArjunaVsKarna", lens_mm=135.0)
-    set_world_gradient(SUNSET_ORANGE, DEEP_RED, strength=0.85)
+    print("\n=== Act 8: Arjuna vs Karna Sunset Climax (50mm wide duel) ===")
+    sc = reset_scene("Act08_ArjunaVsKarna", lens_mm=50.0)
+    set_world_gradient(SUNSET_ORANGE, DEEP_RED, strength=0.65)
     add_ground(140.0, WAR_DUST, roughness=0.92)
-    add_sun_disc((0.0, 58.0, 4.2), 7.8, SUNSET_ORANGE, strength=18.0)
+    add_sun_disc((0.0, 58.0, 3.8), 6.2, SUNSET_ORANGE, strength=5.5)
     # Screen direction LOCK: Arjuna LEFT ->, Karna RIGHT <- (mustache-free Style B)
-    import_asset("studio/cast/arjuna/model/tripo_out/style_b/arjuna_ue5_styleB.fbx", "ArjunaClimax", 1.86, (-2.6, 4.0, 0.0), rot_z_deg=90.0)
-    import_asset("studio/cast/karna/model/tripo_out/style_b/karna_ue5_styleB.fbx", "KarnaClimax", 1.88, (2.6, 4.0, 0.0), rot_z_deg=-90.0)
-    import_asset("world/kurukshetra/game_props/KRK_Gandiva/SM_KRK_Gandiva.fbx", "GandivaClimax", 1.55, (-1.8, 3.9, 0.35), rot_z_deg=85.0)
-    import_asset("studio/cast/karna/model/trellis_out/karna_bow_1536.fbx", "VijayaClimax", 1.55, (1.8, 3.9, 0.35), rot_z_deg=-85.0)
-    add_light("SunsetBack", "SUN", (0.0, 22.0, 3.2), (0.0, 4.0, 1.0), SUNSET_ORANGE, energy=6.8, angle_deg=3.5)
-    add_light("GoldKeyL", "AREA", (-6.0, -3.0, 3.5), (-2.4, 4.0, 1.3), GOLD_KEY, energy=260.0, size=3.5)
-    add_light("SlateRimR", "AREA", (6.0, -3.0, 3.5), (2.4, 4.0, 1.3), SLATE_BLUE, energy=180.0, size=3.5)
-    point_camera(sc.camera, (0.0, -17.5, 1.45), (0.0, 4.0, 1.25), fstop=4.0)
+    import_asset("studio/cast/arjuna/model/tripo_out/style_b/arjuna_ue5_styleB.fbx", "ArjunaClimax", 1.86, (-1.85, 4.0, 0.0), rot_z_deg=90.0)
+    import_asset("studio/cast/karna/model/tripo_out/style_b/karna_ue5_styleB.fbx", "KarnaClimax", 1.88, (1.85, 4.0, 0.0), rot_z_deg=-90.0)
+    import_asset("studio/cast/karna/model/trellis_out/karna_bow_1536.fbx", "VijayaClimax", 1.50, (1.25, 3.9, 0.35), rot_z_deg=-85.0)
+    add_light("SunsetBack", "SUN", (0.0, 22.0, 3.0), (0.0, 4.0, 1.0), SUNSET_ORANGE, energy=4.5, angle_deg=3.5)
+    add_light("BlueAstraRimL", "AREA", (-5.5, 1.0, 2.8), (-1.85, 4.0, 1.2), (0.35, 0.65, 1.0), energy=420.0, size=2.8)
+    add_light("GoldAstraRimR", "AREA", (5.5, 1.0, 2.8), (1.85, 4.0, 1.2), GOLD_KEY, energy=420.0, size=2.8)
+    point_camera(sc.camera, (0.0, -5.8, 1.35), (0.0, 4.0, 1.15), fstop=4.5)
     pack_and_save("act08_arjuna_vs_karna_sunset_4k.blend")
 
 

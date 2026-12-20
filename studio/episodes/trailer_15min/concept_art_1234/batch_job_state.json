@@ -1,0 +1,24 @@
+{
+  "name": "projects/1051787994306/locations/us-central1/batchPredictionJobs/5705945493905866752",
+  "displayName": "mahabharat-yt-ig-864-concept-art",
+  "model": "publishers/google/models/gemini-2.5-flash-image",
+  "inputConfig": {
+    "instancesFormat": "jsonl",
+    "gcsSource": {
+      "uris": [
+        "gs://mahabharat-af5-archive/vertex_batch_1234/batch_yt_ig_clean.jsonl"
+      ]
+    }
+  },
+  "outputConfig": {
+    "predictionsFormat": "jsonl",
+    "gcsDestination": {
+      "outputUriPrefix": "gs://mahabharat-af5-archive/vertex_batch_1234/out_864/"
+    }
+  },
+  "state": "JOB_STATE_PENDING",
+  "createTime": "2026-12-20T15:26:49.406382Z",
+  "updateTime": "2026-12-20T15:26:49.406382Z",
+  "encryptionSpec": {},
+  "modelVersionId": "1"
+}

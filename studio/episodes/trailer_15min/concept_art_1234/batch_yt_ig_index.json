@@ -1,0 +1,5195 @@
+{
+  "total_yt_ig": 872,
+  "already_done": 8,
+  "remaining": 864,
+  "remaining_yt": 143,
+  "remaining_ig": 721,
+  "est_batch_cost_1k_nb3_usd": 14.69,
+  "est_batch_cost_1k_25flash_usd": 16.85,
+  "items": [
+    {
+      "item_id": "YT022",
+      "group": "YOUTUBE_150",
+      "act": 0,
+      "title": "Scene budget audit"
+    },
+    {
+      "item_id": "YT075",
+      "group": "YOUTUBE_150",
+      "act": 0,
+      "title": "Painted dot-product shader"
+    },
+    {
+      "item_id": "YT092",
+      "group": "YOUTUBE_150",
+      "act": 0,
+      "title": "Dress only what the camera sees"
+    },
+    {
+      "item_id": "YT102",
+      "group": "YOUTUBE_150",
+      "act": 0,
+      "title": "Rig three-layer audit"
+    },
+    {
+      "item_id": "YT111",
+      "group": "YOUTUBE_150",
+      "act": 0,
+      "title": "Pass outputs and comp template"
+    },
+    {
+      "item_id": "YT122",
+      "group": "YOUTUBE_150",
+      "act": 0,
+      "title": "Naga sculpt parts + paint-over"
+    },
+    {
+      "item_id": "YT132",
+      "group": "YOUTUBE_150",
+      "act": 0,
+      "title": "Previz beats + speed ramp"
+    },
+    {
+      "item_id": "CON-0018",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0018"
+    },
+    {
+      "item_id": "CON-0028",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0028"
+    },
+    {
+      "item_id": "CON-0038",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0038"
+    },
+    {
+      "item_id": "CON-0048",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0048"
+    },
+    {
+      "item_id": "CON-0058",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0058"
+    },
+    {
+      "item_id": "CON-0068",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0068"
+    },
+    {
+      "item_id": "CON-0078",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0078"
+    },
+    {
+      "item_id": "CON-0088",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0088"
+    },
+    {
+      "item_id": "CON-0098",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0098"
+    },
+    {
+      "item_id": "CON-0108",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0108"
+    },
+    {
+      "item_id": "CON-0118",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0118"
+    },
+    {
+      "item_id": "CON-0128",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0128"
+    },
+    {
+      "item_id": "CON-0138",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0138"
+    },
+    {
+      "item_id": "CON-0148",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0148"
+    },
+    {
+      "item_id": "CON-0158",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0158"
+    },
+    {
+      "item_id": "CON-0168",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0168"
+    },
+    {
+      "item_id": "CON-0178",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0178"
+    },
+    {
+      "item_id": "CON-0188",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0188"
+    },
+    {
+      "item_id": "CON-0198",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0198"
+    },
+    {
+      "item_id": "CON-0208",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0208"
+    },
+    {
+      "item_id": "CON-0218",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0218"
+    },
+    {
+      "item_id": "CON-0228",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0228"
+    },
+    {
+      "item_id": "CON-0238",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0238"
+    },
+    {
+      "item_id": "CON-0248",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0248"
+    },
+    {
+      "item_id": "CON-0258",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0258"
+    },
+    {
+      "item_id": "CON-0268",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0268"
+    },
+    {
+      "item_id": "CON-0278",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0278"
+    },
+    {
+      "item_id": "CON-0288",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0288"
+    },
+    {
+      "item_id": "CON-0298",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0298"
+    },
+    {
+      "item_id": "CON-0308",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0308"
+    },
+    {
+      "item_id": "CON-0318",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0318"
+    },
+    {
+      "item_id": "CON-0328",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0328"
+    },
+    {
+      "item_id": "CON-0338",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0338"
+    },
+    {
+      "item_id": "CON-0348",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0348"
+    },
+    {
+      "item_id": "CON-0358",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0358"
+    },
+    {
+      "item_id": "CON-0368",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0368"
+    },
+    {
+      "item_id": "CON-0378",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0378"
+    },
+    {
+      "item_id": "CON-0388",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "CON-0388"
+    },
+    {
+      "item_id": "REF-0006",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0006"
+    },
+    {
+      "item_id": "REF-0016",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0016"
+    },
+    {
+      "item_id": "REF-0026",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0026"
+    },
+    {
+      "item_id": "REF-0041",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0041"
+    },
+    {
+      "item_id": "REF-0062",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0062"
+    },
+    {
+      "item_id": "REF-0078",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0078"
+    },
+    {
+      "item_id": "REF-0096",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0096"
+    },
+    {
+      "item_id": "REF-0112",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0112"
+    },
+    {
+      "item_id": "REF-0123",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0123"
+    },
+    {
+      "item_id": "REF-0141",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0141"
+    },
+    {
+      "item_id": "REF-0163",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0163"
+    },
+    {
+      "item_id": "REF-0198",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0198"
+    },
+    {
+      "item_id": "REF-0210",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0210"
+    },
+    {
+      "item_id": "REF-0227",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0227"
+    },
+    {
+      "item_id": "REF-0240",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0240"
+    },
+    {
+      "item_id": "REF-0257",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0257"
+    },
+    {
+      "item_id": "REF-0278",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0278"
+    },
+    {
+      "item_id": "REF-0307",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0307"
+    },
+    {
+      "item_id": "REF-0317",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0317"
+    },
+    {
+      "item_id": "REF-0327",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0327"
+    },
+    {
+      "item_id": "REF-0337",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0337"
+    },
+    {
+      "item_id": "REF-0347",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0347"
+    },
+    {
+      "item_id": "REF-0357",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0357"
+    },
+    {
+      "item_id": "REF-0373",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0373"
+    },
+    {
+      "item_id": "REF-0383",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0383"
+    },
+    {
+      "item_id": "REF-0393",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "REF-0393"
+    },
+    {
+      "item_id": "_s4",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "_s4"
+    },
+    {
+      "item_id": "MISSING_SPEC_09",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "MISSING_SPEC_09"
+    },
+    {
+      "item_id": "MISSING_SPEC_19",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "MISSING_SPEC_19"
+    },
+    {
+      "item_id": "MISSING_SPEC_29",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "MISSING_SPEC_29"
+    },
+    {
+      "item_id": "MISSING_SPEC_39",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "MISSING_SPEC_39"
+    },
+    {
+      "item_id": "MISSING_SPEC_49",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "MISSING_SPEC_49"
+    },
+    {
+      "item_id": "MISSING_SPEC_59",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 0,
+      "title": "MISSING_SPEC_59"
+    },
+    {
+      "item_id": "YT005",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Streaming LOD city"
+    },
+    {
+      "item_id": "YT019",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Box mannequins"
+    },
+    {
+      "item_id": "YT023",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Insert camera rig + gobo"
+    },
+    {
+      "item_id": "YT031",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Semantic labels for agents"
+    },
+    {
+      "item_id": "YT034",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Backups and mood curve"
+    },
+    {
+      "item_id": "YT038",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Comp relight from passes"
+    },
+    {
+      "item_id": "YT043",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Secondary wiggle bake"
+    },
+    {
+      "item_id": "YT063",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Agent asset loop"
+    },
+    {
+      "item_id": "YT066",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Scene weight budget"
+    },
+    {
+      "item_id": "YT068",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Hut kit blockout"
+    },
+    {
+      "item_id": "YT073",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Prop sheet review loop"
+    },
+    {
+      "item_id": "YT076",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Tunnel dread lamps"
+    },
+    {
+      "item_id": "YT089",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Weathering masks"
+    },
+    {
+      "item_id": "YT103",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Stepped per cut, linked lights"
+    },
+    {
+      "item_id": "YT106",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Plan to set agent loop"
+    },
+    {
+      "item_id": "YT114",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Gandiva object biography"
+    },
+    {
+      "item_id": "YT121",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Shot folders and logs"
+    },
+    {
+      "item_id": "YT123",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Rig picker"
+    },
+    {
+      "item_id": "YT133",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Harappan grid town"
+    },
+    {
+      "item_id": "YT138",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Vista reveal"
+    },
+    {
+      "item_id": "YT143",
+      "group": "YOUTUBE_150",
+      "act": 1,
+      "title": "Title and subtitle cards"
+    },
+    {
+      "item_id": "CON-0009",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0009"
+    },
+    {
+      "item_id": "CON-0019",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0019"
+    },
+    {
+      "item_id": "CON-0029",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0029"
+    },
+    {
+      "item_id": "CON-0039",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0039"
+    },
+    {
+      "item_id": "CON-0049",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0049"
+    },
+    {
+      "item_id": "CON-0059",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0059"
+    },
+    {
+      "item_id": "CON-0069",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0069"
+    },
+    {
+      "item_id": "CON-0079",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0079"
+    },
+    {
+      "item_id": "CON-0089",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0089"
+    },
+    {
+      "item_id": "CON-0099",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0099"
+    },
+    {
+      "item_id": "CON-0109",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0109"
+    },
+    {
+      "item_id": "CON-0119",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0119"
+    },
+    {
+      "item_id": "CON-0129",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0129"
+    },
+    {
+      "item_id": "CON-0139",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0139"
+    },
+    {
+      "item_id": "CON-0149",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0149"
+    },
+    {
+      "item_id": "CON-0159",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0159"
+    },
+    {
+      "item_id": "CON-0169",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0169"
+    },
+    {
+      "item_id": "CON-0179",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0179"
+    },
+    {
+      "item_id": "CON-0189",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0189"
+    },
+    {
+      "item_id": "CON-0199",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0199"
+    },
+    {
+      "item_id": "CON-0209",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0209"
+    },
+    {
+      "item_id": "CON-0219",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0219"
+    },
+    {
+      "item_id": "CON-0229",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0229"
+    },
+    {
+      "item_id": "CON-0239",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0239"
+    },
+    {
+      "item_id": "CON-0249",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0249"
+    },
+    {
+      "item_id": "CON-0259",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0259"
+    },
+    {
+      "item_id": "CON-0269",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0269"
+    },
+    {
+      "item_id": "CON-0279",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0279"
+    },
+    {
+      "item_id": "CON-0289",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0289"
+    },
+    {
+      "item_id": "CON-0299",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0299"
+    },
+    {
+      "item_id": "CON-0309",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0309"
+    },
+    {
+      "item_id": "CON-0319",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0319"
+    },
+    {
+      "item_id": "CON-0329",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0329"
+    },
+    {
+      "item_id": "CON-0339",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0339"
+    },
+    {
+      "item_id": "CON-0349",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0349"
+    },
+    {
+      "item_id": "CON-0359",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0359"
+    },
+    {
+      "item_id": "CON-0369",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0369"
+    },
+    {
+      "item_id": "CON-0379",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0379"
+    },
+    {
+      "item_id": "CON-0389",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "CON-0389"
+    },
+    {
+      "item_id": "REF-0007",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0007"
+    },
+    {
+      "item_id": "REF-0017",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0017"
+    },
+    {
+      "item_id": "REF-0027",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0027"
+    },
+    {
+      "item_id": "REF-0042",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0042"
+    },
+    {
+      "item_id": "REF-0063",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0063"
+    },
+    {
+      "item_id": "REF-0079",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0079"
+    },
+    {
+      "item_id": "REF-0098",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0098"
+    },
+    {
+      "item_id": "REF-0113",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0113"
+    },
+    {
+      "item_id": "REF-0125",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0125"
+    },
+    {
+      "item_id": "REF-0142",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0142"
+    },
+    {
+      "item_id": "REF-0173",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0173"
+    },
+    {
+      "item_id": "REF-0199",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0199"
+    },
+    {
+      "item_id": "REF-0211",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0211"
+    },
+    {
+      "item_id": "REF-0228",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0228"
+    },
+    {
+      "item_id": "REF-0241",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0241"
+    },
+    {
+      "item_id": "REF-0258",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0258"
+    },
+    {
+      "item_id": "REF-0298",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0298"
+    },
+    {
+      "item_id": "REF-0308",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0308"
+    },
+    {
+      "item_id": "REF-0318",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0318"
+    },
+    {
+      "item_id": "REF-0328",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0328"
+    },
+    {
+      "item_id": "REF-0338",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0338"
+    },
+    {
+      "item_id": "REF-0348",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0348"
+    },
+    {
+      "item_id": "REF-0364",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0364"
+    },
+    {
+      "item_id": "REF-0374",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0374"
+    },
+    {
+      "item_id": "REF-0384",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0384"
+    },
+    {
+      "item_id": "REF-0395",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "REF-0395"
+    },
+    {
+      "item_id": "_s5",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "_s5"
+    },
+    {
+      "item_id": "MISSING_SPEC_10",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "MISSING_SPEC_10"
+    },
+    {
+      "item_id": "MISSING_SPEC_20",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "MISSING_SPEC_20"
+    },
+    {
+      "item_id": "MISSING_SPEC_30",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "MISSING_SPEC_30"
+    },
+    {
+      "item_id": "MISSING_SPEC_40",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "MISSING_SPEC_40"
+    },
+    {
+      "item_id": "MISSING_SPEC_50",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "MISSING_SPEC_50"
+    },
+    {
+      "item_id": "MISSING_SPEC_60",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 1,
+      "title": "MISSING_SPEC_60"
+    },
+    {
+      "item_id": "YT014",
+      "group": "YOUTUBE_150",
+      "act": 2,
+      "title": "Key-pose onion sheet"
+    },
+    {
+      "item_id": "YT044",
+      "group": "YOUTUBE_150",
+      "act": 2,
+      "title": "Uneven timing chart"
+    },
+    {
+      "item_id": "YT054",
+      "group": "YOUTUBE_150",
+      "act": 2,
+      "title": "Many-lights sampling"
+    },
+    {
+      "item_id": "YT084",
+      "group": "YOUTUBE_150",
+      "act": 2,
+      "title": "Chain moves in one take"
+    },
+    {
+      "item_id": "YT094",
+      "group": "YOUTUBE_150",
+      "act": 2,
+      "title": "Proxy, breath and skin brush"
+    },
+    {
+      "item_id": "YT104",
+      "group": "YOUTUBE_150",
+      "act": 2,
+      "title": "Keys, holds, interpolation"
+    },
+    {
+      "item_id": "YT112",
+      "group": "YOUTUBE_150",
+      "act": 2,
+      "title": "Honest render label"
+    },
+    {
+      "item_id": "YT124",
+      "group": "YOUTUBE_150",
+      "act": 2,
+      "title": "In-between from two keys"
+    },
+    {
+      "item_id": "CON-0010",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0010"
+    },
+    {
+      "item_id": "CON-0020",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0020"
+    },
+    {
+      "item_id": "CON-0030",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0030"
+    },
+    {
+      "item_id": "CON-0040",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0040"
+    },
+    {
+      "item_id": "CON-0050",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0050"
+    },
+    {
+      "item_id": "CON-0060",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0060"
+    },
+    {
+      "item_id": "CON-0070",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0070"
+    },
+    {
+      "item_id": "CON-0080",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0080"
+    },
+    {
+      "item_id": "CON-0090",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0090"
+    },
+    {
+      "item_id": "CON-0100",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0100"
+    },
+    {
+      "item_id": "CON-0110",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0110"
+    },
+    {
+      "item_id": "CON-0120",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0120"
+    },
+    {
+      "item_id": "CON-0130",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0130"
+    },
+    {
+      "item_id": "CON-0140",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0140"
+    },
+    {
+      "item_id": "CON-0150",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0150"
+    },
+    {
+      "item_id": "CON-0160",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0160"
+    },
+    {
+      "item_id": "CON-0170",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0170"
+    },
+    {
+      "item_id": "CON-0180",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0180"
+    },
+    {
+      "item_id": "CON-0190",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0190"
+    },
+    {
+      "item_id": "CON-0200",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0200"
+    },
+    {
+      "item_id": "CON-0210",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0210"
+    },
+    {
+      "item_id": "CON-0220",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0220"
+    },
+    {
+      "item_id": "CON-0230",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0230"
+    },
+    {
+      "item_id": "CON-0240",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0240"
+    },
+    {
+      "item_id": "CON-0250",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0250"
+    },
+    {
+      "item_id": "CON-0260",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0260"
+    },
+    {
+      "item_id": "CON-0270",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0270"
+    },
+    {
+      "item_id": "CON-0280",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0280"
+    },
+    {
+      "item_id": "CON-0290",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0290"
+    },
+    {
+      "item_id": "CON-0300",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0300"
+    },
+    {
+      "item_id": "CON-0310",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0310"
+    },
+    {
+      "item_id": "CON-0320",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0320"
+    },
+    {
+      "item_id": "CON-0330",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0330"
+    },
+    {
+      "item_id": "CON-0340",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0340"
+    },
+    {
+      "item_id": "CON-0350",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0350"
+    },
+    {
+      "item_id": "CON-0360",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0360"
+    },
+    {
+      "item_id": "CON-0370",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0370"
+    },
+    {
+      "item_id": "CON-0380",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0380"
+    },
+    {
+      "item_id": "CON-0390",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "CON-0390"
+    },
+    {
+      "item_id": "REF-0008",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0008"
+    },
+    {
+      "item_id": "REF-0018",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0018"
+    },
+    {
+      "item_id": "REF-0028",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0028"
+    },
+    {
+      "item_id": "REF-0043",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0043"
+    },
+    {
+      "item_id": "REF-0065",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0065"
+    },
+    {
+      "item_id": "REF-0080",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0080"
+    },
+    {
+      "item_id": "REF-0099",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0099"
+    },
+    {
+      "item_id": "REF-0114",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0114"
+    },
+    {
+      "item_id": "REF-0129",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0129"
+    },
+    {
+      "item_id": "REF-0143",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0143"
+    },
+    {
+      "item_id": "REF-0176",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0176"
+    },
+    {
+      "item_id": "REF-0200",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0200"
+    },
+    {
+      "item_id": "REF-0213",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0213"
+    },
+    {
+      "item_id": "REF-0231",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0231"
+    },
+    {
+      "item_id": "REF-0242",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0242"
+    },
+    {
+      "item_id": "REF-0259",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0259"
+    },
+    {
+      "item_id": "REF-0299",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0299"
+    },
+    {
+      "item_id": "REF-0309",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0309"
+    },
+    {
+      "item_id": "REF-0319",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0319"
+    },
+    {
+      "item_id": "REF-0329",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0329"
+    },
+    {
+      "item_id": "REF-0339",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0339"
+    },
+    {
+      "item_id": "REF-0349",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0349"
+    },
+    {
+      "item_id": "REF-0365",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0365"
+    },
+    {
+      "item_id": "REF-0375",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0375"
+    },
+    {
+      "item_id": "REF-0385",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "REF-0385"
+    },
+    {
+      "item_id": "_agent1",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "_agent1"
+    },
+    {
+      "item_id": "MISSING_SPEC_01",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "MISSING_SPEC_01"
+    },
+    {
+      "item_id": "MISSING_SPEC_11",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "MISSING_SPEC_11"
+    },
+    {
+      "item_id": "MISSING_SPEC_21",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "MISSING_SPEC_21"
+    },
+    {
+      "item_id": "MISSING_SPEC_31",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "MISSING_SPEC_31"
+    },
+    {
+      "item_id": "MISSING_SPEC_41",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "MISSING_SPEC_41"
+    },
+    {
+      "item_id": "MISSING_SPEC_51",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "MISSING_SPEC_51"
+    },
+    {
+      "item_id": "MISSING_SPEC_61",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 2,
+      "title": "MISSING_SPEC_61"
+    },
+    {
+      "item_id": "YT015",
+      "group": "YOUTUBE_150",
+      "act": 3,
+      "title": "Painterly set and post"
+    },
+    {
+      "item_id": "YT025",
+      "group": "YOUTUBE_150",
+      "act": 3,
+      "title": "Daily habit loop"
+    },
+    {
+      "item_id": "YT030",
+      "group": "YOUTUBE_150",
+      "act": 3,
+      "title": "Insert shadow and reflection passes"
+    },
+    {
+      "item_id": "YT040",
+      "group": "YOUTUBE_150",
+      "act": 3,
+      "title": "Arcane mask lighting"
+    },
+    {
+      "item_id": "YT055",
+      "group": "YOUTUBE_150",
+      "act": 3,
+      "title": "Look-dev test chamber"
+    },
+    {
+      "item_id": "YT056",
+      "group": "YOUTUBE_150",
+      "act": 3,
+      "title": "Painted Lambert, gold and blue"
+    },
+    {
+      "item_id": "YT065",
+      "group": "YOUTUBE_150",
+      "act": 3,
+      "title": "Expression far read"
+    },
+    {
+      "item_id": "YT096",
+      "group": "YOUTUBE_150",
+      "act": 3,
+      "title": "Colour map to derived maps"
+    },
+    {
+      "item_id": "YT098",
+      "group": "YOUTUBE_150",
+      "act": 3,
+      "title": "ASCII plan blockout"
+    },
+    {
+      "item_id": "YT105",
+      "group": "YOUTUBE_150",
+      "act": 3,
+      "title": "Pinned cloth layers"
+    },
+    {
+      "item_id": "YT119",
+      "group": "YOUTUBE_150",
+      "act": 3,
+      "title": "Height line-up"
+    },
+    {
+      "item_id": "YT125",
+      "group": "YOUTUBE_150",
+      "act": 3,
+      "title": "Painted layers parallax"
+    },
+    {
+      "item_id": "YT145",
+      "group": "YOUTUBE_150",
+      "act": 3,
+      "title": "Multiview turnaround"
+    },
+    {
+      "item_id": "CON-0001",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0001"
+    },
+    {
+      "item_id": "CON-0011",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0011"
+    },
+    {
+      "item_id": "CON-0021",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0021"
+    },
+    {
+      "item_id": "CON-0031",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0031"
+    },
+    {
+      "item_id": "CON-0041",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0041"
+    },
+    {
+      "item_id": "CON-0051",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0051"
+    },
+    {
+      "item_id": "CON-0061",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0061"
+    },
+    {
+      "item_id": "CON-0071",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0071"
+    },
+    {
+      "item_id": "CON-0081",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0081"
+    },
+    {
+      "item_id": "CON-0091",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0091"
+    },
+    {
+      "item_id": "CON-0101",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0101"
+    },
+    {
+      "item_id": "CON-0111",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0111"
+    },
+    {
+      "item_id": "CON-0121",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0121"
+    },
+    {
+      "item_id": "CON-0131",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0131"
+    },
+    {
+      "item_id": "CON-0141",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0141"
+    },
+    {
+      "item_id": "CON-0151",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0151"
+    },
+    {
+      "item_id": "CON-0161",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0161"
+    },
+    {
+      "item_id": "CON-0171",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0171"
+    },
+    {
+      "item_id": "CON-0181",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0181"
+    },
+    {
+      "item_id": "CON-0191",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0191"
+    },
+    {
+      "item_id": "CON-0201",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0201"
+    },
+    {
+      "item_id": "CON-0211",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0211"
+    },
+    {
+      "item_id": "CON-0221",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0221"
+    },
+    {
+      "item_id": "CON-0231",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0231"
+    },
+    {
+      "item_id": "CON-0241",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0241"
+    },
+    {
+      "item_id": "CON-0251",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0251"
+    },
+    {
+      "item_id": "CON-0261",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0261"
+    },
+    {
+      "item_id": "CON-0271",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0271"
+    },
+    {
+      "item_id": "CON-0281",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0281"
+    },
+    {
+      "item_id": "CON-0291",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0291"
+    },
+    {
+      "item_id": "CON-0301",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0301"
+    },
+    {
+      "item_id": "CON-0311",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0311"
+    },
+    {
+      "item_id": "CON-0321",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0321"
+    },
+    {
+      "item_id": "CON-0331",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0331"
+    },
+    {
+      "item_id": "CON-0341",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0341"
+    },
+    {
+      "item_id": "CON-0351",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0351"
+    },
+    {
+      "item_id": "CON-0361",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0361"
+    },
+    {
+      "item_id": "CON-0371",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0371"
+    },
+    {
+      "item_id": "CON-0381",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0381"
+    },
+    {
+      "item_id": "CON-0391",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "CON-0391"
+    },
+    {
+      "item_id": "REF-0009",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0009"
+    },
+    {
+      "item_id": "REF-0019",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0019"
+    },
+    {
+      "item_id": "REF-0029",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0029"
+    },
+    {
+      "item_id": "REF-0044",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0044"
+    },
+    {
+      "item_id": "REF-0066",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0066"
+    },
+    {
+      "item_id": "REF-0082",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0082"
+    },
+    {
+      "item_id": "REF-0100",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0100"
+    },
+    {
+      "item_id": "REF-0116",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0116"
+    },
+    {
+      "item_id": "REF-0130",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0130"
+    },
+    {
+      "item_id": "REF-0146",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0146"
+    },
+    {
+      "item_id": "REF-0178",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0178"
+    },
+    {
+      "item_id": "REF-0201",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0201"
+    },
+    {
+      "item_id": "REF-0216",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0216"
+    },
+    {
+      "item_id": "REF-0232",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0232"
+    },
+    {
+      "item_id": "REF-0244",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0244"
+    },
+    {
+      "item_id": "REF-0260",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0260"
+    },
+    {
+      "item_id": "REF-0300",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0300"
+    },
+    {
+      "item_id": "REF-0310",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0310"
+    },
+    {
+      "item_id": "REF-0320",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0320"
+    },
+    {
+      "item_id": "REF-0330",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0330"
+    },
+    {
+      "item_id": "REF-0340",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0340"
+    },
+    {
+      "item_id": "REF-0350",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0350"
+    },
+    {
+      "item_id": "REF-0366",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0366"
+    },
+    {
+      "item_id": "REF-0376",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0376"
+    },
+    {
+      "item_id": "REF-0386",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "REF-0386"
+    },
+    {
+      "item_id": "_agent2",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "_agent2"
+    },
+    {
+      "item_id": "MISSING_SPEC_02",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "MISSING_SPEC_02"
+    },
+    {
+      "item_id": "MISSING_SPEC_12",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "MISSING_SPEC_12"
+    },
+    {
+      "item_id": "MISSING_SPEC_22",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "MISSING_SPEC_22"
+    },
+    {
+      "item_id": "MISSING_SPEC_32",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "MISSING_SPEC_32"
+    },
+    {
+      "item_id": "MISSING_SPEC_42",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "MISSING_SPEC_42"
+    },
+    {
+      "item_id": "MISSING_SPEC_52",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "MISSING_SPEC_52"
+    },
+    {
+      "item_id": "MISSING_SPEC_62",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 3,
+      "title": "MISSING_SPEC_62"
+    },
+    {
+      "item_id": "YT006",
+      "group": "YOUTUBE_150",
+      "act": 4,
+      "title": "Grey previs readability"
+    },
+    {
+      "item_id": "YT016",
+      "group": "YOUTUBE_150",
+      "act": 4,
+      "title": "Palette atlas"
+    },
+    {
+      "item_id": "YT027",
+      "group": "YOUTUBE_150",
+      "act": 4,
+      "title": "Card forest and separation"
+    },
+    {
+      "item_id": "YT036",
+      "group": "YOUTUBE_150",
+      "act": 4,
+      "title": "Deep focus living layers"
+    },
+    {
+      "item_id": "YT039",
+      "group": "YOUTUBE_150",
+      "act": 4,
+      "title": "Map overlay set layout"
+    },
+    {
+      "item_id": "YT046",
+      "group": "YOUTUBE_150",
+      "act": 4,
+      "title": "AOV photo stack"
+    },
+    {
+      "item_id": "YT050",
+      "group": "YOUTUBE_150",
+      "act": 4,
+      "title": "Raster vs ray-traced"
+    },
+    {
+      "item_id": "YT081",
+      "group": "YOUTUBE_150",
+      "act": 4,
+      "title": "Beat grade and value check"
+    },
+    {
+      "item_id": "YT083",
+      "group": "YOUTUBE_150",
+      "act": 4,
+      "title": "Gradient volume fog"
+    },
+    {
+      "item_id": "YT116",
+      "group": "YOUTUBE_150",
+      "act": 4,
+      "title": "Camera-only previs"
+    },
+    {
+      "item_id": "YT130",
+      "group": "YOUTUBE_150",
+      "act": 4,
+      "title": "Ganga river water"
+    },
+    {
+      "item_id": "YT136",
+      "group": "YOUTUBE_150",
+      "act": 4,
+      "title": "Narration-first cut"
+    },
+    {
+      "item_id": "YT146",
+      "group": "YOUTUBE_150",
+      "act": 4,
+      "title": "Layered projection backdrop"
+    },
+    {
+      "item_id": "CON-0002",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0002"
+    },
+    {
+      "item_id": "CON-0012",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0012"
+    },
+    {
+      "item_id": "CON-0022",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0022"
+    },
+    {
+      "item_id": "CON-0032",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0032"
+    },
+    {
+      "item_id": "CON-0042",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0042"
+    },
+    {
+      "item_id": "CON-0052",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0052"
+    },
+    {
+      "item_id": "CON-0062",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0062"
+    },
+    {
+      "item_id": "CON-0072",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0072"
+    },
+    {
+      "item_id": "CON-0082",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0082"
+    },
+    {
+      "item_id": "CON-0092",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0092"
+    },
+    {
+      "item_id": "CON-0102",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0102"
+    },
+    {
+      "item_id": "CON-0112",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0112"
+    },
+    {
+      "item_id": "CON-0122",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0122"
+    },
+    {
+      "item_id": "CON-0132",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0132"
+    },
+    {
+      "item_id": "CON-0142",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0142"
+    },
+    {
+      "item_id": "CON-0152",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0152"
+    },
+    {
+      "item_id": "CON-0162",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0162"
+    },
+    {
+      "item_id": "CON-0172",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0172"
+    },
+    {
+      "item_id": "CON-0182",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0182"
+    },
+    {
+      "item_id": "CON-0192",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0192"
+    },
+    {
+      "item_id": "CON-0202",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0202"
+    },
+    {
+      "item_id": "CON-0212",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0212"
+    },
+    {
+      "item_id": "CON-0222",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0222"
+    },
+    {
+      "item_id": "CON-0232",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0232"
+    },
+    {
+      "item_id": "CON-0242",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0242"
+    },
+    {
+      "item_id": "CON-0252",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0252"
+    },
+    {
+      "item_id": "CON-0262",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0262"
+    },
+    {
+      "item_id": "CON-0272",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0272"
+    },
+    {
+      "item_id": "CON-0282",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0282"
+    },
+    {
+      "item_id": "CON-0292",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0292"
+    },
+    {
+      "item_id": "CON-0302",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0302"
+    },
+    {
+      "item_id": "CON-0312",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0312"
+    },
+    {
+      "item_id": "CON-0322",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0322"
+    },
+    {
+      "item_id": "CON-0332",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0332"
+    },
+    {
+      "item_id": "CON-0342",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0342"
+    },
+    {
+      "item_id": "CON-0352",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0352"
+    },
+    {
+      "item_id": "CON-0362",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0362"
+    },
+    {
+      "item_id": "CON-0372",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0372"
+    },
+    {
+      "item_id": "CON-0382",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0382"
+    },
+    {
+      "item_id": "CON-0392",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "CON-0392"
+    },
+    {
+      "item_id": "REF-0010",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0010"
+    },
+    {
+      "item_id": "REF-0020",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0020"
+    },
+    {
+      "item_id": "REF-0030",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0030"
+    },
+    {
+      "item_id": "REF-0046",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0046"
+    },
+    {
+      "item_id": "REF-0068",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0068"
+    },
+    {
+      "item_id": "REF-0083",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0083"
+    },
+    {
+      "item_id": "REF-0101",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0101"
+    },
+    {
+      "item_id": "REF-0117",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0117"
+    },
+    {
+      "item_id": "REF-0131",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0131"
+    },
+    {
+      "item_id": "REF-0147",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0147"
+    },
+    {
+      "item_id": "REF-0180",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0180"
+    },
+    {
+      "item_id": "REF-0202",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0202"
+    },
+    {
+      "item_id": "REF-0218",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0218"
+    },
+    {
+      "item_id": "REF-0233",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0233"
+    },
+    {
+      "item_id": "REF-0246",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0246"
+    },
+    {
+      "item_id": "REF-0262",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0262"
+    },
+    {
+      "item_id": "REF-0301",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0301"
+    },
+    {
+      "item_id": "REF-0311",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0311"
+    },
+    {
+      "item_id": "REF-0321",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0321"
+    },
+    {
+      "item_id": "REF-0331",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0331"
+    },
+    {
+      "item_id": "REF-0341",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0341"
+    },
+    {
+      "item_id": "REF-0351",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0351"
+    },
+    {
+      "item_id": "REF-0367",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0367"
+    },
+    {
+      "item_id": "REF-0377",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0377"
+    },
+    {
+      "item_id": "REF-0387",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "REF-0387"
+    },
+    {
+      "item_id": "_agent3",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "_agent3"
+    },
+    {
+      "item_id": "MISSING_SPEC_03",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "MISSING_SPEC_03"
+    },
+    {
+      "item_id": "MISSING_SPEC_13",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "MISSING_SPEC_13"
+    },
+    {
+      "item_id": "MISSING_SPEC_23",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "MISSING_SPEC_23"
+    },
+    {
+      "item_id": "MISSING_SPEC_33",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "MISSING_SPEC_33"
+    },
+    {
+      "item_id": "MISSING_SPEC_43",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "MISSING_SPEC_43"
+    },
+    {
+      "item_id": "MISSING_SPEC_53",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "MISSING_SPEC_53"
+    },
+    {
+      "item_id": "MISSING_SPEC_63",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 4,
+      "title": "MISSING_SPEC_63"
+    },
+    {
+      "item_id": "YT003",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Layered glow montage"
+    },
+    {
+      "item_id": "YT007",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Mesh audit of AI-made 3D"
+    },
+    {
+      "item_id": "YT017",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Depth layer passes"
+    },
+    {
+      "item_id": "YT028",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Blockout to backlit reveal"
+    },
+    {
+      "item_id": "YT029",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Fire flicker and halation"
+    },
+    {
+      "item_id": "YT033",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Petal manifestation"
+    },
+    {
+      "item_id": "YT037",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Prop weight and grip layers"
+    },
+    {
+      "item_id": "YT045",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Scale atmosphere layers"
+    },
+    {
+      "item_id": "YT047",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Prompt knobs as variations"
+    },
+    {
+      "item_id": "YT067",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Cine light recipes"
+    },
+    {
+      "item_id": "YT069",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Wiggle follow-through"
+    },
+    {
+      "item_id": "YT074",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Vishvarupa reveal"
+    },
+    {
+      "item_id": "YT077",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Dailies loop"
+    },
+    {
+      "item_id": "YT087",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Cell-bomb ground"
+    },
+    {
+      "item_id": "YT097",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Camera-projected paint-over"
+    },
+    {
+      "item_id": "YT107",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Growing asymmetry bands"
+    },
+    {
+      "item_id": "YT109",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Scale cues kit"
+    },
+    {
+      "item_id": "YT115",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Indra and Varuna light registers"
+    },
+    {
+      "item_id": "YT120",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Camera brief to Blender"
+    },
+    {
+      "item_id": "YT126",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Hero wardrobe slots"
+    },
+    {
+      "item_id": "YT134",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Scale giants line-up"
+    },
+    {
+      "item_id": "YT135",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Hybrid 3D set, 2D figure"
+    },
+    {
+      "item_id": "YT137",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Agent light loop"
+    },
+    {
+      "item_id": "YT142",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Colossal reveal from behind"
+    },
+    {
+      "item_id": "YT144",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Blend file x-ray"
+    },
+    {
+      "item_id": "YT147",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Turnaround sheet split"
+    },
+    {
+      "item_id": "YT151",
+      "group": "YOUTUBE_150",
+      "act": 5,
+      "title": "Painted ring halo FX"
+    },
+    {
+      "item_id": "CON-0003",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0003"
+    },
+    {
+      "item_id": "CON-0013",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0013"
+    },
+    {
+      "item_id": "CON-0023",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0023"
+    },
+    {
+      "item_id": "CON-0033",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0033"
+    },
+    {
+      "item_id": "CON-0043",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0043"
+    },
+    {
+      "item_id": "CON-0053",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0053"
+    },
+    {
+      "item_id": "CON-0063",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0063"
+    },
+    {
+      "item_id": "CON-0073",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0073"
+    },
+    {
+      "item_id": "CON-0083",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0083"
+    },
+    {
+      "item_id": "CON-0093",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0093"
+    },
+    {
+      "item_id": "CON-0103",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0103"
+    },
+    {
+      "item_id": "CON-0113",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0113"
+    },
+    {
+      "item_id": "CON-0123",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0123"
+    },
+    {
+      "item_id": "CON-0133",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0133"
+    },
+    {
+      "item_id": "CON-0143",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0143"
+    },
+    {
+      "item_id": "CON-0153",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0153"
+    },
+    {
+      "item_id": "CON-0163",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0163"
+    },
+    {
+      "item_id": "CON-0173",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0173"
+    },
+    {
+      "item_id": "CON-0183",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0183"
+    },
+    {
+      "item_id": "CON-0193",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0193"
+    },
+    {
+      "item_id": "CON-0203",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0203"
+    },
+    {
+      "item_id": "CON-0213",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0213"
+    },
+    {
+      "item_id": "CON-0223",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0223"
+    },
+    {
+      "item_id": "CON-0233",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0233"
+    },
+    {
+      "item_id": "CON-0243",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0243"
+    },
+    {
+      "item_id": "CON-0253",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0253"
+    },
+    {
+      "item_id": "CON-0263",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0263"
+    },
+    {
+      "item_id": "CON-0273",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0273"
+    },
+    {
+      "item_id": "CON-0283",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0283"
+    },
+    {
+      "item_id": "CON-0293",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0293"
+    },
+    {
+      "item_id": "CON-0303",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0303"
+    },
+    {
+      "item_id": "CON-0313",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0313"
+    },
+    {
+      "item_id": "CON-0323",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0323"
+    },
+    {
+      "item_id": "CON-0333",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0333"
+    },
+    {
+      "item_id": "CON-0343",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0343"
+    },
+    {
+      "item_id": "CON-0353",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0353"
+    },
+    {
+      "item_id": "CON-0363",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0363"
+    },
+    {
+      "item_id": "CON-0373",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0373"
+    },
+    {
+      "item_id": "CON-0383",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "CON-0383"
+    },
+    {
+      "item_id": "REF-0001",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0001"
+    },
+    {
+      "item_id": "REF-0011",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0011"
+    },
+    {
+      "item_id": "REF-0021",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0021"
+    },
+    {
+      "item_id": "REF-0031",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0031"
+    },
+    {
+      "item_id": "REF-0049",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0049"
+    },
+    {
+      "item_id": "REF-0069",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0069"
+    },
+    {
+      "item_id": "REF-0085",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0085"
+    },
+    {
+      "item_id": "REF-0102",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0102"
+    },
+    {
+      "item_id": "REF-0118",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0118"
+    },
+    {
+      "item_id": "REF-0132",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0132"
+    },
+    {
+      "item_id": "REF-0148",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0148"
+    },
+    {
+      "item_id": "REF-0182",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0182"
+    },
+    {
+      "item_id": "REF-0203",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0203"
+    },
+    {
+      "item_id": "REF-0221",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0221"
+    },
+    {
+      "item_id": "REF-0235",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0235"
+    },
+    {
+      "item_id": "REF-0247",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0247"
+    },
+    {
+      "item_id": "REF-0264",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0264"
+    },
+    {
+      "item_id": "REF-0302",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0302"
+    },
+    {
+      "item_id": "REF-0312",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0312"
+    },
+    {
+      "item_id": "REF-0322",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0322"
+    },
+    {
+      "item_id": "REF-0332",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0332"
+    },
+    {
+      "item_id": "REF-0342",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0342"
+    },
+    {
+      "item_id": "REF-0352",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0352"
+    },
+    {
+      "item_id": "REF-0368",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0368"
+    },
+    {
+      "item_id": "REF-0378",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0378"
+    },
+    {
+      "item_id": "REF-0388",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "REF-0388"
+    },
+    {
+      "item_id": "_agent4",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "_agent4"
+    },
+    {
+      "item_id": "MISSING_SPEC_04",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "MISSING_SPEC_04"
+    },
+    {
+      "item_id": "MISSING_SPEC_14",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "MISSING_SPEC_14"
+    },
+    {
+      "item_id": "MISSING_SPEC_24",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "MISSING_SPEC_24"
+    },
+    {
+      "item_id": "MISSING_SPEC_34",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "MISSING_SPEC_34"
+    },
+    {
+      "item_id": "MISSING_SPEC_44",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "MISSING_SPEC_44"
+    },
+    {
+      "item_id": "MISSING_SPEC_54",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 5,
+      "title": "MISSING_SPEC_54"
+    },
+    {
+      "item_id": "YT008",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Look-dev light rig"
+    },
+    {
+      "item_id": "YT013",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Sculpt repair prep"
+    },
+    {
+      "item_id": "YT018",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Rig audit"
+    },
+    {
+      "item_id": "YT024",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Shot detail map"
+    },
+    {
+      "item_id": "YT042",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Hero head to digital-human route"
+    },
+    {
+      "item_id": "YT048",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Camera-move library"
+    },
+    {
+      "item_id": "YT053",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Bounce and roughness ladder"
+    },
+    {
+      "item_id": "YT058",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Face flipbook rig"
+    },
+    {
+      "item_id": "YT061",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Chariot path and projection"
+    },
+    {
+      "item_id": "YT078",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Per-hero light rig"
+    },
+    {
+      "item_id": "YT086",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Chariot speed cheat rig"
+    },
+    {
+      "item_id": "YT088",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Sky plate comp"
+    },
+    {
+      "item_id": "YT108",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Parts-first creature rig"
+    },
+    {
+      "item_id": "YT118",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Clay base library"
+    },
+    {
+      "item_id": "YT128",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Crowd motion variety"
+    },
+    {
+      "item_id": "YT148",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "Correctives and face controls"
+    },
+    {
+      "item_id": "YT149",
+      "group": "YOUTUBE_150",
+      "act": 6,
+      "title": "High to low bake + eyes"
+    },
+    {
+      "item_id": "CON-0004",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0004"
+    },
+    {
+      "item_id": "CON-0014",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0014"
+    },
+    {
+      "item_id": "CON-0024",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0024"
+    },
+    {
+      "item_id": "CON-0034",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0034"
+    },
+    {
+      "item_id": "CON-0044",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0044"
+    },
+    {
+      "item_id": "CON-0054",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0054"
+    },
+    {
+      "item_id": "CON-0064",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0064"
+    },
+    {
+      "item_id": "CON-0074",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0074"
+    },
+    {
+      "item_id": "CON-0084",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0084"
+    },
+    {
+      "item_id": "CON-0094",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0094"
+    },
+    {
+      "item_id": "CON-0104",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0104"
+    },
+    {
+      "item_id": "CON-0114",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0114"
+    },
+    {
+      "item_id": "CON-0124",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0124"
+    },
+    {
+      "item_id": "CON-0134",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0134"
+    },
+    {
+      "item_id": "CON-0144",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0144"
+    },
+    {
+      "item_id": "CON-0154",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0154"
+    },
+    {
+      "item_id": "CON-0164",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0164"
+    },
+    {
+      "item_id": "CON-0174",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0174"
+    },
+    {
+      "item_id": "CON-0184",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0184"
+    },
+    {
+      "item_id": "CON-0194",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0194"
+    },
+    {
+      "item_id": "CON-0204",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0204"
+    },
+    {
+      "item_id": "CON-0214",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0214"
+    },
+    {
+      "item_id": "CON-0224",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0224"
+    },
+    {
+      "item_id": "CON-0234",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0234"
+    },
+    {
+      "item_id": "CON-0244",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0244"
+    },
+    {
+      "item_id": "CON-0254",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0254"
+    },
+    {
+      "item_id": "CON-0264",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0264"
+    },
+    {
+      "item_id": "CON-0274",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0274"
+    },
+    {
+      "item_id": "CON-0284",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0284"
+    },
+    {
+      "item_id": "CON-0294",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0294"
+    },
+    {
+      "item_id": "CON-0304",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0304"
+    },
+    {
+      "item_id": "CON-0314",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0314"
+    },
+    {
+      "item_id": "CON-0324",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0324"
+    },
+    {
+      "item_id": "CON-0334",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0334"
+    },
+    {
+      "item_id": "CON-0344",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0344"
+    },
+    {
+      "item_id": "CON-0354",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0354"
+    },
+    {
+      "item_id": "CON-0364",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0364"
+    },
+    {
+      "item_id": "CON-0374",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0374"
+    },
+    {
+      "item_id": "CON-0384",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "CON-0384"
+    },
+    {
+      "item_id": "REF-0002",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0002"
+    },
+    {
+      "item_id": "REF-0012",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0012"
+    },
+    {
+      "item_id": "REF-0022",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0022"
+    },
+    {
+      "item_id": "REF-0032",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0032"
+    },
+    {
+      "item_id": "REF-0050",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0050"
+    },
+    {
+      "item_id": "REF-0072",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0072"
+    },
+    {
+      "item_id": "REF-0086",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0086"
+    },
+    {
+      "item_id": "REF-0103",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0103"
+    },
+    {
+      "item_id": "REF-0119",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0119"
+    },
+    {
+      "item_id": "REF-0133",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0133"
+    },
+    {
+      "item_id": "REF-0149",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0149"
+    },
+    {
+      "item_id": "REF-0183",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0183"
+    },
+    {
+      "item_id": "REF-0206",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0206"
+    },
+    {
+      "item_id": "REF-0222",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0222"
+    },
+    {
+      "item_id": "REF-0236",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0236"
+    },
+    {
+      "item_id": "REF-0251",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0251"
+    },
+    {
+      "item_id": "REF-0268",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0268"
+    },
+    {
+      "item_id": "REF-0303",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0303"
+    },
+    {
+      "item_id": "REF-0313",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0313"
+    },
+    {
+      "item_id": "REF-0323",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0323"
+    },
+    {
+      "item_id": "REF-0333",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0333"
+    },
+    {
+      "item_id": "REF-0343",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0343"
+    },
+    {
+      "item_id": "REF-0353",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0353"
+    },
+    {
+      "item_id": "REF-0369",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0369"
+    },
+    {
+      "item_id": "REF-0379",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0379"
+    },
+    {
+      "item_id": "REF-0389",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "REF-0389"
+    },
+    {
+      "item_id": "_agent5",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "_agent5"
+    },
+    {
+      "item_id": "MISSING_SPEC_05",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "MISSING_SPEC_05"
+    },
+    {
+      "item_id": "MISSING_SPEC_15",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "MISSING_SPEC_15"
+    },
+    {
+      "item_id": "MISSING_SPEC_25",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "MISSING_SPEC_25"
+    },
+    {
+      "item_id": "MISSING_SPEC_35",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "MISSING_SPEC_35"
+    },
+    {
+      "item_id": "MISSING_SPEC_45",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "MISSING_SPEC_45"
+    },
+    {
+      "item_id": "MISSING_SPEC_55",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 6,
+      "title": "MISSING_SPEC_55"
+    },
+    {
+      "item_id": "YT004",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Yantra war machine"
+    },
+    {
+      "item_id": "YT009",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Twelve principles pass"
+    },
+    {
+      "item_id": "YT010",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Grease Pencil FX on twos"
+    },
+    {
+      "item_id": "YT035",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Eyelines and sim pre-roll"
+    },
+    {
+      "item_id": "YT049",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Plate match haze"
+    },
+    {
+      "item_id": "YT051",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Tiny network light mask"
+    },
+    {
+      "item_id": "YT052",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Alpha fringe check"
+    },
+    {
+      "item_id": "YT057",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Arrow ballistics"
+    },
+    {
+      "item_id": "YT059",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Lens ladder"
+    },
+    {
+      "item_id": "YT062",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Sculpt paint reference sheet"
+    },
+    {
+      "item_id": "YT070",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Frame-by-frame scaffold"
+    },
+    {
+      "item_id": "YT072",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "FX frame budget"
+    },
+    {
+      "item_id": "YT082",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Lac house collapse"
+    },
+    {
+      "item_id": "YT093",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Flat fire arc"
+    },
+    {
+      "item_id": "YT099",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Reusable light systems"
+    },
+    {
+      "item_id": "YT101",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Squash control arrival"
+    },
+    {
+      "item_id": "YT113",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Silhouette values + camera budget"
+    },
+    {
+      "item_id": "YT117",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Daily drill"
+    },
+    {
+      "item_id": "YT127",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Battle atmosphere"
+    },
+    {
+      "item_id": "YT129",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Wrap to base head"
+    },
+    {
+      "item_id": "YT139",
+      "group": "YOUTUBE_150",
+      "act": 7,
+      "title": "Painted hull on twos"
+    },
+    {
+      "item_id": "CON-0005",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0005"
+    },
+    {
+      "item_id": "CON-0015",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0015"
+    },
+    {
+      "item_id": "CON-0025",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0025"
+    },
+    {
+      "item_id": "CON-0035",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0035"
+    },
+    {
+      "item_id": "CON-0045",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0045"
+    },
+    {
+      "item_id": "CON-0055",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0055"
+    },
+    {
+      "item_id": "CON-0065",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0065"
+    },
+    {
+      "item_id": "CON-0075",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0075"
+    },
+    {
+      "item_id": "CON-0085",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0085"
+    },
+    {
+      "item_id": "CON-0095",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0095"
+    },
+    {
+      "item_id": "CON-0105",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0105"
+    },
+    {
+      "item_id": "CON-0115",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0115"
+    },
+    {
+      "item_id": "CON-0125",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0125"
+    },
+    {
+      "item_id": "CON-0135",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0135"
+    },
+    {
+      "item_id": "CON-0145",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0145"
+    },
+    {
+      "item_id": "CON-0155",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0155"
+    },
+    {
+      "item_id": "CON-0165",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0165"
+    },
+    {
+      "item_id": "CON-0175",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0175"
+    },
+    {
+      "item_id": "CON-0185",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0185"
+    },
+    {
+      "item_id": "CON-0195",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0195"
+    },
+    {
+      "item_id": "CON-0205",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0205"
+    },
+    {
+      "item_id": "CON-0215",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0215"
+    },
+    {
+      "item_id": "CON-0225",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0225"
+    },
+    {
+      "item_id": "CON-0235",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0235"
+    },
+    {
+      "item_id": "CON-0245",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0245"
+    },
+    {
+      "item_id": "CON-0255",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0255"
+    },
+    {
+      "item_id": "CON-0265",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0265"
+    },
+    {
+      "item_id": "CON-0275",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0275"
+    },
+    {
+      "item_id": "CON-0285",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0285"
+    },
+    {
+      "item_id": "CON-0295",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0295"
+    },
+    {
+      "item_id": "CON-0305",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0305"
+    },
+    {
+      "item_id": "CON-0315",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0315"
+    },
+    {
+      "item_id": "CON-0325",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0325"
+    },
+    {
+      "item_id": "CON-0335",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0335"
+    },
+    {
+      "item_id": "CON-0345",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0345"
+    },
+    {
+      "item_id": "CON-0355",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0355"
+    },
+    {
+      "item_id": "CON-0365",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0365"
+    },
+    {
+      "item_id": "CON-0375",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0375"
+    },
+    {
+      "item_id": "CON-0385",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "CON-0385"
+    },
+    {
+      "item_id": "REF-0003",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0003"
+    },
+    {
+      "item_id": "REF-0013",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0013"
+    },
+    {
+      "item_id": "REF-0023",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0023"
+    },
+    {
+      "item_id": "REF-0034",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0034"
+    },
+    {
+      "item_id": "REF-0054",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0054"
+    },
+    {
+      "item_id": "REF-0074",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0074"
+    },
+    {
+      "item_id": "REF-0088",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0088"
+    },
+    {
+      "item_id": "REF-0104",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0104"
+    },
+    {
+      "item_id": "REF-0120",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0120"
+    },
+    {
+      "item_id": "REF-0134",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0134"
+    },
+    {
+      "item_id": "REF-0150",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0150"
+    },
+    {
+      "item_id": "REF-0195",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0195"
+    },
+    {
+      "item_id": "REF-0207",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0207"
+    },
+    {
+      "item_id": "REF-0223",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0223"
+    },
+    {
+      "item_id": "REF-0237",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0237"
+    },
+    {
+      "item_id": "REF-0253",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0253"
+    },
+    {
+      "item_id": "REF-0270",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0270"
+    },
+    {
+      "item_id": "REF-0304",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0304"
+    },
+    {
+      "item_id": "REF-0314",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0314"
+    },
+    {
+      "item_id": "REF-0324",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0324"
+    },
+    {
+      "item_id": "REF-0334",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0334"
+    },
+    {
+      "item_id": "REF-0344",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0344"
+    },
+    {
+      "item_id": "REF-0354",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0354"
+    },
+    {
+      "item_id": "REF-0370",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0370"
+    },
+    {
+      "item_id": "REF-0380",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0380"
+    },
+    {
+      "item_id": "REF-0390",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "REF-0390"
+    },
+    {
+      "item_id": "_s1",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "_s1"
+    },
+    {
+      "item_id": "MISSING_SPEC_06",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "MISSING_SPEC_06"
+    },
+    {
+      "item_id": "MISSING_SPEC_16",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "MISSING_SPEC_16"
+    },
+    {
+      "item_id": "MISSING_SPEC_26",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "MISSING_SPEC_26"
+    },
+    {
+      "item_id": "MISSING_SPEC_36",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "MISSING_SPEC_36"
+    },
+    {
+      "item_id": "MISSING_SPEC_46",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "MISSING_SPEC_46"
+    },
+    {
+      "item_id": "MISSING_SPEC_56",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 7,
+      "title": "MISSING_SPEC_56"
+    },
+    {
+      "item_id": "YT020",
+      "group": "YOUTUBE_150",
+      "act": 8,
+      "title": "Arc and spacing check"
+    },
+    {
+      "item_id": "YT026",
+      "group": "YOUTUBE_150",
+      "act": 8,
+      "title": "Colour models by beat"
+    },
+    {
+      "item_id": "YT060",
+      "group": "YOUTUBE_150",
+      "act": 8,
+      "title": "Transition plan"
+    },
+    {
+      "item_id": "YT080",
+      "group": "YOUTUBE_150",
+      "act": 8,
+      "title": "Reference pose kit"
+    },
+    {
+      "item_id": "YT085",
+      "group": "YOUTUBE_150",
+      "act": 8,
+      "title": "Dynamic paint ground"
+    },
+    {
+      "item_id": "YT090",
+      "group": "YOUTUBE_150",
+      "act": 8,
+      "title": "Crowd cards"
+    },
+    {
+      "item_id": "YT110",
+      "group": "YOUTUBE_150",
+      "act": 8,
+      "title": "Matte from phone reference"
+    },
+    {
+      "item_id": "YT140",
+      "group": "YOUTUBE_150",
+      "act": 8,
+      "title": "Image to blockout"
+    },
+    {
+      "item_id": "YT150",
+      "group": "YOUTUBE_150",
+      "act": 8,
+      "title": "Cast scale audit"
+    },
+    {
+      "item_id": "CON-0006",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0006"
+    },
+    {
+      "item_id": "CON-0016",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0016"
+    },
+    {
+      "item_id": "CON-0026",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0026"
+    },
+    {
+      "item_id": "CON-0036",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0036"
+    },
+    {
+      "item_id": "CON-0046",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0046"
+    },
+    {
+      "item_id": "CON-0056",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0056"
+    },
+    {
+      "item_id": "CON-0066",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0066"
+    },
+    {
+      "item_id": "CON-0076",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0076"
+    },
+    {
+      "item_id": "CON-0086",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0086"
+    },
+    {
+      "item_id": "CON-0096",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0096"
+    },
+    {
+      "item_id": "CON-0106",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0106"
+    },
+    {
+      "item_id": "CON-0116",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0116"
+    },
+    {
+      "item_id": "CON-0126",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0126"
+    },
+    {
+      "item_id": "CON-0136",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0136"
+    },
+    {
+      "item_id": "CON-0146",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0146"
+    },
+    {
+      "item_id": "CON-0156",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0156"
+    },
+    {
+      "item_id": "CON-0166",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0166"
+    },
+    {
+      "item_id": "CON-0176",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0176"
+    },
+    {
+      "item_id": "CON-0186",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0186"
+    },
+    {
+      "item_id": "CON-0196",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0196"
+    },
+    {
+      "item_id": "CON-0206",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0206"
+    },
+    {
+      "item_id": "CON-0216",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0216"
+    },
+    {
+      "item_id": "CON-0226",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0226"
+    },
+    {
+      "item_id": "CON-0236",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0236"
+    },
+    {
+      "item_id": "CON-0246",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0246"
+    },
+    {
+      "item_id": "CON-0256",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0256"
+    },
+    {
+      "item_id": "CON-0266",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0266"
+    },
+    {
+      "item_id": "CON-0276",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0276"
+    },
+    {
+      "item_id": "CON-0286",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0286"
+    },
+    {
+      "item_id": "CON-0296",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0296"
+    },
+    {
+      "item_id": "CON-0306",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0306"
+    },
+    {
+      "item_id": "CON-0316",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0316"
+    },
+    {
+      "item_id": "CON-0326",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0326"
+    },
+    {
+      "item_id": "CON-0336",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0336"
+    },
+    {
+      "item_id": "CON-0346",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0346"
+    },
+    {
+      "item_id": "CON-0356",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0356"
+    },
+    {
+      "item_id": "CON-0366",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0366"
+    },
+    {
+      "item_id": "CON-0376",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0376"
+    },
+    {
+      "item_id": "CON-0386",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "CON-0386"
+    },
+    {
+      "item_id": "REF-0004",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0004"
+    },
+    {
+      "item_id": "REF-0014",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0014"
+    },
+    {
+      "item_id": "REF-0024",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0024"
+    },
+    {
+      "item_id": "REF-0035",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0035"
+    },
+    {
+      "item_id": "REF-0057",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0057"
+    },
+    {
+      "item_id": "REF-0076",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0076"
+    },
+    {
+      "item_id": "REF-0090",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0090"
+    },
+    {
+      "item_id": "REF-0108",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0108"
+    },
+    {
+      "item_id": "REF-0121",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0121"
+    },
+    {
+      "item_id": "REF-0135",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0135"
+    },
+    {
+      "item_id": "REF-0155",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0155"
+    },
+    {
+      "item_id": "REF-0196",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0196"
+    },
+    {
+      "item_id": "REF-0208",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0208"
+    },
+    {
+      "item_id": "REF-0225",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0225"
+    },
+    {
+      "item_id": "REF-0238",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0238"
+    },
+    {
+      "item_id": "REF-0254",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0254"
+    },
+    {
+      "item_id": "REF-0273",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0273"
+    },
+    {
+      "item_id": "REF-0305",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0305"
+    },
+    {
+      "item_id": "REF-0315",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0315"
+    },
+    {
+      "item_id": "REF-0325",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0325"
+    },
+    {
+      "item_id": "REF-0335",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0335"
+    },
+    {
+      "item_id": "REF-0345",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0345"
+    },
+    {
+      "item_id": "REF-0355",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0355"
+    },
+    {
+      "item_id": "REF-0371",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0371"
+    },
+    {
+      "item_id": "REF-0381",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0381"
+    },
+    {
+      "item_id": "REF-0391",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "REF-0391"
+    },
+    {
+      "item_id": "_s2",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "_s2"
+    },
+    {
+      "item_id": "MISSING_SPEC_07",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "MISSING_SPEC_07"
+    },
+    {
+      "item_id": "MISSING_SPEC_17",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "MISSING_SPEC_17"
+    },
+    {
+      "item_id": "MISSING_SPEC_27",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "MISSING_SPEC_27"
+    },
+    {
+      "item_id": "MISSING_SPEC_37",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "MISSING_SPEC_37"
+    },
+    {
+      "item_id": "MISSING_SPEC_47",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "MISSING_SPEC_47"
+    },
+    {
+      "item_id": "MISSING_SPEC_57",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 8,
+      "title": "MISSING_SPEC_57"
+    },
+    {
+      "item_id": "YT011",
+      "group": "YOUTUBE_150",
+      "act": 9,
+      "title": "Unlit painted set + reference cube"
+    },
+    {
+      "item_id": "YT021",
+      "group": "YOUTUBE_150",
+      "act": 9,
+      "title": "Phone reference + tracker"
+    },
+    {
+      "item_id": "YT041",
+      "group": "YOUTUBE_150",
+      "act": 9,
+      "title": "Screen direction check"
+    },
+    {
+      "item_id": "YT071",
+      "group": "YOUTUBE_150",
+      "act": 9,
+      "title": "Deform stretch map"
+    },
+    {
+      "item_id": "YT091",
+      "group": "YOUTUBE_150",
+      "act": 9,
+      "title": "Cheap muscle jiggle"
+    },
+    {
+      "item_id": "YT131",
+      "group": "YOUTUBE_150",
+      "act": 9,
+      "title": "Crew long-run snapshots"
+    },
+    {
+      "item_id": "YT141",
+      "group": "YOUTUBE_150",
+      "act": 9,
+      "title": "Sketch over the set"
+    },
+    {
+      "item_id": "CON-0007",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0007"
+    },
+    {
+      "item_id": "CON-0017",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0017"
+    },
+    {
+      "item_id": "CON-0027",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0027"
+    },
+    {
+      "item_id": "CON-0037",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0037"
+    },
+    {
+      "item_id": "CON-0047",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0047"
+    },
+    {
+      "item_id": "CON-0057",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0057"
+    },
+    {
+      "item_id": "CON-0067",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0067"
+    },
+    {
+      "item_id": "CON-0077",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0077"
+    },
+    {
+      "item_id": "CON-0087",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0087"
+    },
+    {
+      "item_id": "CON-0097",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0097"
+    },
+    {
+      "item_id": "CON-0107",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0107"
+    },
+    {
+      "item_id": "CON-0117",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0117"
+    },
+    {
+      "item_id": "CON-0127",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0127"
+    },
+    {
+      "item_id": "CON-0137",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0137"
+    },
+    {
+      "item_id": "CON-0147",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0147"
+    },
+    {
+      "item_id": "CON-0157",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0157"
+    },
+    {
+      "item_id": "CON-0167",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0167"
+    },
+    {
+      "item_id": "CON-0177",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0177"
+    },
+    {
+      "item_id": "CON-0187",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0187"
+    },
+    {
+      "item_id": "CON-0197",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0197"
+    },
+    {
+      "item_id": "CON-0207",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0207"
+    },
+    {
+      "item_id": "CON-0217",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0217"
+    },
+    {
+      "item_id": "CON-0227",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0227"
+    },
+    {
+      "item_id": "CON-0237",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0237"
+    },
+    {
+      "item_id": "CON-0247",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0247"
+    },
+    {
+      "item_id": "CON-0257",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0257"
+    },
+    {
+      "item_id": "CON-0267",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0267"
+    },
+    {
+      "item_id": "CON-0277",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0277"
+    },
+    {
+      "item_id": "CON-0287",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0287"
+    },
+    {
+      "item_id": "CON-0297",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0297"
+    },
+    {
+      "item_id": "CON-0307",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0307"
+    },
+    {
+      "item_id": "CON-0317",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0317"
+    },
+    {
+      "item_id": "CON-0327",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0327"
+    },
+    {
+      "item_id": "CON-0337",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0337"
+    },
+    {
+      "item_id": "CON-0347",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0347"
+    },
+    {
+      "item_id": "CON-0357",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0357"
+    },
+    {
+      "item_id": "CON-0367",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0367"
+    },
+    {
+      "item_id": "CON-0377",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0377"
+    },
+    {
+      "item_id": "CON-0387",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "CON-0387"
+    },
+    {
+      "item_id": "REF-0005",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0005"
+    },
+    {
+      "item_id": "REF-0015",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0015"
+    },
+    {
+      "item_id": "REF-0025",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0025"
+    },
+    {
+      "item_id": "REF-0036",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0036"
+    },
+    {
+      "item_id": "REF-0059",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0059"
+    },
+    {
+      "item_id": "REF-0077",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0077"
+    },
+    {
+      "item_id": "REF-0092",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0092"
+    },
+    {
+      "item_id": "REF-0109",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0109"
+    },
+    {
+      "item_id": "REF-0122",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0122"
+    },
+    {
+      "item_id": "REF-0140",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0140"
+    },
+    {
+      "item_id": "REF-0162",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0162"
+    },
+    {
+      "item_id": "REF-0197",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0197"
+    },
+    {
+      "item_id": "REF-0209",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0209"
+    },
+    {
+      "item_id": "REF-0226",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0226"
+    },
+    {
+      "item_id": "REF-0239",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0239"
+    },
+    {
+      "item_id": "REF-0256",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0256"
+    },
+    {
+      "item_id": "REF-0275",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0275"
+    },
+    {
+      "item_id": "REF-0306",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0306"
+    },
+    {
+      "item_id": "REF-0316",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0316"
+    },
+    {
+      "item_id": "REF-0326",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0326"
+    },
+    {
+      "item_id": "REF-0336",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0336"
+    },
+    {
+      "item_id": "REF-0346",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0346"
+    },
+    {
+      "item_id": "REF-0356",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0356"
+    },
+    {
+      "item_id": "REF-0372",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0372"
+    },
+    {
+      "item_id": "REF-0382",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0382"
+    },
+    {
+      "item_id": "REF-0392",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "REF-0392"
+    },
+    {
+      "item_id": "_s3",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "_s3"
+    },
+    {
+      "item_id": "MISSING_SPEC_08",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "MISSING_SPEC_08"
+    },
+    {
+      "item_id": "MISSING_SPEC_18",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "MISSING_SPEC_18"
+    },
+    {
+      "item_id": "MISSING_SPEC_28",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "MISSING_SPEC_28"
+    },
+    {
+      "item_id": "MISSING_SPEC_38",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "MISSING_SPEC_38"
+    },
+    {
+      "item_id": "MISSING_SPEC_48",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "MISSING_SPEC_48"
+    },
+    {
+      "item_id": "MISSING_SPEC_58",
+      "group": "CONCEPT_REBUILD_722",
+      "act": 9,
+      "title": "MISSING_SPEC_58"
+    }
+  ]
+}

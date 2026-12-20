@@ -1,0 +1,24 @@
+{
+  "name": "projects/1051787994306/locations/global/batchPredictionJobs/6186047993498566656",
+  "displayName": "mahabharat-yt-ig-864-nano-banana-3-1k",
+  "model": "publishers/google/models/gemini-nano-banana-3",
+  "inputConfig": {
+    "instancesFormat": "jsonl",
+    "gcsSource": {
+      "uris": [
+        "gs://mahabharat-af5-archive/vertex_batch_1234/batch_yt_ig_clean.jsonl"
+      ]
+    }
+  },
+  "outputConfig": {
+    "predictionsFormat": "jsonl",
+    "gcsDestination": {
+      "outputUriPrefix": "gs://mahabharat-af5-archive/vertex_batch_1234/out_864_nb3/"
+    }
+  },
+  "state": "JOB_STATE_PENDING",
+  "createTime": "2026-12-20T15:34:05.195837Z",
+  "updateTime": "2026-12-20T15:34:05.195837Z",
+  "encryptionSpec": {},
+  "modelVersionId": "1"
+}

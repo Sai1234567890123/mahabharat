@@ -169,732 +169,732 @@
 | `1117` | `YT131` | **A9** | Crew long-run snapshots | [Opus 5.5 Built this GAME in ONE week!](https://youtu.be/wC1fi3l0i7k) | Code Bear | Channel / business | Done | `s6e19_the_wheel_formation` / `E19-15-01` / `arjuna, krishna` |
 | `1118` | `YT141` | **A9** | Sketch over the set | [Criterion Concept Art Using Blender's GREASE PENCIL ft. James Lewis-Vines / TVP Podcast #3](https://youtu.be/Juxy7-Ky6xg) | The VFX Process | 3D / Blender | Done | `s6e21_the_anjalika` / `E21-14-04` / `karna` |
 
-## 3. All 722 Instagram Reel / Rebuild Concepts (`392 CON + 330 REF`)
+## 3. All 722 Instagram Reel / Rebuild Concepts (`392 CON + 330 REF` — With Real Reel URLs & Concepts Used)
 
-| # | ID | Act | Orig Shot | Status | Rating | Title / Note |
-|---:|---|---:|---|---|---|---|
-| `0015` | `CON-0008` | **A0** | `MT004` | `SCORED_PASS` | — | CON-0008 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0016` | `CON-0018` | **A0** | `MT005` | `SCORED_PASS` | — | CON-0018 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0017` | `CON-0028` | **A0** | `MT006` | `SCORED_PASS` | — | CON-0028 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0018` | `CON-0038` | **A0** | `MT007` | `SCORED_PASS` | — | CON-0038 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0019` | `CON-0048` | **A0** | `MT008` | `SCORED_PASS` | — | CON-0048 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0020` | `CON-0058` | **A0** | `MT009` | `SPEC_READY_UNRENDERED` | — | CON-0058 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0021` | `CON-0068` | **A0** | `MT010` | `SPEC_READY_UNRENDERED` | — | CON-0068 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0022` | `CON-0078` | **A0** | `MT011` | `SPEC_READY_UNRENDERED` | — | CON-0078 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0023` | `CON-0088` | **A0** | `MT012` | `SCORED_PASS` | — | CON-0088 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0024` | `CON-0098` | **A0** | `MT013` | `SCORED_PASS` | — | CON-0098 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0025` | `CON-0108` | **A0** | `MT014` | `SCORED_PASS` | — | CON-0108 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0026` | `CON-0118` | **A0** | `MT015` | `SCORED_PASS` | — | CON-0118 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0027` | `CON-0128` | **A0** | `MT016` | `SCORED_PASS` | — | CON-0128 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0028` | `CON-0138` | **A0** | `MT017` | `SPEC_READY_UNRENDERED` | — | CON-0138 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0029` | `CON-0148` | **A0** | `MT018` | `SPEC_READY_UNRENDERED` | — | CON-0148 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0030` | `CON-0158` | **A0** | `MT019` | `SCORED_PASS` | — | CON-0158 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0031` | `CON-0168` | **A0** | `MT020` | `SCORED_PASS` | — | CON-0168 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0032` | `CON-0178` | **A0** | `MT021` | `SCORED_PASS` | — | CON-0178 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0033` | `CON-0188` | **A0** | `MT022` | `SCORED_PASS` | — | CON-0188 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0034` | `CON-0198` | **A0** | `MT023` | `SCORED_PASS` | — | CON-0198 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0035` | `CON-0208` | **A0** | `MT024` | `SPEC_READY_UNRENDERED` | — | CON-0208 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0036` | `CON-0218` | **A0** | `MT025` | `SPEC_READY_UNRENDERED` | — | CON-0218 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0037` | `CON-0228` | **A0** | `MT026` | `SPEC_READY_UNRENDERED` | — | CON-0228 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0038` | `CON-0238` | **A0** | `MT027` | `SCORED_PASS` | — | CON-0238 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0039` | `CON-0248` | **A0** | `MT028` | `SCORED_PASS` | — | CON-0248 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0040` | `CON-0258` | **A0** | `MT001` | `SCORED_PASS` | — | CON-0258 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0041` | `CON-0268` | **A0** | `MT002` | `SCORED_PASS` | — | CON-0268 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0042` | `CON-0278` | **A0** | `MT003` | `SCORED_PASS` | — | CON-0278 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0043` | `CON-0288` | **A0** | `MT004` | `SPEC_READY_UNRENDERED` | — | CON-0288 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0044` | `CON-0298` | **A0** | `MT005` | `SPEC_READY_UNRENDERED` | — | CON-0298 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0045` | `CON-0308` | **A0** | `MT006` | `SPEC_READY_UNRENDERED` | — | CON-0308 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0046` | `CON-0318` | **A0** | `MT007` | `SCORED_PASS` | — | CON-0318 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0047` | `CON-0328` | **A0** | `MT008` | `SCORED_PASS` | — | CON-0328 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0048` | `CON-0338` | **A0** | `MT009` | `SCORED_PASS` | — | CON-0338 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0049` | `CON-0348` | **A0** | `MT010` | `SCORED_PASS` | — | CON-0348 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0050` | `CON-0358` | **A0** | `MT011` | `SCORED_PASS` | — | CON-0358 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0051` | `CON-0368` | **A0** | `MT012` | `SPEC_READY_UNRENDERED` | — | CON-0368 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0052` | `CON-0378` | **A0** | `MT013` | `SPEC_READY_UNRENDERED` | — | CON-0378 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0053` | `CON-0388` | **A0** | `MT014` | `SPEC_READY_UNRENDERED` | — | CON-0388 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0054` | `REF-0006` | **A0** | `MT015` | `SCORED_PASS` | — | REF-0006 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0055` | `REF-0016` | **A0** | `MT016` | `SCORED_PASS` | — | REF-0016 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0056` | `REF-0026` | **A0** | `MT017` | `SCORED_PASS` | — | REF-0026 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0057` | `REF-0041` | **A0** | `MT018` | `SPEC_READY_UNRENDERED` | Score 4/5 | REF-0041 — Cinematic live-action photography with heavy teal-and-amber color grading, halation, and shallow DOF |
-| `0058` | `REF-0062` | **A0** | `MT019` | `SPEC_READY_UNRENDERED` | — | REF-0062 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0059` | `REF-0078` | **A0** | `MT020` | `SPEC_READY_UNRENDERED` | — | REF-0078 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0060` | `REF-0096` | **A0** | `MT021` | `SPEC_READY_UNRENDERED` | — | REF-0096 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0061` | `REF-0112` | **A0** | `MT022` | `SCORED_PASS` | — | REF-0112 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0062` | `REF-0123` | **A0** | `MT023` | `SCORED_PASS` | Score 5/5 | REF-0123 — Synced 3-tier breakdown (mannequin Previs -> shaded Animation -> stylized purple-gold lit Final render with Ar |
-| `0063` | `REF-0141` | **A0** | `MT024` | `SCORED_PASS` | — | REF-0141 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0064` | `REF-0163` | **A0** | `MT025` | `SPEC_READY_UNRENDERED` | — | REF-0163 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0065` | `REF-0198` | **A0** | `MT026` | `SPEC_READY_UNRENDERED` | — | REF-0198 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0066` | `REF-0210` | **A0** | `MT027` | `SPEC_READY_UNRENDERED` | — | REF-0210 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0067` | `REF-0227` | **A0** | `MT028` | `SCORED_PASS` | — | REF-0227 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0068` | `REF-0240` | **A0** | `MT001` | `SCORED_PASS` | — | REF-0240 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0069` | `REF-0257` | **A0** | `MT002` | `SCORED_PASS` | — | REF-0257 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0070` | `REF-0278` | **A0** | `MT003` | `SPEC_READY_UNRENDERED` | — | REF-0278 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0071` | `REF-0307` | **A0** | `MT004` | `SCORED_PASS` | Score 3/5 | REF-0307 — Real-world night architectural videography with high-contrast floodlight vs moonlight exposure |
-| `0072` | `REF-0317` | **A0** | `MT005` | `SCORED_PASS` | Score 5/5 | REF-0317 — Photorealistic aerial cinematography featuring a celestial 'island in the clouds' hill-temple silhouette. |
-| `0073` | `REF-0327` | **A0** | `MT006` | `SCORED_PASS` | — | REF-0327 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0074` | `REF-0337` | **A0** | `MT007` | `SCORED_PASS` | — | REF-0337 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0075` | `REF-0347` | **A0** | `MT008` | `SCORED_PASS` | — | REF-0347 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0076` | `REF-0357` | **A0** | `MT009` | `SCORED_FAIL` | 5/5 | REF-0357 — Slow parallax 2.5D/3D camera drifts, billowing storm clouds, drifting pink petals, undulating serpent coils, a |
-| `0077` | `REF-0373` | **A0** | `MT010` | `SCORED_PASS` | — | REF-0373 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0078` | `REF-0383` | **A0** | `MT011` | `SCORED_PASS` | — | REF-0383 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0079` | `REF-0393` | **A0** | `MT012` | `SCORED_PASS` | — | REF-0393 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS) |
-| `0080` | `_s4` | **A0** | `MT013` | `SPEC_READY_UNRENDERED` | — | _s4 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED) |
-| `0081` | `MISSING_SPEC_09` | **A0** | `MT014` | `MISSING_SPEC` | — | MISSING_SPEC_09 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (MISSING_SPEC) |
-| `0082` | `MISSING_SPEC_19` | **A0** | `MT015` | `MISSING_SPEC` | — | MISSING_SPEC_19 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (MISSING_SPEC) |
-| `0083` | `MISSING_SPEC_29` | **A0** | `MT016` | `MISSING_SPEC` | — | MISSING_SPEC_29 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (MISSING_SPEC) |
-| `0084` | `MISSING_SPEC_39` | **A0** | `MT017` | `MISSING_SPEC` | — | MISSING_SPEC_39 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (MISSING_SPEC) |
-| `0085` | `MISSING_SPEC_49` | **A0** | `MT018` | `MISSING_SPEC` | — | MISSING_SPEC_49 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (MISSING_SPEC) |
-| `0086` | `MISSING_SPEC_59` | **A0** | `MT019` | `MISSING_SPEC` | — | MISSING_SPEC_59 — Concept rebuild mapped to Cold Open: The Silence Before Dawn (MISSING_SPEC) |
-| `0146` | `CON-0009` | **A1** | `MT047` | `SCORED_PASS` | — | CON-0009 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0147` | `CON-0019` | **A1** | `MT048` | `SCORED_PASS` | — | CON-0019 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0148` | `CON-0029` | **A1** | `MT049` | `SCORED_PASS` | — | CON-0029 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0149` | `CON-0039` | **A1** | `MT050` | `SCORED_PASS` | — | CON-0039 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0150` | `CON-0049` | **A1** | `MT051` | `SPEC_READY_UNRENDERED` | — | CON-0049 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0151` | `CON-0059` | **A1** | `MT052` | `SPEC_READY_UNRENDERED` | — | CON-0059 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0152` | `CON-0069` | **A1** | `MT053` | `SPEC_READY_UNRENDERED` | — | CON-0069 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0153` | `CON-0079` | **A1** | `MT054` | `SPEC_READY_UNRENDERED` | — | CON-0079 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0154` | `CON-0089` | **A1** | `MT055` | `SCORED_FAIL` | — | CON-0089 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_FAIL) |
-| `0155` | `CON-0099` | **A1** | `MT056` | `SCORED_PASS` | — | CON-0099 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0156` | `CON-0109` | **A1** | `MT057` | `SCORED_PASS` | — | CON-0109 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0157` | `CON-0119` | **A1** | `MT058` | `SCORED_PASS` | — | CON-0119 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0158` | `CON-0129` | **A1** | `MT059` | `SCORED_PASS` | — | CON-0129 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0159` | `CON-0139` | **A1** | `MT060` | `SPEC_READY_UNRENDERED` | — | CON-0139 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0160` | `CON-0149` | **A1** | `MT061` | `SPEC_READY_UNRENDERED` | — | CON-0149 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0161` | `CON-0159` | **A1** | `MT062` | `SCORED_PASS` | — | CON-0159 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0162` | `CON-0169` | **A1** | `MT029` | `SCORED_PASS` | — | CON-0169 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0163` | `CON-0179` | **A1** | `MT030` | `SCORED_PASS` | — | CON-0179 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0164` | `CON-0189` | **A1** | `MT031` | `SCORED_PASS` | — | CON-0189 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0165` | `CON-0199` | **A1** | `MT032` | `SCORED_PASS` | — | CON-0199 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0166` | `CON-0209` | **A1** | `MT033` | `SPEC_READY_UNRENDERED` | — | CON-0209 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0167` | `CON-0219` | **A1** | `MT034` | `SPEC_READY_UNRENDERED` | — | CON-0219 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0168` | `CON-0229` | **A1** | `MT035` | `SPEC_READY_UNRENDERED` | — | CON-0229 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0169` | `CON-0239` | **A1** | `MT036` | `SCORED_PASS` | — | CON-0239 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0170` | `CON-0249` | **A1** | `MT037` | `SCORED_PASS` | — | CON-0249 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0171` | `CON-0259` | **A1** | `MT038` | `SCORED_PASS` | — | CON-0259 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0172` | `CON-0269` | **A1** | `MT039` | `SCORED_PASS` | — | CON-0269 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0173` | `CON-0279` | **A1** | `MT040` | `SCORED_PASS` | — | CON-0279 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0174` | `CON-0289` | **A1** | `MT041` | `SPEC_READY_UNRENDERED` | — | CON-0289 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0175` | `CON-0299` | **A1** | `MT042` | `SPEC_READY_UNRENDERED` | — | CON-0299 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0176` | `CON-0309` | **A1** | `MT043` | `SPEC_READY_UNRENDERED` | — | CON-0309 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0177` | `CON-0319` | **A1** | `MT044` | `SCORED_PASS` | — | CON-0319 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0178` | `CON-0329` | **A1** | `MT045` | `SCORED_PASS` | — | CON-0329 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0179` | `CON-0339` | **A1** | `MT046` | `SCORED_PASS` | — | CON-0339 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0180` | `CON-0349` | **A1** | `MT047` | `SCORED_PASS` | — | CON-0349 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0181` | `CON-0359` | **A1** | `MT048` | `SCORED_PASS` | — | CON-0359 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0182` | `CON-0369` | **A1** | `MT049` | `SPEC_READY_UNRENDERED` | — | CON-0369 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0183` | `CON-0379` | **A1** | `MT050` | `SPEC_READY_UNRENDERED` | — | CON-0379 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0184` | `CON-0389` | **A1** | `MT051` | `SPEC_READY_UNRENDERED` | — | CON-0389 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0185` | `REF-0007` | **A1** | `MT052` | `SCORED_PASS` | — | REF-0007 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0186` | `REF-0017` | **A1** | `MT053` | `SCORED_PASS` | — | REF-0017 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0187` | `REF-0027` | **A1** | `MT054` | `SCORED_PASS` | 5/5 | REF-0027 — High-impact 3D keyframe combat animation (2s/1s stepped accents) blended with snappy 2D grease-pencil FX smear |
-| `0188` | `REF-0042` | **A1** | `MT055` | `SPEC_READY_UNRENDERED` | 5/5 | REF-0042 — Real-time oil painting process timelapse mixed with slow camera pull-backs and pans across the finished canvas |
-| `0189` | `REF-0063` | **A1** | `MT056` | `SPEC_READY_UNRENDERED` | — | REF-0063 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0190` | `REF-0079` | **A1** | `MT057` | `SPEC_READY_UNRENDERED` | — | REF-0079 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0191` | `REF-0098` | **A1** | `MT058` | `SCORED_FAIL` | — | REF-0098 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_FAIL) |
-| `0192` | `REF-0113` | **A1** | `MT059` | `SCORED_PASS` | — | REF-0113 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0193` | `REF-0125` | **A1** | `MT060` | `SCORED_PASS` | — | REF-0125 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0194` | `REF-0142` | **A1** | `MT061` | `SCORED_PASS` | — | REF-0142 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0195` | `REF-0173` | **A1** | `MT062` | `SPEC_READY_UNRENDERED` | — | REF-0173 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0196` | `REF-0199` | **A1** | `MT029` | `SPEC_READY_UNRENDERED` | — | REF-0199 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0197` | `REF-0211` | **A1** | `MT030` | `SPEC_READY_UNRENDERED` | — | REF-0211 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0198` | `REF-0228` | **A1** | `MT031` | `SCORED_PASS` | — | REF-0228 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0199` | `REF-0241` | **A1** | `MT032` | `SCORED_PASS` | 5/5 | REF-0241 — Fluid cinematic live-action/VFX drama (frames rotated 90 deg CCW in sheet)—graceful dive physics, rhythmic dan |
-| `0200` | `REF-0258` | **A1** | `MT033` | `SCORED_PASS` | — | REF-0258 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0201` | `REF-0298` | **A1** | `MT034` | `SCORED_PASS` | — | REF-0298 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0202` | `REF-0308` | **A1** | `MT035` | `SCORED_PASS` | — | REF-0308 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0203` | `REF-0318` | **A1** | `MT036` | `SCORED_PASS` | — | REF-0318 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0204` | `REF-0328` | **A1** | `MT037` | `SCORED_PASS` | — | REF-0328 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0205` | `REF-0338` | **A1** | `MT038` | `SCORED_PASS` | 5/5 | REF-0338 — Fast-paced indie devlog breakdown illustrating static isometric 2D-projected 3D environments enhanced with ani |
-| `0206` | `REF-0348` | **A1** | `MT039` | `SCORED_PASS` | — | REF-0348 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0207` | `REF-0364` | **A1** | `MT040` | `SCORED_PASS` | — | REF-0364 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0208` | `REF-0374` | **A1** | `MT041` | `SCORED_PASS` | — | REF-0374 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0209` | `REF-0384` | **A1** | `MT042` | `SCORED_PASS` | — | REF-0384 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0210` | `REF-0395` | **A1** | `MT043` | `SCORED_PASS` | — | REF-0395 — Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS) |
-| `0211` | `_s5` | **A1** | `MT044` | `SPEC_READY_UNRENDERED` | — | _s5 — Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED) |
-| `0212` | `MISSING_SPEC_10` | **A1** | `MT045` | `MISSING_SPEC` | — | MISSING_SPEC_10 — Concept rebuild mapped to The Bloodline & Hastinapur (MISSING_SPEC) |
-| `0213` | `MISSING_SPEC_20` | **A1** | `MT046` | `MISSING_SPEC` | — | MISSING_SPEC_20 — Concept rebuild mapped to The Bloodline & Hastinapur (MISSING_SPEC) |
-| `0214` | `MISSING_SPEC_30` | **A1** | `MT047` | `MISSING_SPEC` | — | MISSING_SPEC_30 — Concept rebuild mapped to The Bloodline & Hastinapur (MISSING_SPEC) |
-| `0215` | `MISSING_SPEC_40` | **A1** | `MT048` | `MISSING_SPEC` | — | MISSING_SPEC_40 — Concept rebuild mapped to The Bloodline & Hastinapur (MISSING_SPEC) |
-| `0216` | `MISSING_SPEC_50` | **A1** | `MT049` | `MISSING_SPEC` | — | MISSING_SPEC_50 — Concept rebuild mapped to The Bloodline & Hastinapur (MISSING_SPEC) |
-| `0217` | `MISSING_SPEC_60` | **A1** | `MT050` | `MISSING_SPEC` | — | MISSING_SPEC_60 — Concept rebuild mapped to The Bloodline & Hastinapur (MISSING_SPEC) |
-| `0257` | `CON-0010` | **A2** | `MT086` | `SCORED_PASS` | — | CON-0010 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0258` | `CON-0020` | **A2** | `MT087` | `SCORED_PASS` | — | CON-0020 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0259` | `CON-0030` | **A2** | `MT088` | `SCORED_PASS` | — | CON-0030 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0260` | `CON-0040` | **A2** | `MT089` | `SCORED_PASS` | — | CON-0040 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0261` | `CON-0050` | **A2** | `MT090` | `SPEC_READY_UNRENDERED` | — | CON-0050 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0262` | `CON-0060` | **A2** | `MT091` | `SPEC_READY_UNRENDERED` | — | CON-0060 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0263` | `CON-0070` | **A2** | `MT092` | `SPEC_READY_UNRENDERED` | — | CON-0070 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0264` | `CON-0080` | **A2** | `MT093` | `SCORED_PASS` | — | CON-0080 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0265` | `CON-0090` | **A2** | `MT094` | `SCORED_PASS` | — | CON-0090 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0266` | `CON-0100` | **A2** | `MT095` | `SCORED_FAIL` | — | CON-0100 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_FAIL) |
-| `0267` | `CON-0110` | **A2** | `MT096` | `SCORED_PASS` | — | CON-0110 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0268` | `CON-0120` | **A2** | `MT097` | `SCORED_PASS` | — | CON-0120 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0269` | `CON-0130` | **A2** | `MT098` | `SCORED_PASS` | — | CON-0130 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0270` | `CON-0140` | **A2** | `MT063` | `SPEC_READY_UNRENDERED` | — | CON-0140 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0271` | `CON-0150` | **A2** | `MT064` | `SPEC_READY_UNRENDERED` | — | CON-0150 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0272` | `CON-0160` | **A2** | `MT065` | `SCORED_PASS` | — | CON-0160 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0273` | `CON-0170` | **A2** | `MT066` | `SCORED_PASS` | — | CON-0170 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0274` | `CON-0180` | **A2** | `MT067` | `SCORED_PASS` | — | CON-0180 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0275` | `CON-0190` | **A2** | `MT068` | `SCORED_PASS` | — | CON-0190 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0276` | `CON-0200` | **A2** | `MT069` | `SCORED_PASS` | — | CON-0200 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0277` | `CON-0210` | **A2** | `MT070` | `SPEC_READY_UNRENDERED` | — | CON-0210 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0278` | `CON-0220` | **A2** | `MT071` | `SPEC_READY_UNRENDERED` | — | CON-0220 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0279` | `CON-0230` | **A2** | `MT072` | `SPEC_READY_UNRENDERED` | — | CON-0230 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0280` | `CON-0240` | **A2** | `MT073` | `SCORED_FAIL` | — | CON-0240 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_FAIL) |
-| `0281` | `CON-0250` | **A2** | `MT074` | `SCORED_PASS` | — | CON-0250 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0282` | `CON-0260` | **A2** | `MT075` | `SCORED_PASS` | — | CON-0260 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0283` | `CON-0270` | **A2** | `MT076` | `SCORED_PASS` | — | CON-0270 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0284` | `CON-0280` | **A2** | `MT077` | `SCORED_PASS` | — | CON-0280 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0285` | `CON-0290` | **A2** | `MT078` | `SPEC_READY_UNRENDERED` | — | CON-0290 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0286` | `CON-0300` | **A2** | `MT079` | `SPEC_READY_UNRENDERED` | — | CON-0300 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0287` | `CON-0310` | **A2** | `MT080` | `SPEC_READY_UNRENDERED` | — | CON-0310 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0288` | `CON-0320` | **A2** | `MT081` | `SCORED_PASS` | — | CON-0320 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0289` | `CON-0330` | **A2** | `MT082` | `SCORED_PASS` | — | CON-0330 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0290` | `CON-0340` | **A2** | `MT083` | `SCORED_PASS` | — | CON-0340 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0291` | `CON-0350` | **A2** | `MT084` | `SCORED_PASS` | — | CON-0350 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0292` | `CON-0360` | **A2** | `MT085` | `SPEC_READY_UNRENDERED` | — | CON-0360 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0293` | `CON-0370` | **A2** | `MT086` | `SPEC_READY_UNRENDERED` | — | CON-0370 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0294` | `CON-0380` | **A2** | `MT087` | `SPEC_READY_UNRENDERED` | — | CON-0380 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0295` | `CON-0390` | **A2** | `MT088` | `SPEC_READY_UNRENDERED` | — | CON-0390 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0296` | `REF-0008` | **A2** | `MT089` | `SCORED_PASS` | — | REF-0008 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0297` | `REF-0018` | **A2** | `MT090` | `SCORED_PASS` | — | REF-0018 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0298` | `REF-0028` | **A2** | `MT091` | `SCORED_PASS` | — | REF-0028 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0299` | `REF-0043` | **A2** | `MT092` | `SPEC_READY_UNRENDERED` | — | REF-0043 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0300` | `REF-0065` | **A2** | `MT093` | `SPEC_READY_UNRENDERED` | — | REF-0065 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0301` | `REF-0080` | **A2** | `MT094` | `SPEC_READY_UNRENDERED` | — | REF-0080 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0302` | `REF-0099` | **A2** | `MT095` | `SCORED_FAIL` | — | REF-0099 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_FAIL) |
-| `0303` | `REF-0114` | **A2** | `MT096` | `SCORED_PASS` | — | REF-0114 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0304` | `REF-0129` | **A2** | `MT097` | `SCORED_PASS` | — | REF-0129 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0305` | `REF-0143` | **A2** | `MT098` | `SPEC_READY_UNRENDERED` | — | REF-0143 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0306` | `REF-0176` | **A2** | `MT063` | `SPEC_READY_UNRENDERED` | 5/5 | REF-0176 — Static 6-slide widescreen keyframe showcase (designed for slow celestial camera drifts and scale reveals) |
-| `0307` | `REF-0200` | **A2** | `MT064` | `SPEC_READY_UNRENDERED` | — | REF-0200 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0308` | `REF-0213` | **A2** | `MT065` | `SPEC_READY_UNRENDERED` | — | REF-0213 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0309` | `REF-0231` | **A2** | `MT066` | `SCORED_PASS` | — | REF-0231 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0310` | `REF-0242` | **A2** | `MT067` | `SCORED_PASS` | — | REF-0242 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0311` | `REF-0259` | **A2** | `MT068` | `SCORED_PASS` | — | REF-0259 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0312` | `REF-0299` | **A2** | `MT069` | `SCORED_PASS` | — | REF-0299 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0313` | `REF-0309` | **A2** | `MT070` | `SCORED_PASS` | Score 4/5 | REF-0309 — Real-world architectural photography of ancient Hoysala-style carved soapstone and sandstone temples |
-| `0314` | `REF-0319` | **A2** | `MT071` | `SCORED_PASS` | — | REF-0319 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0315` | `REF-0329` | **A2** | `MT072` | `SCORED_PASS` | — | REF-0329 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0316` | `REF-0339` | **A2** | `MT073` | `SCORED_PASS` | — | REF-0339 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0317` | `REF-0349` | **A2** | `MT074` | `SCORED_PASS` | Score 5/5 | REF-0349 — Lush hand-painted isometric diorama / strategy-game art style featuring sandstone Dravidian gopurams, terracot |
-| `0318` | `REF-0365` | **A2** | `MT075` | `SCORED_PASS` | — | REF-0365 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0319` | `REF-0375` | **A2** | `MT076` | `SCORED_PASS` | — | REF-0375 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0320` | `REF-0385` | **A2** | `MT077` | `SCORED_PASS` | — | REF-0385 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS) |
-| `0321` | `_agent1` | **A2** | `MT078` | `SPEC_READY_UNRENDERED` | — | _agent1 — Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED) |
-| `0322` | `MISSING_SPEC_01` | **A2** | `MT079` | `MISSING_SPEC` | — | MISSING_SPEC_01 — Concept rebuild mapped to Indraprastha & The Maya Sabha (MISSING_SPEC) |
-| `0323` | `MISSING_SPEC_11` | **A2** | `MT080` | `MISSING_SPEC` | — | MISSING_SPEC_11 — Concept rebuild mapped to Indraprastha & The Maya Sabha (MISSING_SPEC) |
-| `0324` | `MISSING_SPEC_21` | **A2** | `MT081` | `MISSING_SPEC` | — | MISSING_SPEC_21 — Concept rebuild mapped to Indraprastha & The Maya Sabha (MISSING_SPEC) |
-| `0325` | `MISSING_SPEC_31` | **A2** | `MT082` | `MISSING_SPEC` | — | MISSING_SPEC_31 — Concept rebuild mapped to Indraprastha & The Maya Sabha (MISSING_SPEC) |
-| `0326` | `MISSING_SPEC_41` | **A2** | `MT083` | `MISSING_SPEC` | — | MISSING_SPEC_41 — Concept rebuild mapped to Indraprastha & The Maya Sabha (MISSING_SPEC) |
-| `0327` | `MISSING_SPEC_51` | **A2** | `MT084` | `MISSING_SPEC` | — | MISSING_SPEC_51 — Concept rebuild mapped to Indraprastha & The Maya Sabha (MISSING_SPEC) |
-| `0328` | `MISSING_SPEC_61` | **A2** | `MT085` | `MISSING_SPEC` | — | MISSING_SPEC_61 — Concept rebuild mapped to Indraprastha & The Maya Sabha (MISSING_SPEC) |
-| `0386` | `CON-0001` | **A3** | `MT132` | `SCORED_FAIL` | — | CON-0001 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_FAIL) |
-| `0387` | `CON-0011` | **A3** | `MT133` | `SCORED_FAIL` | — | CON-0011 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_FAIL) |
-| `0388` | `CON-0021` | **A3** | `MT134` | `SCORED_PASS` | — | CON-0021 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0389` | `CON-0031` | **A3** | `MT135` | `SCORED_PASS` | — | CON-0031 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0390` | `CON-0041` | **A3** | `MT136` | `SCORED_PASS` | — | CON-0041 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0391` | `CON-0051` | **A3** | `MT099` | `SPEC_READY_UNRENDERED` | — | CON-0051 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0392` | `CON-0061` | **A3** | `MT100` | `SPEC_READY_UNRENDERED` | — | CON-0061 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0393` | `CON-0071` | **A3** | `MT101` | `SPEC_READY_UNRENDERED` | — | CON-0071 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0394` | `CON-0081` | **A3** | `MT102` | `SCORED_PASS` | — | CON-0081 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0395` | `CON-0091` | **A3** | `MT103` | `SCORED_PASS` | — | CON-0091 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0396` | `CON-0101` | **A3** | `MT104` | `SCORED_PASS` | — | CON-0101 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0397` | `CON-0111` | **A3** | `MT105` | `SCORED_PASS` | — | CON-0111 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0398` | `CON-0121` | **A3** | `MT106` | `SCORED_PASS` | — | CON-0121 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0399` | `CON-0131` | **A3** | `MT107` | `SCORED_PASS` | — | CON-0131 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0400` | `CON-0141` | **A3** | `MT108` | `SPEC_READY_UNRENDERED` | — | CON-0141 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0401` | `CON-0151` | **A3** | `MT109` | `SPEC_READY_UNRENDERED` | — | CON-0151 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0402` | `CON-0161` | **A3** | `MT110` | `SCORED_PASS` | — | CON-0161 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0403` | `CON-0171` | **A3** | `MT111` | `SCORED_PASS` | — | CON-0171 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0404` | `CON-0181` | **A3** | `MT112` | `SCORED_PASS` | — | CON-0181 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0405` | `CON-0191` | **A3** | `MT113` | `SCORED_PASS` | — | CON-0191 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0406` | `CON-0201` | **A3** | `MT114` | `SCORED_PASS` | — | CON-0201 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0407` | `CON-0211` | **A3** | `MT115` | `SPEC_READY_UNRENDERED` | — | CON-0211 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0408` | `CON-0221` | **A3** | `MT116` | `SPEC_READY_UNRENDERED` | — | CON-0221 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0409` | `CON-0231` | **A3** | `MT117` | `SPEC_READY_UNRENDERED` | — | CON-0231 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0410` | `CON-0241` | **A3** | `MT118` | `SCORED_PASS` | — | CON-0241 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0411` | `CON-0251` | **A3** | `MT119` | `SCORED_PASS` | — | CON-0251 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0412` | `CON-0261` | **A3** | `MT120` | `SCORED_PASS` | — | CON-0261 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0413` | `CON-0271` | **A3** | `MT121` | `SCORED_PASS` | — | CON-0271 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0414` | `CON-0281` | **A3** | `MT122` | `SCORED_PASS` | — | CON-0281 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0415` | `CON-0291` | **A3** | `MT123` | `SPEC_READY_UNRENDERED` | — | CON-0291 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0416` | `CON-0301` | **A3** | `MT124` | `SPEC_READY_UNRENDERED` | — | CON-0301 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0417` | `CON-0311` | **A3** | `MT125` | `SPEC_READY_UNRENDERED` | — | CON-0311 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0418` | `CON-0321` | **A3** | `MT126` | `SCORED_PASS` | — | CON-0321 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0419` | `CON-0331` | **A3** | `MT127` | `SCORED_PASS` | — | CON-0331 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0420` | `CON-0341` | **A3** | `MT128` | `SCORED_PASS` | — | CON-0341 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0421` | `CON-0351` | **A3** | `MT129` | `SCORED_PASS` | — | CON-0351 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0422` | `CON-0361` | **A3** | `MT130` | `SPEC_READY_UNRENDERED` | — | CON-0361 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0423` | `CON-0371` | **A3** | `MT131` | `SPEC_READY_UNRENDERED` | — | CON-0371 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0424` | `CON-0381` | **A3** | `MT132` | `SPEC_READY_UNRENDERED` | — | CON-0381 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0425` | `CON-0391` | **A3** | `MT133` | `SPEC_READY_UNRENDERED` | — | CON-0391 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0426` | `REF-0009` | **A3** | `MT134` | `SCORED_PASS` | — | REF-0009 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0427` | `REF-0019` | **A3** | `MT135` | `SCORED_PASS` | — | REF-0019 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0428` | `REF-0029` | **A3** | `MT136` | `SCORED_PASS` | — | REF-0029 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0429` | `REF-0044` | **A3** | `MT099` | `SPEC_READY_UNRENDERED` | 5/5 | REF-0044 — Blender viewport UI turntable/tilt preview (001-032) transitioning into a static/micro-drift architectural ren |
-| `0430` | `REF-0066` | **A3** | `MT100` | `SPEC_READY_UNRENDERED` | — | REF-0066 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0431` | `REF-0082` | **A3** | `MT101` | `SPEC_READY_UNRENDERED` | — | REF-0082 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0432` | `REF-0100` | **A3** | `MT102` | `SCORED_FAIL` | 5/5 | REF-0100 — Dramatic 3D keyframe mythology sequence combining bow-aiming, slow-motion arrow flight, solar chest-armor igni |
-| `0433` | `REF-0116` | **A3** | `MT103` | `SCORED_PASS` | — | REF-0116 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0434` | `REF-0130` | **A3** | `MT104` | `SCORED_PASS` | — | REF-0130 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0435` | `REF-0146` | **A3** | `MT105` | `SPEC_READY_UNRENDERED` | — | REF-0146 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0436` | `REF-0178` | **A3** | `MT106` | `SPEC_READY_UNRENDERED` | — | REF-0178 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0437` | `REF-0201` | **A3** | `MT107` | `SPEC_READY_UNRENDERED` | 5/5 | REF-0201 — Contemplative multi-cut UE5 environment showcase with gentle foliage wind, drifting mist, and brief wildlife m |
-| `0438` | `REF-0216` | **A3** | `MT108` | `SPEC_READY_UNRENDERED` | — | REF-0216 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0439` | `REF-0232` | **A3** | `MT109` | `SCORED_PASS` | — | REF-0232 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0440` | `REF-0244` | **A3** | `MT110` | `SCORED_PASS` | — | REF-0244 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0441` | `REF-0260` | **A3** | `MT111` | `SCORED_PASS` | 5/5 | REF-0260 — Fluid stylized 2D/2.5D keyframe animation with expressive cape/wing secondary motion and weighty creature land |
-| `0442` | `REF-0300` | **A3** | `MT112` | `SCORED_PASS` | — | REF-0300 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0443` | `REF-0310` | **A3** | `MT113` | `SCORED_PASS` | — | REF-0310 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0444` | `REF-0320` | **A3** | `MT114` | `SCORED_PASS` | — | REF-0320 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0445` | `REF-0330` | **A3** | `MT115` | `SCORED_PASS` | — | REF-0330 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0446` | `REF-0340` | **A3** | `MT116` | `SCORED_PASS` | — | REF-0340 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0447` | `REF-0350` | **A3** | `MT117` | `SCORED_PASS` | — | REF-0350 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0448` | `REF-0366` | **A3** | `MT118` | `SCORED_PASS` | — | REF-0366 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0449` | `REF-0376` | **A3** | `MT119` | `SCORED_PASS` | — | REF-0376 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0450` | `REF-0386` | **A3** | `MT120` | `SCORED_PASS` | — | REF-0386 — Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS) |
-| `0451` | `_agent2` | **A3** | `MT121` | `SPEC_READY_UNRENDERED` | — | _agent2 — Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED) |
-| `0452` | `MISSING_SPEC_02` | **A3** | `MT122` | `MISSING_SPEC` | — | MISSING_SPEC_02 — Concept rebuild mapped to The Game of Dice & The Oath (MISSING_SPEC) |
-| `0453` | `MISSING_SPEC_12` | **A3** | `MT123` | `MISSING_SPEC` | — | MISSING_SPEC_12 — Concept rebuild mapped to The Game of Dice & The Oath (MISSING_SPEC) |
-| `0454` | `MISSING_SPEC_22` | **A3** | `MT124` | `MISSING_SPEC` | — | MISSING_SPEC_22 — Concept rebuild mapped to The Game of Dice & The Oath (MISSING_SPEC) |
-| `0455` | `MISSING_SPEC_32` | **A3** | `MT125` | `MISSING_SPEC` | — | MISSING_SPEC_32 — Concept rebuild mapped to The Game of Dice & The Oath (MISSING_SPEC) |
-| `0456` | `MISSING_SPEC_42` | **A3** | `MT126` | `MISSING_SPEC` | — | MISSING_SPEC_42 — Concept rebuild mapped to The Game of Dice & The Oath (MISSING_SPEC) |
-| `0457` | `MISSING_SPEC_52` | **A3** | `MT127` | `MISSING_SPEC` | — | MISSING_SPEC_52 — Concept rebuild mapped to The Game of Dice & The Oath (MISSING_SPEC) |
-| `0458` | `MISSING_SPEC_62` | **A3** | `MT128` | `MISSING_SPEC` | — | MISSING_SPEC_62 — Concept rebuild mapped to The Game of Dice & The Oath (MISSING_SPEC) |
-| `0510` | `CON-0002` | **A4** | `MT161` | `SCORED_PASS` | — | CON-0002 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0511` | `CON-0012` | **A4** | `MT162` | `SCORED_PASS` | — | CON-0012 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0512` | `CON-0022` | **A4** | `MT163` | `SCORED_PASS` | — | CON-0022 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0513` | `CON-0032` | **A4** | `MT164` | `SCORED_PASS` | — | CON-0032 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0514` | `CON-0042` | **A4** | `MT165` | `SCORED_PASS` | — | CON-0042 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0515` | `CON-0052` | **A4** | `MT166` | `SPEC_READY_UNRENDERED` | — | CON-0052 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0516` | `CON-0062` | **A4** | `MT137` | `SPEC_READY_UNRENDERED` | — | CON-0062 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0517` | `CON-0072` | **A4** | `MT138` | `SPEC_READY_UNRENDERED` | — | CON-0072 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0518` | `CON-0082` | **A4** | `MT139` | `SCORED_PASS` | — | CON-0082 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0519` | `CON-0092` | **A4** | `MT140` | `SCORED_PASS` | — | CON-0092 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0520` | `CON-0102` | **A4** | `MT141` | `SCORED_PASS` | — | CON-0102 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0521` | `CON-0112` | **A4** | `MT142` | `SCORED_PASS` | — | CON-0112 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0522` | `CON-0122` | **A4** | `MT143` | `SCORED_PASS` | — | CON-0122 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0523` | `CON-0132` | **A4** | `MT144` | `SCORED_PASS` | — | CON-0132 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0524` | `CON-0142` | **A4** | `MT145` | `SPEC_READY_UNRENDERED` | — | CON-0142 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0525` | `CON-0152` | **A4** | `MT146` | `SPEC_READY_UNRENDERED` | — | CON-0152 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0526` | `CON-0162` | **A4** | `MT147` | `SCORED_PASS` | — | CON-0162 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0527` | `CON-0172` | **A4** | `MT148` | `SCORED_PASS` | — | CON-0172 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0528` | `CON-0182` | **A4** | `MT149` | `SCORED_PASS` | — | CON-0182 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0529` | `CON-0192` | **A4** | `MT150` | `SCORED_PASS` | — | CON-0192 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0530` | `CON-0202` | **A4** | `MT151` | `SCORED_PASS` | — | CON-0202 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0531` | `CON-0212` | **A4** | `MT152` | `SPEC_READY_UNRENDERED` | — | CON-0212 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0532` | `CON-0222` | **A4** | `MT153` | `SPEC_READY_UNRENDERED` | — | CON-0222 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0533` | `CON-0232` | **A4** | `MT154` | `SPEC_READY_UNRENDERED` | — | CON-0232 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0534` | `CON-0242` | **A4** | `MT155` | `SCORED_PASS` | — | CON-0242 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0535` | `CON-0252` | **A4** | `MT156` | `SCORED_PASS` | — | CON-0252 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0536` | `CON-0262` | **A4** | `MT157` | `SCORED_PASS` | — | CON-0262 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0537` | `CON-0272` | **A4** | `MT158` | `SCORED_PASS` | — | CON-0272 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0538` | `CON-0282` | **A4** | `MT159` | `SCORED_PASS` | — | CON-0282 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0539` | `CON-0292` | **A4** | `MT160` | `SPEC_READY_UNRENDERED` | — | CON-0292 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0540` | `CON-0302` | **A4** | `MT161` | `SPEC_READY_UNRENDERED` | — | CON-0302 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0541` | `CON-0312` | **A4** | `MT162` | `SPEC_READY_UNRENDERED` | — | CON-0312 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0542` | `CON-0322` | **A4** | `MT163` | `SCORED_PASS` | — | CON-0322 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0543` | `CON-0332` | **A4** | `MT164` | `SCORED_PASS` | — | CON-0332 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0544` | `CON-0342` | **A4** | `MT165` | `SCORED_PASS` | — | CON-0342 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0545` | `CON-0352` | **A4** | `MT166` | `SCORED_PASS` | — | CON-0352 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0546` | `CON-0362` | **A4** | `MT137` | `SPEC_READY_UNRENDERED` | — | CON-0362 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0547` | `CON-0372` | **A4** | `MT138` | `SPEC_READY_UNRENDERED` | — | CON-0372 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0548` | `CON-0382` | **A4** | `MT139` | `SPEC_READY_UNRENDERED` | — | CON-0382 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0549` | `CON-0392` | **A4** | `MT140` | `SPEC_READY_UNRENDERED` | — | CON-0392 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0550` | `REF-0010` | **A4** | `MT141` | `SCORED_PASS` | — | REF-0010 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0551` | `REF-0020` | **A4** | `MT142` | `SCORED_PASS` | — | REF-0020 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0552` | `REF-0030` | **A4** | `MT143` | `SPEC_READY_UNRENDERED` | — | REF-0030 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0553` | `REF-0046` | **A4** | `MT144` | `SPEC_READY_UNRENDERED` | 5/5 | REF-0046 — Dynamic 3D CGI epic fantasy action with dramatic slow-motion anticipation holds, rapid smash cuts, and roaring |
-| `0554` | `REF-0068` | **A4** | `MT145` | `SPEC_READY_UNRENDERED` | — | REF-0068 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0555` | `REF-0083` | **A4** | `MT146` | `SPEC_READY_UNRENDERED` | — | REF-0083 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0556` | `REF-0101` | **A4** | `MT147` | `SCORED_PASS` | — | REF-0101 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0557` | `REF-0117` | **A4** | `MT148` | `SCORED_PASS` | — | REF-0117 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0558` | `REF-0131` | **A4** | `MT149` | `SCORED_PASS` | — | REF-0131 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0559` | `REF-0147` | **A4** | `MT150` | `SPEC_READY_UNRENDERED` | 5/5 | REF-0147 — Rapid-cut 3D shader/wireframe breakdown synced with classical dance motion-capture and dynamic deity transform |
-| `0560` | `REF-0180` | **A4** | `MT151` | `SPEC_READY_UNRENDERED` | — | REF-0180 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0561` | `REF-0202` | **A4** | `MT152` | `SPEC_READY_UNRENDERED` | — | REF-0202 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0562` | `REF-0218` | **A4** | `MT153` | `SCORED_FAIL` | — | REF-0218 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_FAIL) |
-| `0563` | `REF-0233` | **A4** | `MT154` | `SCORED_PASS` | — | REF-0233 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0564` | `REF-0246` | **A4** | `MT155` | `SCORED_PASS` | — | REF-0246 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0565` | `REF-0262` | **A4** | `MT156` | `SPEC_READY_UNRENDERED` | — | REF-0262 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0566` | `REF-0301` | **A4** | `MT157` | `SCORED_PASS` | — | REF-0301 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0567` | `REF-0311` | **A4** | `MT158` | `SCORED_PASS` | — | REF-0311 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0568` | `REF-0321` | **A4** | `MT159` | `SCORED_PASS` | — | REF-0321 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0569` | `REF-0331` | **A4** | `MT160` | `SCORED_PASS` | — | REF-0331 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0570` | `REF-0341` | **A4** | `MT161` | `SCORED_PASS` | — | REF-0341 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0571` | `REF-0351` | **A4** | `MT162` | `SCORED_PASS` | — | REF-0351 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0572` | `REF-0367` | **A4** | `MT163` | `SCORED_PASS` | — | REF-0367 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0573` | `REF-0377` | **A4** | `MT164` | `SCORED_PASS` | — | REF-0377 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0574` | `REF-0387` | **A4** | `MT165` | `SCORED_PASS` | — | REF-0387 — Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS) |
-| `0575` | `_agent3` | **A4** | `MT166` | `SPEC_READY_UNRENDERED` | — | _agent3 — Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED) |
-| `0576` | `MISSING_SPEC_03` | **A4** | `MT137` | `MISSING_SPEC` | — | MISSING_SPEC_03 — Concept rebuild mapped to Exile, Forest & Penance (MISSING_SPEC) |
-| `0577` | `MISSING_SPEC_13` | **A4** | `MT138` | `MISSING_SPEC` | — | MISSING_SPEC_13 — Concept rebuild mapped to Exile, Forest & Penance (MISSING_SPEC) |
-| `0578` | `MISSING_SPEC_23` | **A4** | `MT139` | `MISSING_SPEC` | — | MISSING_SPEC_23 — Concept rebuild mapped to Exile, Forest & Penance (MISSING_SPEC) |
-| `0579` | `MISSING_SPEC_33` | **A4** | `MT140` | `MISSING_SPEC` | — | MISSING_SPEC_33 — Concept rebuild mapped to Exile, Forest & Penance (MISSING_SPEC) |
-| `0580` | `MISSING_SPEC_43` | **A4** | `MT141` | `MISSING_SPEC` | — | MISSING_SPEC_43 — Concept rebuild mapped to Exile, Forest & Penance (MISSING_SPEC) |
-| `0581` | `MISSING_SPEC_53` | **A4** | `MT142` | `MISSING_SPEC` | — | MISSING_SPEC_53 — Concept rebuild mapped to Exile, Forest & Penance (MISSING_SPEC) |
-| `0582` | `MISSING_SPEC_63` | **A4** | `MT143` | `MISSING_SPEC` | — | MISSING_SPEC_63 — Concept rebuild mapped to Exile, Forest & Penance (MISSING_SPEC) |
-| `0647` | `CON-0003` | **A5** | `MT174` | `SCORED_PASS` | — | CON-0003 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0648` | `CON-0013` | **A5** | `MT175` | `SCORED_PASS` | — | CON-0013 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0649` | `CON-0023` | **A5** | `MT176` | `SCORED_PASS` | — | CON-0023 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0650` | `CON-0033` | **A5** | `MT177` | `SCORED_PASS` | — | CON-0033 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0651` | `CON-0043` | **A5** | `MT178` | `SCORED_PASS` | — | CON-0043 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0652` | `CON-0053` | **A5** | `MT179` | `SPEC_READY_UNRENDERED` | — | CON-0053 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0653` | `CON-0063` | **A5** | `MT180` | `SPEC_READY_UNRENDERED` | — | CON-0063 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0654` | `CON-0073` | **A5** | `MT181` | `SPEC_READY_UNRENDERED` | — | CON-0073 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0655` | `CON-0083` | **A5** | `MT182` | `SCORED_PASS` | — | CON-0083 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0656` | `CON-0093` | **A5** | `MT183` | `SCORED_PASS` | — | CON-0093 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0657` | `CON-0103` | **A5** | `MT184` | `SCORED_PASS` | — | CON-0103 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0658` | `CON-0113` | **A5** | `MT185` | `SCORED_PASS` | — | CON-0113 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0659` | `CON-0123` | **A5** | `MT186` | `SCORED_PASS` | — | CON-0123 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0660` | `CON-0133` | **A5** | `MT187` | `SPEC_READY_UNRENDERED` | — | CON-0133 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0661` | `CON-0143` | **A5** | `MT188` | `SPEC_READY_UNRENDERED` | — | CON-0143 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0662` | `CON-0153` | **A5** | `MT189` | `SPEC_READY_UNRENDERED` | — | CON-0153 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0663` | `CON-0163` | **A5** | `MT190` | `SCORED_PASS` | — | CON-0163 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0664` | `CON-0173` | **A5** | `MT191` | `SCORED_PASS` | — | CON-0173 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0665` | `CON-0183` | **A5** | `MT192` | `SCORED_PASS` | — | CON-0183 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0666` | `CON-0193` | **A5** | `MT193` | `SCORED_PASS` | — | CON-0193 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0667` | `CON-0203` | **A5** | `MT194` | `SCORED_PASS` | — | CON-0203 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0668` | `CON-0213` | **A5** | `MT195` | `SPEC_READY_UNRENDERED` | — | CON-0213 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0669` | `CON-0223` | **A5** | `MT196` | `SPEC_READY_UNRENDERED` | — | CON-0223 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0670` | `CON-0233` | **A5** | `MT197` | `SPEC_READY_UNRENDERED` | — | CON-0233 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0671` | `CON-0243` | **A5** | `MT198` | `SCORED_PASS` | — | CON-0243 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0672` | `CON-0253` | **A5** | `MT199` | `SCORED_PASS` | — | CON-0253 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0673` | `CON-0263` | **A5** | `MT200` | `SCORED_PASS` | — | CON-0263 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0674` | `CON-0273` | **A5** | `MT167` | `SCORED_PASS` | — | CON-0273 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0675` | `CON-0283` | **A5** | `MT168` | `SCORED_PASS` | — | CON-0283 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0676` | `CON-0293` | **A5** | `MT169` | `SPEC_READY_UNRENDERED` | — | CON-0293 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0677` | `CON-0303` | **A5** | `MT170` | `SPEC_READY_UNRENDERED` | — | CON-0303 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0678` | `CON-0313` | **A5** | `MT171` | `SPEC_READY_UNRENDERED` | — | CON-0313 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0679` | `CON-0323` | **A5** | `MT172` | `SCORED_PASS` | — | CON-0323 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0680` | `CON-0333` | **A5** | `MT173` | `SCORED_PASS` | — | CON-0333 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0681` | `CON-0343` | **A5** | `MT174` | `SCORED_PASS` | — | CON-0343 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0682` | `CON-0353` | **A5** | `MT175` | `SCORED_PASS` | — | CON-0353 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0683` | `CON-0363` | **A5** | `MT176` | `SPEC_READY_UNRENDERED` | — | CON-0363 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0684` | `CON-0373` | **A5** | `MT177` | `SPEC_READY_UNRENDERED` | — | CON-0373 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0685` | `CON-0383` | **A5** | `MT178` | `SPEC_READY_UNRENDERED` | — | CON-0383 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0686` | `REF-0001` | **A5** | `MT179` | `SCORED_PASS` | — | REF-0001 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0687` | `REF-0011` | **A5** | `MT180` | `SCORED_PASS` | — | REF-0011 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0688` | `REF-0021` | **A5** | `MT181` | `SCORED_PASS` | — | REF-0021 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0689` | `REF-0031` | **A5** | `MT182` | `SPEC_READY_UNRENDERED` | — | REF-0031 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0690` | `REF-0049` | **A5** | `MT183` | `SPEC_READY_UNRENDERED` | — | REF-0049 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0691` | `REF-0069` | **A5** | `MT184` | `SPEC_READY_UNRENDERED` | — | REF-0069 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0692` | `REF-0085` | **A5** | `MT185` | `SPEC_READY_UNRENDERED` | — | REF-0085 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0693` | `REF-0102` | **A5** | `MT186` | `SCORED_PASS` | — | REF-0102 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0694` | `REF-0118` | **A5** | `MT187` | `SCORED_PASS` | — | REF-0118 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0695` | `REF-0132` | **A5** | `MT188` | `SCORED_PASS` | — | REF-0132 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0696` | `REF-0148` | **A5** | `MT189` | `SPEC_READY_UNRENDERED` | — | REF-0148 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0697` | `REF-0182` | **A5** | `MT190` | `SPEC_READY_UNRENDERED` | — | REF-0182 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0698` | `REF-0203` | **A5** | `MT191` | `SPEC_READY_UNRENDERED` | — | REF-0203 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0699` | `REF-0221` | **A5** | `MT192` | `SCORED_PASS` | — | REF-0221 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0700` | `REF-0235` | **A5** | `MT193` | `SCORED_PASS` | — | REF-0235 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0701` | `REF-0247` | **A5** | `MT194` | `SCORED_PASS` | Score 3/5 | REF-0247 — Traditional Indian folk-art miniature & textile aesthetic paired with raw blue/brown ink storyboard linework |
-| `0702` | `REF-0264` | **A5** | `MT195` | `SPEC_READY_UNRENDERED` | — | REF-0264 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0703` | `REF-0302` | **A5** | `MT196` | `SCORED_PASS` | — | REF-0302 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0704` | `REF-0312` | **A5** | `MT197` | `SCORED_PASS` | Score 5/5 | REF-0312 — Photorealistic subterranean nature photography featuring wet dark rock, silky long-exposure water, and dense p |
-| `0705` | `REF-0322` | **A5** | `MT198` | `SCORED_PASS` | — | REF-0322 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0706` | `REF-0332` | **A5** | `MT199` | `SCORED_PASS` | — | REF-0332 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0707` | `REF-0342` | **A5** | `MT200` | `SCORED_PASS` | — | REF-0342 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0708` | `REF-0352` | **A5** | `MT167` | `SCORED_PASS` | — | REF-0352 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0709` | `REF-0368` | **A5** | `MT168` | `SCORED_PASS` | — | REF-0368 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0710` | `REF-0378` | **A5** | `MT169` | `SCORED_PASS` | — | REF-0378 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0711` | `REF-0388` | **A5** | `MT170` | `SCORED_PASS` | — | REF-0388 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS) |
-| `0712` | `_agent4` | **A5** | `MT171` | `SPEC_READY_UNRENDERED` | — | _agent4 — Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED) |
-| `0713` | `MISSING_SPEC_04` | **A5** | `MT172` | `MISSING_SPEC` | — | MISSING_SPEC_04 — Concept rebuild mapped to The Peace Mission & Vishvarupa (MISSING_SPEC) |
-| `0714` | `MISSING_SPEC_14` | **A5** | `MT173` | `MISSING_SPEC` | — | MISSING_SPEC_14 — Concept rebuild mapped to The Peace Mission & Vishvarupa (MISSING_SPEC) |
-| `0715` | `MISSING_SPEC_24` | **A5** | `MT174` | `MISSING_SPEC` | — | MISSING_SPEC_24 — Concept rebuild mapped to The Peace Mission & Vishvarupa (MISSING_SPEC) |
-| `0716` | `MISSING_SPEC_34` | **A5** | `MT175` | `MISSING_SPEC` | — | MISSING_SPEC_34 — Concept rebuild mapped to The Peace Mission & Vishvarupa (MISSING_SPEC) |
-| `0717` | `MISSING_SPEC_44` | **A5** | `MT176` | `MISSING_SPEC` | — | MISSING_SPEC_44 — Concept rebuild mapped to The Peace Mission & Vishvarupa (MISSING_SPEC) |
-| `0718` | `MISSING_SPEC_54` | **A5** | `MT177` | `MISSING_SPEC` | — | MISSING_SPEC_54 — Concept rebuild mapped to The Peace Mission & Vishvarupa (MISSING_SPEC) |
-| `0760` | `CON-0004` | **A6** | `MT207` | `SCORED_FAIL` | — | CON-0004 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_FAIL) |
-| `0761` | `CON-0014` | **A6** | `MT208` | `SCORED_PASS` | — | CON-0014 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0762` | `CON-0024` | **A6** | `MT209` | `SCORED_PASS` | — | CON-0024 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0763` | `CON-0034` | **A6** | `MT210` | `SCORED_PASS` | — | CON-0034 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0764` | `CON-0044` | **A6** | `MT211` | `SCORED_PASS` | — | CON-0044 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0765` | `CON-0054` | **A6** | `MT212` | `SPEC_READY_UNRENDERED` | — | CON-0054 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0766` | `CON-0064` | **A6** | `MT213` | `SPEC_READY_UNRENDERED` | — | CON-0064 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0767` | `CON-0074` | **A6** | `MT214` | `SPEC_READY_UNRENDERED` | — | CON-0074 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0768` | `CON-0084` | **A6** | `MT215` | `SCORED_PASS` | — | CON-0084 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0769` | `CON-0094` | **A6** | `MT216` | `SCORED_PASS` | — | CON-0094 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0770` | `CON-0104` | **A6** | `MT217` | `SCORED_PASS` | — | CON-0104 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0771` | `CON-0114` | **A6** | `MT218` | `SCORED_PASS` | — | CON-0114 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0772` | `CON-0124` | **A6** | `MT219` | `SCORED_PASS` | — | CON-0124 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0773` | `CON-0134` | **A6** | `MT220` | `SPEC_READY_UNRENDERED` | — | CON-0134 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0774` | `CON-0144` | **A6** | `MT221` | `SPEC_READY_UNRENDERED` | — | CON-0144 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0775` | `CON-0154` | **A6** | `MT222` | `SPEC_READY_UNRENDERED` | — | CON-0154 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0776` | `CON-0164` | **A6** | `MT223` | `SCORED_PASS` | — | CON-0164 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0777` | `CON-0174` | **A6** | `MT224` | `SCORED_PASS` | — | CON-0174 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0778` | `CON-0184` | **A6** | `MT225` | `SCORED_PASS` | — | CON-0184 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0779` | `CON-0194` | **A6** | `MT226` | `SCORED_PASS` | — | CON-0194 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0780` | `CON-0204` | **A6** | `MT227` | `SCORED_PASS` | — | CON-0204 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0781` | `CON-0214` | **A6** | `MT228` | `SPEC_READY_UNRENDERED` | — | CON-0214 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0782` | `CON-0224` | **A6** | `MT229` | `SPEC_READY_UNRENDERED` | — | CON-0224 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0783` | `CON-0234` | **A6** | `MT230` | `SPEC_READY_UNRENDERED` | — | CON-0234 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0784` | `CON-0244` | **A6** | `MT231` | `SCORED_PASS` | — | CON-0244 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0785` | `CON-0254` | **A6** | `MT232` | `SCORED_PASS` | — | CON-0254 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0786` | `CON-0264` | **A6** | `MT233` | `SCORED_PASS` | — | CON-0264 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0787` | `CON-0274` | **A6** | `MT234` | `SCORED_PASS` | — | CON-0274 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0788` | `CON-0284` | **A6** | `MT235` | `SCORED_PASS` | — | CON-0284 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0789` | `CON-0294` | **A6** | `MT236` | `SPEC_READY_UNRENDERED` | — | CON-0294 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0790` | `CON-0304` | **A6** | `MT237` | `SPEC_READY_UNRENDERED` | — | CON-0304 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0791` | `CON-0314` | **A6** | `MT238` | `SPEC_READY_UNRENDERED` | — | CON-0314 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0792` | `CON-0324` | **A6** | `MT239` | `SCORED_PASS` | — | CON-0324 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0793` | `CON-0334` | **A6** | `MT240` | `SCORED_PASS` | — | CON-0334 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0794` | `CON-0344` | **A6** | `MT201` | `SCORED_PASS` | — | CON-0344 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0795` | `CON-0354` | **A6** | `MT202` | `SCORED_PASS` | — | CON-0354 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0796` | `CON-0364` | **A6** | `MT203` | `SPEC_READY_UNRENDERED` | — | CON-0364 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0797` | `CON-0374` | **A6** | `MT204` | `SPEC_READY_UNRENDERED` | — | CON-0374 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0798` | `CON-0384` | **A6** | `MT205` | `SPEC_READY_UNRENDERED` | — | CON-0384 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0799` | `REF-0002` | **A6** | `MT206` | `SCORED_PASS` | — | REF-0002 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0800` | `REF-0012` | **A6** | `MT207` | `SCORED_PASS` | — | REF-0012 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0801` | `REF-0022` | **A6** | `MT208` | `SCORED_PASS` | — | REF-0022 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0802` | `REF-0032` | **A6** | `MT209` | `SPEC_READY_UNRENDERED` | — | REF-0032 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0803` | `REF-0050` | **A6** | `MT210` | `SPEC_READY_UNRENDERED` | 5/5 | REF-0050 — Hand-drawn 2D frame-by-frame VFX animation on twos/ones with fluid overlapping S-curve flame whips and ember b |
-| `0804` | `REF-0072` | **A6** | `MT211` | `SPEC_READY_UNRENDERED` | — | REF-0072 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0805` | `REF-0086` | **A6** | `MT212` | `SPEC_READY_UNRENDERED` | — | REF-0086 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0806` | `REF-0103` | **A6** | `MT213` | `SCORED_PASS` | — | REF-0103 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0807` | `REF-0119` | **A6** | `MT214` | `SCORED_PASS` | — | REF-0119 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0808` | `REF-0133` | **A6** | `MT215` | `SCORED_PASS` | — | REF-0133 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0809` | `REF-0149` | **A6** | `MT216` | `SPEC_READY_UNRENDERED` | — | REF-0149 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0810` | `REF-0183` | **A6** | `MT217` | `SPEC_READY_UNRENDERED` | — | REF-0183 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0811` | `REF-0206` | **A6** | `MT218` | `SPEC_READY_UNRENDERED` | — | REF-0206 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0812` | `REF-0222` | **A6** | `MT219` | `SCORED_PASS` | — | REF-0222 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0813` | `REF-0236` | **A6** | `MT220` | `SCORED_PASS` | — | REF-0236 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0814` | `REF-0251` | **A6** | `MT221` | `SCORED_PASS` | Score 5/5 | REF-0251 — Richly painted mythic illustration/animation with crisp character linework, detailed ocean foam, and glowing r |
-| `0815` | `REF-0268` | **A6** | `MT222` | `SPEC_READY_UNRENDERED` | 5/5 | REF-0268 — Slow majestic 360-degree showcase turntable holding a frozen dynamic mid-air archery climax pose |
-| `0816` | `REF-0303` | **A6** | `MT223` | `SCORED_PASS` | — | REF-0303 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0817` | `REF-0313` | **A6** | `MT224` | `SCORED_PASS` | — | REF-0313 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0818` | `REF-0323` | **A6** | `MT225` | `SCORED_PASS` | — | REF-0323 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0819` | `REF-0333` | **A6** | `MT226` | `SCORED_PASS` | — | REF-0333 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0820` | `REF-0343` | **A6** | `MT227` | `SCORED_PASS` | — | REF-0343 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0821` | `REF-0353` | **A6** | `MT228` | `SCORED_PASS` | — | REF-0353 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0822` | `REF-0369` | **A6** | `MT229` | `SCORED_PASS` | — | REF-0369 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0823` | `REF-0379` | **A6** | `MT230` | `SCORED_PASS` | — | REF-0379 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0824` | `REF-0389` | **A6** | `MT231` | `SCORED_PASS` | — | REF-0389 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS) |
-| `0825` | `_agent5` | **A6** | `MT232` | `SPEC_READY_UNRENDERED` | — | _agent5 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED) |
-| `0826` | `MISSING_SPEC_05` | **A6** | `MT233` | `MISSING_SPEC` | — | MISSING_SPEC_05 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (MISSING_SPEC) |
-| `0827` | `MISSING_SPEC_15` | **A6** | `MT234` | `MISSING_SPEC` | — | MISSING_SPEC_15 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (MISSING_SPEC) |
-| `0828` | `MISSING_SPEC_25` | **A6** | `MT235` | `MISSING_SPEC` | — | MISSING_SPEC_25 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (MISSING_SPEC) |
-| `0829` | `MISSING_SPEC_35` | **A6** | `MT236` | `MISSING_SPEC` | — | MISSING_SPEC_35 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (MISSING_SPEC) |
-| `0830` | `MISSING_SPEC_45` | **A6** | `MT237` | `MISSING_SPEC` | — | MISSING_SPEC_45 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (MISSING_SPEC) |
-| `0831` | `MISSING_SPEC_55` | **A6** | `MT238` | `MISSING_SPEC` | — | MISSING_SPEC_55 — Concept rebuild mapped to The Bhagavad Gita on the Battlefield (MISSING_SPEC) |
-| `0887` | `CON-0005` | **A7** | `MT258` | `SCORED_PASS` | — | CON-0005 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0888` | `CON-0015` | **A7** | `MT259` | `SCORED_FAIL` | — | CON-0015 — Concept rebuild mapped to The War Unleashed (SCORED_FAIL) |
-| `0889` | `CON-0025` | **A7** | `MT260` | `SCORED_PASS` | — | CON-0025 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0890` | `CON-0035` | **A7** | `MT261` | `SCORED_PASS` | — | CON-0035 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0891` | `CON-0045` | **A7** | `MT262` | `SCORED_PASS` | — | CON-0045 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0892` | `CON-0055` | **A7** | `MT263` | `SPEC_READY_UNRENDERED` | — | CON-0055 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0893` | `CON-0065` | **A7** | `MT264` | `SPEC_READY_UNRENDERED` | — | CON-0065 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0894` | `CON-0075` | **A7** | `MT265` | `SPEC_READY_UNRENDERED` | — | CON-0075 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0895` | `CON-0085` | **A7** | `MT266` | `SCORED_FAIL` | — | CON-0085 — Concept rebuild mapped to The War Unleashed (SCORED_FAIL) |
-| `0896` | `CON-0095` | **A7** | `MT267` | `SCORED_FAIL` | — | CON-0095 — Concept rebuild mapped to The War Unleashed (SCORED_FAIL) |
-| `0897` | `CON-0105` | **A7** | `MT268` | `SCORED_PASS` | — | CON-0105 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0898` | `CON-0115` | **A7** | `MT269` | `SCORED_PASS` | — | CON-0115 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0899` | `CON-0125` | **A7** | `MT270` | `SCORED_PASS` | — | CON-0125 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0900` | `CON-0135` | **A7** | `MT271` | `SPEC_READY_UNRENDERED` | — | CON-0135 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0901` | `CON-0145` | **A7** | `MT272` | `SPEC_READY_UNRENDERED` | — | CON-0145 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0902` | `CON-0155` | **A7** | `MT273` | `SPEC_READY_UNRENDERED` | — | CON-0155 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0903` | `CON-0165` | **A7** | `MT274` | `SCORED_PASS` | — | CON-0165 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0904` | `CON-0175` | **A7** | `MT275` | `SCORED_PASS` | — | CON-0175 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0905` | `CON-0185` | **A7** | `MT276` | `SCORED_PASS` | — | CON-0185 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0906` | `CON-0195` | **A7** | `MT277` | `SCORED_PASS` | — | CON-0195 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0907` | `CON-0205` | **A7** | `MT278` | `SPEC_READY_UNRENDERED` | — | CON-0205 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0908` | `CON-0215` | **A7** | `MT279` | `SPEC_READY_UNRENDERED` | — | CON-0215 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0909` | `CON-0225` | **A7** | `MT280` | `SPEC_READY_UNRENDERED` | — | CON-0225 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0910` | `CON-0235` | **A7** | `MT281` | `SPEC_READY_UNRENDERED` | — | CON-0235 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0911` | `CON-0245` | **A7** | `MT282` | `SCORED_PASS` | — | CON-0245 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0912` | `CON-0255` | **A7** | `MT283` | `SCORED_PASS` | — | CON-0255 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0913` | `CON-0265` | **A7** | `MT284` | `SCORED_PASS` | — | CON-0265 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0914` | `CON-0275` | **A7** | `MT285` | `SCORED_PASS` | — | CON-0275 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0915` | `CON-0285` | **A7** | `MT286` | `SCORED_PASS` | — | CON-0285 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0916` | `CON-0295` | **A7** | `MT287` | `SPEC_READY_UNRENDERED` | — | CON-0295 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0917` | `CON-0305` | **A7** | `MT288` | `SPEC_READY_UNRENDERED` | — | CON-0305 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0918` | `CON-0315` | **A7** | `MT241` | `SCORED_FAIL` | — | CON-0315 — Concept rebuild mapped to The War Unleashed (SCORED_FAIL) |
-| `0919` | `CON-0325` | **A7** | `MT242` | `SCORED_PASS` | — | CON-0325 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0920` | `CON-0335` | **A7** | `MT243` | `SCORED_PASS` | — | CON-0335 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0921` | `CON-0345` | **A7** | `MT244` | `SCORED_PASS` | — | CON-0345 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0922` | `CON-0355` | **A7** | `MT245` | `SCORED_PASS` | — | CON-0355 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0923` | `CON-0365` | **A7** | `MT246` | `SPEC_READY_UNRENDERED` | — | CON-0365 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0924` | `CON-0375` | **A7** | `MT247` | `SPEC_READY_UNRENDERED` | — | CON-0375 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0925` | `CON-0385` | **A7** | `MT248` | `SPEC_READY_UNRENDERED` | — | CON-0385 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0926` | `REF-0003` | **A7** | `MT249` | `SCORED_PASS` | — | REF-0003 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0927` | `REF-0013` | **A7** | `MT250` | `SCORED_PASS` | — | REF-0013 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0928` | `REF-0023` | **A7** | `MT251` | `SCORED_PASS` | — | REF-0023 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0929` | `REF-0034` | **A7** | `MT252` | `SPEC_READY_UNRENDERED` | 4/5 | REF-0034 — Static multi-slide concept art showcase (6 vertical keyframe illustrations, no motion) |
-| `0930` | `REF-0054` | **A7** | `MT253` | `SPEC_READY_UNRENDERED` | — | REF-0054 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0931` | `REF-0074` | **A7** | `MT254` | `SPEC_READY_UNRENDERED` | — | REF-0074 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0932` | `REF-0088` | **A7** | `MT255` | `SPEC_READY_UNRENDERED` | — | REF-0088 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0933` | `REF-0104` | **A7** | `MT256` | `SCORED_PASS` | — | REF-0104 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0934` | `REF-0120` | **A7** | `MT257` | `SCORED_PASS` | — | REF-0120 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0935` | `REF-0134` | **A7** | `MT258` | `SCORED_PASS` | — | REF-0134 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0936` | `REF-0150` | **A7** | `MT259` | `SPEC_READY_UNRENDERED` | — | REF-0150 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0937` | `REF-0195` | **A7** | `MT260` | `SPEC_READY_UNRENDERED` | — | REF-0195 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0938` | `REF-0207` | **A7** | `MT261` | `SPEC_READY_UNRENDERED` | — | REF-0207 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0939` | `REF-0223` | **A7** | `MT262` | `SCORED_PASS` | — | REF-0223 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0940` | `REF-0237` | **A7** | `MT263` | `SCORED_PASS` | — | REF-0237 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0941` | `REF-0253` | **A7** | `MT264` | `SCORED_PASS` | — | REF-0253 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0942` | `REF-0270` | **A7** | `MT265` | `SPEC_READY_UNRENDERED` | — | REF-0270 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0943` | `REF-0304` | **A7** | `MT266` | `SCORED_PASS` | — | REF-0304 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0944` | `REF-0314` | **A7** | `MT267` | `SCORED_PASS` | Score 5/5 | REF-0314 — Photorealistic dramatic temple cinematography emphasizing deep chiaroscuro shadows, volumetric sunbeams, and g |
-| `0945` | `REF-0324` | **A7** | `MT268` | `SCORED_PASS` | — | REF-0324 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0946` | `REF-0334` | **A7** | `MT269` | `SCORED_PASS` | — | REF-0334 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0947` | `REF-0344` | **A7** | `MT270` | `SCORED_PASS` | — | REF-0344 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0948` | `REF-0354` | **A7** | `MT271` | `SCORED_PASS` | — | REF-0354 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0949` | `REF-0370` | **A7** | `MT272` | `SCORED_PASS` | — | REF-0370 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0950` | `REF-0380` | **A7** | `MT273` | `SCORED_PASS` | — | REF-0380 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0951` | `REF-0390` | **A7** | `MT274` | `SCORED_PASS` | — | REF-0390 — Concept rebuild mapped to The War Unleashed (SCORED_PASS) |
-| `0952` | `_s1` | **A7** | `MT275` | `SPEC_READY_UNRENDERED` | — | _s1 — Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED) |
-| `0953` | `MISSING_SPEC_06` | **A7** | `MT276` | `MISSING_SPEC` | — | MISSING_SPEC_06 — Concept rebuild mapped to The War Unleashed (MISSING_SPEC) |
-| `0954` | `MISSING_SPEC_16` | **A7** | `MT277` | `MISSING_SPEC` | — | MISSING_SPEC_16 — Concept rebuild mapped to The War Unleashed (MISSING_SPEC) |
-| `0955` | `MISSING_SPEC_26` | **A7** | `MT278` | `MISSING_SPEC` | — | MISSING_SPEC_26 — Concept rebuild mapped to The War Unleashed (MISSING_SPEC) |
-| `0956` | `MISSING_SPEC_36` | **A7** | `MT279` | `MISSING_SPEC` | — | MISSING_SPEC_36 — Concept rebuild mapped to The War Unleashed (MISSING_SPEC) |
-| `0957` | `MISSING_SPEC_46` | **A7** | `MT280` | `MISSING_SPEC` | — | MISSING_SPEC_46 — Concept rebuild mapped to The War Unleashed (MISSING_SPEC) |
-| `0958` | `MISSING_SPEC_56` | **A7** | `MT281` | `MISSING_SPEC` | — | MISSING_SPEC_56 — Concept rebuild mapped to The War Unleashed (MISSING_SPEC) |
-| `0998` | `CON-0006` | **A8** | `MT303` | `SCORED_PASS` | — | CON-0006 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `0999` | `CON-0016` | **A8** | `MT304` | `SCORED_PASS` | — | CON-0016 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1000` | `CON-0026` | **A8** | `MT305` | `SCORED_PASS` | — | CON-0026 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1001` | `CON-0036` | **A8** | `MT306` | `SCORED_PASS` | — | CON-0036 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1002` | `CON-0046` | **A8** | `MT307` | `SCORED_PASS` | — | CON-0046 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1003` | `CON-0056` | **A8** | `MT308` | `SPEC_READY_UNRENDERED` | — | CON-0056 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1004` | `CON-0066` | **A8** | `MT309` | `SPEC_READY_UNRENDERED` | — | CON-0066 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1005` | `CON-0076` | **A8** | `MT310` | `SPEC_READY_UNRENDERED` | — | CON-0076 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1006` | `CON-0086` | **A8** | `MT311` | `SCORED_PASS` | — | CON-0086 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1007` | `CON-0096` | **A8** | `MT312` | `SCORED_PASS` | — | CON-0096 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1008` | `CON-0106` | **A8** | `MT313` | `SCORED_PASS` | — | CON-0106 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1009` | `CON-0116` | **A8** | `MT314` | `SCORED_PASS` | — | CON-0116 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1010` | `CON-0126` | **A8** | `MT315` | `SCORED_PASS` | — | CON-0126 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1011` | `CON-0136` | **A8** | `MT316` | `SPEC_READY_UNRENDERED` | — | CON-0136 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1012` | `CON-0146` | **A8** | `MT317` | `SPEC_READY_UNRENDERED` | — | CON-0146 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1013` | `CON-0156` | **A8** | `MT318` | `SPEC_READY_UNRENDERED` | — | CON-0156 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1014` | `CON-0166` | **A8** | `MT319` | `SCORED_PASS` | — | CON-0166 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1015` | `CON-0176` | **A8** | `MT320` | `SCORED_PASS` | — | CON-0176 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1016` | `CON-0186` | **A8** | `MT321` | `SCORED_PASS` | — | CON-0186 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1017` | `CON-0196` | **A8** | `MT322` | `SCORED_PASS` | — | CON-0196 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1018` | `CON-0206` | **A8** | `MT323` | `SCORED_PASS` | — | CON-0206 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1019` | `CON-0216` | **A8** | `MT324` | `SPEC_READY_UNRENDERED` | — | CON-0216 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1020` | `CON-0226` | **A8** | `MT325` | `SPEC_READY_UNRENDERED` | — | CON-0226 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1021` | `CON-0236` | **A8** | `MT326` | `SPEC_READY_UNRENDERED` | — | CON-0236 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1022` | `CON-0246` | **A8** | `MT327` | `SCORED_PASS` | — | CON-0246 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1023` | `CON-0256` | **A8** | `MT328` | `SCORED_PASS` | — | CON-0256 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1024` | `CON-0266` | **A8** | `MT329` | `SCORED_PASS` | — | CON-0266 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1025` | `CON-0276` | **A8** | `MT330` | `SCORED_PASS` | — | CON-0276 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1026` | `CON-0286` | **A8** | `MT331` | `SPEC_READY_UNRENDERED` | — | CON-0286 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1027` | `CON-0296` | **A8** | `MT332` | `SPEC_READY_UNRENDERED` | — | CON-0296 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1028` | `CON-0306` | **A8** | `MT333` | `SPEC_READY_UNRENDERED` | — | CON-0306 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1029` | `CON-0316` | **A8** | `MT334` | `SCORED_PASS` | — | CON-0316 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1030` | `CON-0326` | **A8** | `MT335` | `SCORED_PASS` | — | CON-0326 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1031` | `CON-0336` | **A8** | `MT336` | `SCORED_PASS` | — | CON-0336 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1032` | `CON-0346` | **A8** | `MT289` | `SCORED_PASS` | — | CON-0346 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1033` | `CON-0356` | **A8** | `MT290` | `SCORED_PASS` | — | CON-0356 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1034` | `CON-0366` | **A8** | `MT291` | `SPEC_READY_UNRENDERED` | — | CON-0366 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1035` | `CON-0376` | **A8** | `MT292` | `SPEC_READY_UNRENDERED` | — | CON-0376 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1036` | `CON-0386` | **A8** | `MT293` | `SPEC_READY_UNRENDERED` | — | CON-0386 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1037` | `REF-0004` | **A8** | `MT294` | `SCORED_PASS` | — | REF-0004 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1038` | `REF-0014` | **A8** | `MT295` | `SCORED_PASS` | 5/5 | REF-0014 — Smooth procedural ring expansion/ascension (Geometry Nodes / keyframed scale & Z-offset) synced with viewport  |
-| `1039` | `REF-0024` | **A8** | `MT296` | `SCORED_PASS` | — | REF-0024 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1040` | `REF-0035` | **A8** | `MT297` | `SPEC_READY_UNRENDERED` | — | REF-0035 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1041` | `REF-0057` | **A8** | `MT298` | `SPEC_READY_UNRENDERED` | — | REF-0057 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1042` | `REF-0076` | **A8** | `MT299` | `SPEC_READY_UNRENDERED` | — | REF-0076 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1043` | `REF-0090` | **A8** | `MT300` | `SPEC_READY_UNRENDERED` | — | REF-0090 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1044` | `REF-0108` | **A8** | `MT301` | `SCORED_FAIL` | — | REF-0108 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_FAIL) |
-| `1045` | `REF-0121` | **A8** | `MT302` | `SCORED_PASS` | 5/5 | REF-0121 — Fluid slow-paced atmospheric 2.5D/3D camera drifts paired with expressive blinking/breathing character animati |
-| `1046` | `REF-0135` | **A8** | `MT303` | `SCORED_PASS` | 5/5 | REF-0135 — Stylized 2D/cel-shaded cinematic animation with kinetic wind cloth motion, speed pans, and dramatic eye-snap b |
-| `1047` | `REF-0155` | **A8** | `MT304` | `SPEC_READY_UNRENDERED` | — | REF-0155 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1048` | `REF-0196` | **A8** | `MT305` | `SPEC_READY_UNRENDERED` | — | REF-0196 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1049` | `REF-0208` | **A8** | `MT306` | `SPEC_READY_UNRENDERED` | 5/5 | REF-0208 — Live-action dramatic close-up acting, slow-motion silhouetted chariot motion, and intense shot-reverse-shot di |
-| `1050` | `REF-0225` | **A8** | `MT307` | `SCORED_PASS` | — | REF-0225 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1051` | `REF-0238` | **A8** | `MT308` | `SCORED_PASS` | — | REF-0238 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1052` | `REF-0254` | **A8** | `MT309` | `SCORED_PASS` | Score 3/5 | REF-0254 — Detailed traditional spiral-notebook pen-and-ink cosmic Krishna artwork overlaid with harsh modern red/cyan gl |
-| `1053` | `REF-0273` | **A8** | `MT310` | `SPEC_READY_UNRENDERED` | 5/5 | REF-0273 — Fluid martial-arts action animation with realistic weight, dynamic leaps, and wind-swept grass interaction |
-| `1054` | `REF-0305` | **A8** | `MT311` | `SCORED_PASS` | 4/5 | REF-0305 — Screen-recorded horizontal camera pan across a static ultra-wide digital illustration inside paint software UI |
-| `1055` | `REF-0315` | **A8** | `MT312` | `SCORED_PASS` | — | REF-0315 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1056` | `REF-0325` | **A8** | `MT313` | `SCORED_PASS` | — | REF-0325 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1057` | `REF-0335` | **A8** | `MT314` | `SCORED_PASS` | — | REF-0335 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1058` | `REF-0345` | **A8** | `MT315` | `SCORED_PASS` | — | REF-0345 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1059` | `REF-0355` | **A8** | `MT316` | `SCORED_PASS` | — | REF-0355 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1060` | `REF-0371` | **A8** | `MT317` | `SCORED_PASS` | — | REF-0371 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1061` | `REF-0381` | **A8** | `MT318` | `SCORED_PASS` | — | REF-0381 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1062` | `REF-0391` | **A8** | `MT319` | `SCORED_PASS` | — | REF-0391 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS) |
-| `1063` | `_s2` | **A8** | `MT320` | `SPEC_READY_UNRENDERED` | — | _s2 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED) |
-| `1064` | `MISSING_SPEC_07` | **A8** | `MT321` | `MISSING_SPEC` | — | MISSING_SPEC_07 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (MISSING_SPEC) |
-| `1065` | `MISSING_SPEC_17` | **A8** | `MT322` | `MISSING_SPEC` | — | MISSING_SPEC_17 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (MISSING_SPEC) |
-| `1066` | `MISSING_SPEC_27` | **A8** | `MT323` | `MISSING_SPEC` | — | MISSING_SPEC_27 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (MISSING_SPEC) |
-| `1067` | `MISSING_SPEC_37` | **A8** | `MT324` | `MISSING_SPEC` | — | MISSING_SPEC_37 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (MISSING_SPEC) |
-| `1068` | `MISSING_SPEC_47` | **A8** | `MT325` | `MISSING_SPEC` | — | MISSING_SPEC_47 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (MISSING_SPEC) |
-| `1069` | `MISSING_SPEC_57` | **A8** | `MT326` | `MISSING_SPEC` | — | MISSING_SPEC_57 — Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (MISSING_SPEC) |
-| `1119` | `CON-0007` | **A9** | `MT356` | `SCORED_FAIL` | — | CON-0007 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_FAIL) |
-| `1120` | `CON-0017` | **A9** | `MT357` | `SCORED_PASS` | — | CON-0017 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1121` | `CON-0027` | **A9** | `MT358` | `SCORED_PASS` | — | CON-0027 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1122` | `CON-0037` | **A9** | `MT359` | `SCORED_PASS` | — | CON-0037 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1123` | `CON-0047` | **A9** | `MT360` | `SCORED_PASS` | — | CON-0047 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1124` | `CON-0057` | **A9** | `MT337` | `SPEC_READY_UNRENDERED` | — | CON-0057 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1125` | `CON-0067` | **A9** | `MT338` | `SPEC_READY_UNRENDERED` | — | CON-0067 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1126` | `CON-0077` | **A9** | `MT339` | `SPEC_READY_UNRENDERED` | — | CON-0077 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1127` | `CON-0087` | **A9** | `MT340` | `SCORED_FAIL` | — | CON-0087 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_FAIL) |
-| `1128` | `CON-0097` | **A9** | `MT341` | `SCORED_PASS` | — | CON-0097 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1129` | `CON-0107` | **A9** | `MT342` | `SCORED_PASS` | — | CON-0107 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1130` | `CON-0117` | **A9** | `MT343` | `SCORED_PASS` | — | CON-0117 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1131` | `CON-0127` | **A9** | `MT344` | `SCORED_PASS` | — | CON-0127 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1132` | `CON-0137` | **A9** | `MT345` | `SPEC_READY_UNRENDERED` | — | CON-0137 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1133` | `CON-0147` | **A9** | `MT346` | `SPEC_READY_UNRENDERED` | — | CON-0147 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1134` | `CON-0157` | **A9** | `MT347` | `SPEC_READY_UNRENDERED` | — | CON-0157 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1135` | `CON-0167` | **A9** | `MT348` | `SCORED_PASS` | — | CON-0167 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1136` | `CON-0177` | **A9** | `MT349` | `SCORED_PASS` | — | CON-0177 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1137` | `CON-0187` | **A9** | `MT350` | `SCORED_PASS` | — | CON-0187 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1138` | `CON-0197` | **A9** | `MT351` | `SCORED_PASS` | — | CON-0197 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1139` | `CON-0207` | **A9** | `MT352` | `SPEC_READY_UNRENDERED` | — | CON-0207 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1140` | `CON-0217` | **A9** | `MT353` | `SPEC_READY_UNRENDERED` | — | CON-0217 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1141` | `CON-0227` | **A9** | `MT354` | `SPEC_READY_UNRENDERED` | — | CON-0227 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1142` | `CON-0237` | **A9** | `MT355` | `SCORED_PASS` | — | CON-0237 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1143` | `CON-0247` | **A9** | `MT356` | `SCORED_PASS` | — | CON-0247 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1144` | `CON-0257` | **A9** | `MT357` | `SCORED_PASS` | — | CON-0257 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1145` | `CON-0267` | **A9** | `MT358` | `SCORED_PASS` | — | CON-0267 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1146` | `CON-0277` | **A9** | `MT359` | `SCORED_PASS` | — | CON-0277 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1147` | `CON-0287` | **A9** | `MT360` | `SPEC_READY_UNRENDERED` | — | CON-0287 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1148` | `CON-0297` | **A9** | `MT337` | `SPEC_READY_UNRENDERED` | — | CON-0297 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1149` | `CON-0307` | **A9** | `MT338` | `SPEC_READY_UNRENDERED` | — | CON-0307 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1150` | `CON-0317` | **A9** | `MT339` | `SCORED_PASS` | — | CON-0317 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1151` | `CON-0327` | **A9** | `MT340` | `SCORED_PASS` | — | CON-0327 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1152` | `CON-0337` | **A9** | `MT341` | `SCORED_PASS` | — | CON-0337 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1153` | `CON-0347` | **A9** | `MT342` | `SCORED_PASS` | — | CON-0347 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1154` | `CON-0357` | **A9** | `MT343` | `SCORED_PASS` | — | CON-0357 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1155` | `CON-0367` | **A9** | `MT344` | `SPEC_READY_UNRENDERED` | — | CON-0367 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1156` | `CON-0377` | **A9** | `MT345` | `SPEC_READY_UNRENDERED` | — | CON-0377 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1157` | `CON-0387` | **A9** | `MT346` | `SPEC_READY_UNRENDERED` | — | CON-0387 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1158` | `REF-0005` | **A9** | `MT347` | `SCORED_PASS` | — | REF-0005 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1159` | `REF-0015` | **A9** | `MT348` | `SCORED_PASS` | — | REF-0015 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1160` | `REF-0025` | **A9** | `MT349` | `SCORED_PASS` | — | REF-0025 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1161` | `REF-0036` | **A9** | `MT350` | `SPEC_READY_UNRENDERED` | — | REF-0036 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1162` | `REF-0059` | **A9** | `MT351` | `SPEC_READY_UNRENDERED` | 5/5 | REF-0059 — Lush feature-quality 3D/2.5D stylized character animation with fluid magical ribbon simulation and epic scale  |
-| `1163` | `REF-0077` | **A9** | `MT352` | `SPEC_READY_UNRENDERED` | — | REF-0077 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1164` | `REF-0092` | **A9** | `MT353` | `SPEC_READY_UNRENDERED` | 5/5 | REF-0092 — Weightful dramatic 3D character acting—labored breathing, solemn dialogue lip-sync, solar energy wash, and cri |
-| `1165` | `REF-0109` | **A9** | `MT354` | `SCORED_PASS` | — | REF-0109 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1166` | `REF-0122` | **A9** | `MT355` | `SCORED_PASS` | — | REF-0122 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1167` | `REF-0140` | **A9** | `MT356` | `SCORED_PASS` | Score 4/5 | REF-0140 — Live-action 2x anamorphic 35mm filmic look (desaturated teal-amber sci-fi war aesthetic) + neutral-grey charac |
-| `1168` | `REF-0162` | **A9** | `MT357` | `SPEC_READY_UNRENDERED` | — | REF-0162 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1169` | `REF-0197` | **A9** | `MT358` | `SPEC_READY_UNRENDERED` | — | REF-0197 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1170` | `REF-0209` | **A9** | `MT359` | `SPEC_READY_UNRENDERED` | 5/5 | REF-0209 — Snappy 2D keyframe animation with anticipation squats, fast smear/pan motion, and crisp impact timing. |
-| `1171` | `REF-0226` | **A9** | `MT360` | `SCORED_FAIL` | 5/5 | REF-0226 — Graphic, heroic 2D/cel-shaded animation blending sweeping anime-style impact frames, glowing energy arcs, and  |
-| `1172` | `REF-0239` | **A9** | `MT337` | `SCORED_PASS` | — | REF-0239 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1173` | `REF-0256` | **A9** | `MT338` | `SCORED_PASS` | — | REF-0256 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1174` | `REF-0275` | **A9** | `MT339` | `SPEC_READY_UNRENDERED` | 5/5 | REF-0275 — Cinematic trailer pacing: slow heroic holds, rapid battlefield cross-cuts, conch-shell closeup -> massive char |
-| `1175` | `REF-0306` | **A9** | `MT340` | `SCORED_PASS` | — | REF-0306 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1176` | `REF-0316` | **A9** | `MT341` | `SCORED_PASS` | — | REF-0316 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1177` | `REF-0326` | **A9** | `MT342` | `SCORED_PASS` | — | REF-0326 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1178` | `REF-0336` | **A9** | `MT343` | `SCORED_PASS` | — | REF-0336 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1179` | `REF-0346` | **A9** | `MT344` | `SCORED_PASS` | — | REF-0346 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1180` | `REF-0356` | **A9** | `MT345` | `SCORED_PASS` | — | REF-0356 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1181` | `REF-0372` | **A9** | `MT346` | `SCORED_PASS` | — | REF-0372 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1182` | `REF-0382` | **A9** | `MT347` | `SCORED_PASS` | — | REF-0382 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1183` | `REF-0392` | **A9** | `MT348` | `SCORED_PASS` | — | REF-0392 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS) |
-| `1184` | `_s3` | **A9** | `MT349` | `SPEC_READY_UNRENDERED` | — | _s3 — Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED) |
-| `1185` | `MISSING_SPEC_08` | **A9** | `MT350` | `MISSING_SPEC` | — | MISSING_SPEC_08 — Concept rebuild mapped to Title Reveal & Post-Credits Button (MISSING_SPEC) |
-| `1186` | `MISSING_SPEC_18` | **A9** | `MT351` | `MISSING_SPEC` | — | MISSING_SPEC_18 — Concept rebuild mapped to Title Reveal & Post-Credits Button (MISSING_SPEC) |
-| `1187` | `MISSING_SPEC_28` | **A9** | `MT352` | `MISSING_SPEC` | — | MISSING_SPEC_28 — Concept rebuild mapped to Title Reveal & Post-Credits Button (MISSING_SPEC) |
-| `1188` | `MISSING_SPEC_38` | **A9** | `MT353` | `MISSING_SPEC` | — | MISSING_SPEC_38 — Concept rebuild mapped to Title Reveal & Post-Credits Button (MISSING_SPEC) |
-| `1189` | `MISSING_SPEC_48` | **A9** | `MT354` | `MISSING_SPEC` | — | MISSING_SPEC_48 — Concept rebuild mapped to Title Reveal & Post-Credits Button (MISSING_SPEC) |
-| `1190` | `MISSING_SPEC_58` | **A9** | `MT355` | `MISSING_SPEC` | — | MISSING_SPEC_58 — Concept rebuild mapped to Title Reveal & Post-Credits Button (MISSING_SPEC) |
+| # | ID | Act | Source Reel Link(s) | Rating | Derived Concepts / Title |
+|---:|---|---:|---|---|---|
+| `0015` | `CON-0008` | **A0** | [REF-0003](https://www.instagram.com/p/DfGsllVuDTf/) | 1/5 | Night War-Yajna Torch Line |
+| `0016` | `CON-0018` | **A0** | [REF-0006](https://www.instagram.com/p/Dfw1Loez37-/) | 2/5 | Crimson Ash Ashwatthama Reveal |
+| `0017` | `CON-0028` | **A0** | [REF-0010](https://www.instagram.com/p/Dflb6FNzBAf/) | 5/5 | Garuda Banking Through Dawn Clouds |
+| `0018` | `CON-0038` | **A0** | [REF-0013](https://www.instagram.com/p/Df4IwpEiCe6/) | 2/5 | Ink-Wash Parva Title Sequence |
+| `0019` | `CON-0048` | **A0** | [REF-0016](https://www.instagram.com/p/DfKbf3UvhPL/) | 2/5 | 2-Frame Graphic Outline Impact Cut |
+| `0020` | `CON-0058` | **A0** | [REF-0020](https://www.instagram.com/p/Dfjuy3QIYHi/) | 4/5 | 45° Canopy Sunbeam Dvaita Clearing |
+| `0021` | `CON-0068` | **A0** | [REF-0023](https://www.instagram.com/p/DdDcUPizHMS/) | 4/5 | Overhead Maw Vault Scale Shot |
+| `0022` | `CON-0078` | **A0** | [REF-0026](https://www.instagram.com/p/DgAd2VFtJhD/) | 2/5 | Mist-Separated Prabhamandala Halo |
+| `0023` | `CON-0088` | **A0** | [REF-0030](https://www.instagram.com/p/DgGICr2t6cB/) | 3/5 | Two-Frame Solid-Gold Impact Silhouette |
+| `0024` | `CON-0098` | **A0** | [REF-0210](https://www.instagram.com/p/Def8U2PzkoV/) | 4/5 | EP01 "Arjuna vs Karna" |
+| `0025` | `CON-0108` | **A0** | [REF-0078](https://www.instagram.com/p/DdS99qnziI9/) | 3/5 | S1E01 "The Scribe" |
+| `0026` | `CON-0118` | **A0** | [REF-0272](https://www.instagram.com/p/Dd7CQx_hxIm/) | 4/5 | River/water deity lookdev (Ganga/Matsya luminescence) & South Asian mythic framing |
+| `0027` | `CON-0128` | **A0** | [REF-0282](https://www.instagram.com/p/DaqEMkbgPt1/) | 3/5 | Volumetric fog & overgrown stone-staircase depth for Vanaparva ashram or Indrakila Sh |
+| `0028` | `CON-0138` | **A0** | [REF-0200](https://www.instagram.com/p/Db0vevgtdGw/) | 5/5 | Commander inspection / Duryodhana or Bhishma walking before the Akshauhini ranks at d |
+| `0029` | `CON-0148` | **A0** | [REF-0228](https://www.instagram.com/p/Ddj-2obA5Gy/) | 3/5 | Anamorphic 2.33:1 cel-shaded close-up framing for young Abhimanyu or Nakula/Sahadeva |
+| `0030` | `CON-0158` | **A0** | [REF-0246](https://www.instagram.com/p/DZaX6lYozCg/) | 5/5 | Bow-vs-blade close-quarters agility & fraternal archery-duel rhythm (Arjuna vs Karna |
+| `0031` | `CON-0168` | **A0** | [REF-0034](https://www.instagram.com/p/DgJ5YGwGgQs/) | 4/5 | `LOOK` |
+| `0032` | `CON-0178` | **A0** | [REF-0066](https://www.instagram.com/p/DfaMQq0sOvi/) | 4/5 | `LOOK` |
+| `0033` | `CON-0188` | **A0** | [REF-0090](https://www.instagram.com/p/De-McwLT1ki/) | 4/5 | `STORY` |
+| `0034` | `CON-0198` | **A0** | [REF-0118](https://www.instagram.com/p/DfkCnVDud3q/) | 3/5 | `STAGING` |
+| `0035` | `CON-0208` | **A0** | [REF-0140](https://www.instagram.com/p/DgAk1LDiWEU/) | 4/5 | `LOOK` |
+| `0036` | `CON-0218` | **A0** | [REF-0176](https://www.instagram.com/p/Df5BcGYI9O1/) | 5/5 | Narrative & structural pacing reference for opening cosmic prologues or *Bhagavad Git |
+| `0037` | `CON-0228` | **A0** | [REF-0295](https://www.instagram.com/p/DdY1hEjIwN0/) | 4/5 | Composition & color-temperature template for Pandavas' Himalayan *Mahaprasthanika Par |
+| `0038` | `CON-0238` | **A0** | [REF-0305](https://www.instagram.com/p/DdDbUxcTezu/) | 4/5 | Reference for Draupadi Swayamvara / Yudhishthira's Rajasuya Yajna assembly illustrati |
+| `0039` | `CON-0248` | **A0** | [REF-0315](https://www.instagram.com/p/DejdRchorSZ/) | 4/5 | Establishing aerial reference for *Indrakila* / *Gandhamadana* sacred peaks where Arj |
+| `0040` | `CON-0258` | **A0** | [REF-0325](https://www.instagram.com/p/DebfMppiGcG/) | 4/5 | Architectural & siege-engineering visualization style—ideal for illustrating Indrapra |
+| `0041` | `CON-0268` | **A0** | [REF-0335](https://www.instagram.com/p/Da2f5pjtYDz/) | 4/5 | Visual device for *astras* or patron-deity manifestations—e.g., Bhima channeling Vayu |
+| `0042` | `CON-0278` | **A0** | [REF-0345](https://www.instagram.com/p/Dd-jxh1M5rr/) | 5/5 | Speed-ramp & river-skimming camera reference for agile divine entrances or Krishna's |
+| `0043` | `CON-0288` | **A0** | [REF-0355](https://www.instagram.com/p/DdUOJazgvgK/) | 5/5 | Directly usable for Ashwatthama's Brahmashira aftermath, Ghatotkacha's nocturnal demo |
+| `0044` | `CON-0298` | **A0** | [REF-0365](https://www.instagram.com/p/C_23z-lyV-P/) | 3/5 | Lighting lesson (what to improve): balance cool moonlight with warm campfire/torch bo |
+| `0045` | `CON-0308` | **A0** | [REF-0375](https://www.instagram.com/p/Cmadqz5P4Br/) | 4/5 | Blocking cue for Rangabhoomi / Sabha confrontations—intercutting tight weathered-elde |
+| `0046` | `CON-0318` | **A0** | [REF-0385](https://www.instagram.com/p/C2wCNOBRTuz/) | 4/5 | Extraordinary real-world volumetric lighting reference for pre-dawn Kurukshetra camp |
+| `0047` | `CON-0328` | **A0** | [REF-0079](https://www.instagram.com/p/Df5EEL2xNaY/) | 3/5 | Strong single-take action blocking for Bhima or Parashurama knocking a foe past camer |
+| `0048` | `CON-0338` | **A0** | [REF-0155](https://www.instagram.com/p/DfSvi3DzJHe/) | 4/5 | Multi-biome lookdev benchmark for Kurukshetra dawn/dusk mist (092-100), Kamyaka fores |
+| `0049` | `CON-0348` | **A0** | [REF-0253](https://www.instagram.com/p/DehWrrNxPIu/) | 3/5 | Strong lighting and silhouette reference for Ashwatthama's night raid or Karna/Bhima |
+| `0050` | `CON-0358` | **A0** | [REF-0395](https://www.instagram.com/p/CrTFvktprLA/) | 1/5 | Facial animation reference for expressive elder monologues (Vyasa, Bhishma, or Vidura |
+| `0051` | `CON-0368` | **A0** | [REF-0405](https://www.instagram.com/p/DcBmeJ1MF5r/) | 4/5 | High-value concepting pipeline for generating consistent orthogonal turnarounds and i |
+| `0052` | `CON-0378` | **A0** | [REF-0415](https://www.instagram.com/p/De96HTgtNCR/) | 3/5 | Good reference for stylized Rakshasa/Asura or mace-wielding brute idle cycles, modula |
+| `0053` | `CON-0388` | **A0** | [REF-0425](https://www.instagram.com/p/DfeKdguuk0W/) | 5/5 | Core color-script & lookdev workflow: validate every episode shot in B&W value readab |
+| `0054` | `REF-0006` | **A0** | [REF-0006](https://www.instagram.com/p/Dfw1Loez37-/) | 2/5 | Concepts: CON-0016, CON-0017, CON-0018 · REF-0006 |
+| `0055` | `REF-0016` | **A0** | [REF-0016](https://www.instagram.com/p/DfKbf3UvhPL/) | 2/5 | Concepts: CON-0046, CON-0047, CON-0048 · REF-0016 |
+| `0056` | `REF-0026` | **A0** | [REF-0026](https://www.instagram.com/p/DgAd2VFtJhD/) | 2/5 | Concepts: CON-0076, CON-0077, CON-0078 · REF-0026 |
+| `0057` | `REF-0041` | **A0** | [REF-0041](https://www.instagram.com/p/Dephki1sP6I/) | 4/5 | Concepts: CON-0170 · REF-0041 |
+| `0058` | `REF-0062` | **A0** | [REF-0062](https://www.instagram.com/p/DgI857ahUy0/) | 3/5 | Concepts: CON-0175 · REF-0062 |
+| `0059` | `REF-0078` | **A0** | [REF-0078](https://www.instagram.com/p/DdS99qnziI9/) | 3/5 | Concepts: CON-0108 · REF-0078 |
+| `0060` | `REF-0096` | **A0** | [REF-0096](https://www.instagram.com/p/DgHiq9KS2zP/) | 4/5 | Concepts: CON-0110 · REF-0096 |
+| `0061` | `REF-0112` | **A0** | [REF-0112](https://www.instagram.com/p/DgKjPCOozcx/) | 5/5 | Concepts: CON-0194 · REF-0112 |
+| `0062` | `REF-0123` | **A0** | [REF-0123](https://www.instagram.com/p/DgKiuQWgNiU/) | 5/5 | Concepts: CON-0203 · REF-0123 |
+| `0063` | `REF-0141` | **A0** | [REF-0141](https://www.instagram.com/p/DgF_eTrzU7E/) | 5/5 | Concepts: CON-0209 · REF-0141 |
+| `0064` | `REF-0163` | **A0** | [REF-0163](https://www.instagram.com/p/DfK6tbYSNHd/) | 5/5 | Concepts: CON-0216 · REF-0163 |
+| `0065` | `REF-0198` | **A0** | [REF-0198](https://www.instagram.com/p/DfFPyl0I1dP/) | 2/5 | Concepts: CON-0136 · REF-0198 |
+| `0066` | `REF-0210` | **A0** | [REF-0210](https://www.instagram.com/p/Def8U2PzkoV/) | 4/5 | Concepts: CON-0098 · REF-0210 |
+| `0067` | `REF-0227` | **A0** | [REF-0227](https://www.instagram.com/p/Df4nWpQy4PR/) | 4/5 | Concepts: CON-0147 · REF-0227 |
+| `0068` | `REF-0240` | **A0** | [REF-0240](https://www.instagram.com/p/Dfj_GoOBi32/) | 4/5 | Concepts: CON-0156 · REF-0240 |
+| `0069` | `REF-0257` | **A0** | [REF-0257](https://www.instagram.com/p/DgHXS__THZn/) | 4/5 | Concepts: CON-0162 · REF-0257 |
+| `0070` | `REF-0278` | **A0** | [REF-0278](https://www.instagram.com/p/DdWkOLdPg9v/) | 3/5 | Concepts: CON-0124 · REF-0278 |
+| `0071` | `REF-0307` | **A0** | [REF-0307](https://www.instagram.com/p/DfAe7cjtc4I/) | 3/5 | Concepts: CON-0240 · REF-0307 |
+| `0072` | `REF-0317` | **A0** | [REF-0317](https://www.instagram.com/p/DdJSxhjzbif/) | 5/5 | Concepts: CON-0250 · REF-0317 |
+| `0073` | `REF-0327` | **A0** | [REF-0327](https://www.instagram.com/p/DbVg2AriAwh/) | 5/5 | Concepts: CON-0260 · REF-0327 |
+| `0074` | `REF-0337` | **A0** | [REF-0337](https://www.instagram.com/p/DbX99e5g6YK/) | 5/5 | Concepts: CON-0270 · REF-0337 |
+| `0075` | `REF-0347` | **A0** | [REF-0347](https://www.instagram.com/p/DcK1xWpBxyj/) | 4/5 | Concepts: CON-0280 · REF-0347 |
+| `0076` | `REF-0357` | **A0** | [REF-0357](https://www.instagram.com/p/Dc6kZdXs2F7/) | 5/5 | Concepts: CON-0290 · REF-0357 |
+| `0077` | `REF-0373` | **A0** | [REF-0373](https://www.instagram.com/p/ClpgjcRJOfT/) | 4/5 | Concepts: CON-0306 · REF-0373 |
+| `0078` | `REF-0383` | **A0** | [REF-0383](https://www.instagram.com/p/C27THA4rhdZ/) | 5/5 | Concepts: CON-0316 · REF-0383 |
+| `0079` | `REF-0393` | **A0** | [REF-0393](https://www.instagram.com/p/C5xTn92oaUb/) | 4/5 | Concepts: CON-0356 · REF-0393 |
+| `0080` | `_s4` | **A0** | — | — | _s4 |
+| `0081` | `MISSING_SPEC_09` | **A0** | — | — | MISSING_SPEC_09 |
+| `0082` | `MISSING_SPEC_19` | **A0** | — | — | MISSING_SPEC_19 |
+| `0083` | `MISSING_SPEC_29` | **A0** | — | — | MISSING_SPEC_29 |
+| `0084` | `MISSING_SPEC_39` | **A0** | — | — | MISSING_SPEC_39 |
+| `0085` | `MISSING_SPEC_49` | **A0** | — | — | MISSING_SPEC_49 |
+| `0086` | `MISSING_SPEC_59` | **A0** | — | — | MISSING_SPEC_59 |
+| `0146` | `CON-0009` | **A1** | [REF-0003](https://www.instagram.com/p/DfGsllVuDTf/) | 1/5 | Drona Emerging Through Chariot Dust |
+| `0147` | `CON-0019` | **A1** | [REF-0007](https://www.instagram.com/p/Dc1BUYGPC9V/) | 4/5 | Hastinapur Sabha Cosmic Reveal |
+| `0148` | `CON-0029` | **A1** | [REF-0010](https://www.instagram.com/p/Dflb6FNzBAf/) | 5/5 | Kurukshetra Ill-Omen Vulture Swarm |
+| `0149` | `CON-0039` | **A1** | [REF-0013](https://www.instagram.com/p/Df4IwpEiCe6/) | 2/5 | Divine Apparition Scale Hierarchy |
+| `0150` | `CON-0049` | **A1** | [REF-0017](https://www.instagram.com/p/DfecSr_p70o/) | 4/5 | Alambusha / Rakshasa Commander Armor Kit |
+| `0151` | `CON-0059` | **A1** | [REF-0020](https://www.instagram.com/p/Dfjuy3QIYHi/) | 4/5 | Glowing Messenger Sprite in Mist |
+| `0152` | `CON-0069` | **A1** | [REF-0023](https://www.instagram.com/p/DdDcUPizHMS/) | 4/5 | Mossy Fallen-Log Chase Diagonal |
+| `0153` | `CON-0079` | **A1** | [REF-0027](https://www.instagram.com/p/DdEcUI3Spl7/) | 5/5 | Playblast-First Heavy Wrestling Blocking |
+| `0154` | `CON-0089` | **A1** | [REF-0030](https://www.instagram.com/p/DgGICr2t6cB/) | 3/5 | Macro Divine Iris Glow Cut |
+| `0155` | `CON-0099` | **A1** | [REF-0211](https://www.instagram.com/p/DemVNH_hWb1/) | 4/5 | EP01 "Arjuna vs Karna" |
+| `0156` | `CON-0109` | **A1** | [REF-0092](https://www.instagram.com/p/DgAhP88N9Bm/) | 5/5 | Bridges S1E01 (sage gravitas/silhouette) & EP01 (dawn/counsel amidst battlefield smok |
+| `0157` | `CON-0119` | **A1** | [REF-0273](https://www.instagram.com/p/DeW0tB-hl-7/) | 5/5 | Gurukul training duel or Bhishma–Parashurama reed-field standoff staging |
+| `0158` | `CON-0129` | **A1** | [REF-0283](https://www.instagram.com/p/DdjJIxmBsuj/) | 5/5 | Painterly *Arcane*-style shader/lookdev & magical energy FX benchmark for Kurukshetra |
+| `0159` | `CON-0139` | **A1** | [REF-0203](https://www.instagram.com/p/DdvyAnQPjK0/) | 3/5 | Real-world reference for Agneyastra / burning Khandava forest / Day 14 night-battle t |
+| `0160` | `CON-0149` | **A1** | [REF-0231](https://www.instagram.com/p/DeMp55XRxNp/) | 3/5 | Value-grouping & silhouette readability study for Devas/Asuras or Kurukshetra warlord |
+| `0161` | `CON-0159` | **A1** | [REF-0247](https://www.instagram.com/p/Df9xsC0xJNt/) | 3/5 | Storyboard-to-animatic rhythm & circular plate/mandala transition motifs (e.g., Chakr |
+| `0162` | `CON-0169` | **A1** | [REF-0035](https://www.instagram.com/p/DgMrfcFhEtw/) | 4/5 | `LOOK` |
+| `0163` | `CON-0179` | **A1** | [REF-0068](https://www.instagram.com/p/DeR8UxlBG4q/) | 5/5 | `FX` |
+| `0164` | `CON-0189` | **A1** | [REF-0099](https://www.instagram.com/p/DdXlwfXMcnx/) | 3/5 | `STAGING` |
+| `0165` | `CON-0199` | **A1** | [REF-0119](https://www.instagram.com/p/Deouz9PzP7S/) | 1/5 | `STORY` |
+| `0166` | `CON-0209` | **A1** | [REF-0141](https://www.instagram.com/p/DgF_eTrzU7E/) | 5/5 | Pipeline & lookdev benchmark for intimate tragic character duets (Dhritarashtra & Gan |
+| `0167` | `CON-0219` | **A1** | [REF-0180](https://www.instagram.com/p/De92fsdR8sT/) | 5/5 | Gold-standard staging & pipeline blueprint for Abhimanyu's *Chakravyuha* 1-vs-7 last |
+| `0168` | `CON-0229` | **A1** | [REF-0296](https://www.instagram.com/p/De97-KWOlQ_/) | 4/5 | Technical & lookdev target for Gandhamadana foothill settlements, Virata/Matsya borde |
+| `0169` | `CON-0239` | **A1** | [REF-0306](https://www.instagram.com/p/DcTdNu9ssD4/) | 4/5 | Pre-vis inspiration for Rakshasa/Asura cosmic threat sequences (Ghatotkacha's night b |
+| `0170` | `CON-0249` | **A1** | [REF-0316](https://www.instagram.com/p/DeSZfoVPpoA/) | 4/5 | Geography & scale reference for Ganga/Yamuna gorge crossings, *Vanaparva* river journ |
+| `0171` | `CON-0259` | **A1** | [REF-0326](https://www.instagram.com/p/Deb2oksOzpL/) | 5/5 | Direct visual template for the end of Day 18 / *Stri Parva* aftermath—Yudhishthira or |
+| `0172` | `CON-0269` | **A1** | [REF-0336](https://www.instagram.com/p/DbGthJ7TBsb/) | 5/5 | Exact composition reference for Krishna's *Vishwaroopa* warning inside Duryodhana's H |
+| `0173` | `CON-0279` | **A1** | [REF-0346](https://www.instagram.com/p/DcZAQWUxP12/) | 4/5 | Direct Blender rigging technique for animating Krishna's flowing locks, Draupadi's un |
+| `0174` | `CON-0289` | **A1** | [REF-0356](https://www.instagram.com/p/DdjmHZRzT0s/) | 4/5 | Essential surface-material and costume-relief reference for Hastinapura/Indraprastha |
+| `0175` | `CON-0299` | **A1** | [REF-0366](https://www.instagram.com/p/C_ST21XpnMT/) | 5/5 | Iconic compositional blueprint for Abhimanyu's Chakravyuh last stand—placing the circ |
+| `0176` | `CON-0309` | **A1** | [REF-0376](https://www.instagram.com/p/CmrCBeTtbl8/) | 4/5 | Emotional restraint cue for post-battle mourning or Karna's death—staying locked in a |
+| `0177` | `CON-0319` | **A1** | [REF-0386](https://www.instagram.com/p/CzJUj3eI-xK/) | 3/5 | Costume and set-detail cue showing how perforated sandstone jali screens and crimson |
+| `0178` | `CON-0329` | **A1** | [REF-0085](https://www.instagram.com/p/DgKpWsON6yA/) | 2/5 | Nighttime Vanaparva forest-exile or pre-war camp dialogue around a fire beneath a mas |
+| `0179` | `CON-0339` | **A1** | [REF-0162](https://www.instagram.com/p/Df73ioZgU4P/) | 4/5 | Color-script and scale-blocking reference for Indraprastha/Hastinapura temple stairs, |
+| `0180` | `CON-0349` | **A1** | [REF-0262](https://www.instagram.com/p/DeJXmHOzQ9F/) | 3/5 | Pre-vis and combat blocking blueprint for fast melee duels (Bhima vs Duryodhana mace |
+| `0181` | `CON-0359` | **A1** | [REF-0396](https://www.instagram.com/p/Cy5f5jQPJ40/) | 5/5 | Prime duel-staging blueprint for Kurukshetra climax battles (Arjuna vs Karna or Bhima |
+| `0182` | `CON-0369` | **A1** | [REF-0406](https://www.instagram.com/p/DcTOkqrP0az/) | 5/5 | Superb staging blueprint for the Rangabhoomi Tournament (Karna/Arjuna entrance, blind |
+| `0183` | `CON-0379` | **A1** | [REF-0416](https://www.instagram.com/p/De973qyNeRf/) | 4/5 | Excellent 2D pre-vis/animatic study for psychological duel beats (e.g., Ashwatthama, |
+| `0184` | `CON-0389` | **A1** | [REF-0426](https://www.instagram.com/p/DfHoldgoC1i/) | 3/5 | Visual motif for Maya Sabha's disorienting hall of mirrors/illusions, Kala (Time) cos |
+| `0185` | `REF-0007` | **A1** | [REF-0007](https://www.instagram.com/p/Dc1BUYGPC9V/) | 4/5 | Concepts: CON-0019, CON-0020, CON-0021 · REF-0007 |
+| `0186` | `REF-0017` | **A1** | [REF-0017](https://www.instagram.com/p/DfecSr_p70o/) | 4/5 | Concepts: CON-0049, CON-0050, CON-0051 · REF-0017 |
+| `0187` | `REF-0027` | **A1** | [REF-0027](https://www.instagram.com/p/DdEcUI3Spl7/) | 5/5 | Concepts: CON-0079, CON-0080, CON-0081 · REF-0027 |
+| `0188` | `REF-0042` | **A1** | [REF-0042](https://www.instagram.com/p/DgALuVXyAzE/) | 5/5 | Concepts: CON-0106 · REF-0042 |
+| `0189` | `REF-0063` | **A1** | [REF-0063](https://www.instagram.com/p/DfuxE3GiPIt/) | 4/5 | Concepts: CON-0176 · REF-0063 |
+| `0190` | `REF-0079` | **A1** | [REF-0079](https://www.instagram.com/p/Df5EEL2xNaY/) | 3/5 | Concepts: CON-0328 · REF-0079 |
+| `0191` | `REF-0098` | **A1** | [REF-0098](https://www.instagram.com/p/DgKKpJIycV2/) | 3/5 | Concepts: CON-0330 · REF-0098 |
+| `0192` | `REF-0113` | **A1** | [REF-0113](https://www.instagram.com/p/DfY8YTXzVfd/) | 1/5 | Concepts: CON-0333 · REF-0113 |
+| `0193` | `REF-0125` | **A1** | [REF-0125](https://www.instagram.com/p/DgLFKIGgkUK/) | 4/5 | Concepts: CON-0204 · REF-0125 |
+| `0194` | `REF-0142` | **A1** | [REF-0142](https://www.instagram.com/p/DgKhEU3o2Q7/) | 3/5 | Concepts: CON-0210 · REF-0142 |
+| `0195` | `REF-0173` | **A1** | [REF-0173](https://www.instagram.com/p/De4aJ5ATkAH/) | 5/5 | Concepts: CON-0217 · REF-0173 |
+| `0196` | `REF-0199` | **A1** | [REF-0199](https://www.instagram.com/p/DfEFWAPsU5k/) | 4/5 | Concepts: CON-0137 · REF-0199 |
+| `0197` | `REF-0211` | **A1** | [REF-0211](https://www.instagram.com/p/DemVNH_hWb1/) | 4/5 | Concepts: CON-0099 · REF-0211 |
+| `0198` | `REF-0228` | **A1** | [REF-0228](https://www.instagram.com/p/Ddj-2obA5Gy/) | 3/5 | Concepts: CON-0148 · REF-0228 |
+| `0199` | `REF-0241` | **A1** | [REF-0241](https://www.instagram.com/p/DeWtRJNOEgd/) | 5/5 | Concepts: CON-0102 · REF-0241 |
+| `0200` | `REF-0258` | **A1** | [REF-0258](https://www.instagram.com/p/DfrBOQDt-Y1/) | 2/5 | Concepts: CON-0163 · REF-0258 |
+| `0201` | `REF-0298` | **A1** | [REF-0298](https://www.instagram.com/p/DdgbRG-TczE/) | 3/5 | Concepts: CON-0231 · REF-0298 |
+| `0202` | `REF-0308` | **A1** | [REF-0308](https://www.instagram.com/p/DdN212JzSy6/) | 3/5 | Concepts: CON-0241 · REF-0308 |
+| `0203` | `REF-0318` | **A1** | [REF-0318](https://www.instagram.com/p/DdMECwRi1H_/) | 5/5 | Concepts: CON-0251 · REF-0318 |
+| `0204` | `REF-0328` | **A1** | [REF-0328](https://www.instagram.com/p/DaiPlQ3ox8F/) | 5/5 | Concepts: CON-0261 · REF-0328 |
+| `0205` | `REF-0338` | **A1** | [REF-0338](https://www.instagram.com/p/Dbn5-kXqr3r/) | 5/5 | Concepts: CON-0271 · REF-0338 |
+| `0206` | `REF-0348` | **A1** | [REF-0348](https://www.instagram.com/p/DahnBo2RzM4/) | 4/5 | Concepts: CON-0281 · REF-0348 |
+| `0207` | `REF-0364` | **A1** | [REF-0364](https://www.instagram.com/p/C9jPlsQpDFK/) | 2/5 | Concepts: CON-0297 · REF-0364 |
+| `0208` | `REF-0374` | **A1** | [REF-0374](https://www.instagram.com/p/CmT1KIQpM7Y/) | 4/5 | Concepts: CON-0307 · REF-0374 |
+| `0209` | `REF-0384` | **A1** | [REF-0384](https://www.instagram.com/p/C4CRADqLpj5/) | 2/5 | Concepts: CON-0317 · REF-0384 |
+| `0210` | `REF-0395` | **A1** | [REF-0395](https://www.instagram.com/p/CrTFvktprLA/) | 1/5 | Concepts: CON-0358 · REF-0395 |
+| `0211` | `_s5` | **A1** | — | — | _s5 |
+| `0212` | `MISSING_SPEC_10` | **A1** | — | — | MISSING_SPEC_10 |
+| `0213` | `MISSING_SPEC_20` | **A1** | — | — | MISSING_SPEC_20 |
+| `0214` | `MISSING_SPEC_30` | **A1** | — | — | MISSING_SPEC_30 |
+| `0215` | `MISSING_SPEC_40` | **A1** | — | — | MISSING_SPEC_40 |
+| `0216` | `MISSING_SPEC_50` | **A1** | — | — | MISSING_SPEC_50 |
+| `0217` | `MISSING_SPEC_60` | **A1** | — | — | MISSING_SPEC_60 |
+| `0257` | `CON-0010` | **A2** | [REF-0004](https://www.instagram.com/p/DgIYGMptlPV/) | 2/5 | Moonlit Palace Hall Ambush |
+| `0258` | `CON-0020` | **A2** | [REF-0007](https://www.instagram.com/p/Dc1BUYGPC9V/) | 4/5 | Corridor Gold-Ornament Catch-Lights |
+| `0259` | `CON-0030` | **A2** | [REF-0010](https://www.instagram.com/p/Dflb6FNzBAf/) | 5/5 | Avian Wing-Feather SSS Shader Standard |
+| `0260` | `CON-0040` | **A2** | [REF-0014](https://www.instagram.com/p/DfhVg4GBH4I/) | 5/5 | Shami Tree Weapon Awakening |
+| `0261` | `CON-0050` | **A2** | [REF-0017](https://www.instagram.com/p/DfecSr_p70o/) | 4/5 | Aged Indian Bronze + Verdigris Shader |
+| `0262` | `CON-0060` | **A2** | [REF-0020](https://www.instagram.com/p/Dfjuy3QIYHi/) | 4/5 | Painted Multiplane Parallax Card Workflow |
+| `0263` | `CON-0070` | **A2** | [REF-0024](https://www.instagram.com/p/Dfn-cXuxtpd/) | 5/5 | Card-Based Astra & Ember Layering |
+| `0264` | `CON-0080` | **A2** | [REF-0027](https://www.instagram.com/p/DdEcUI3Spl7/) | 5/5 | Ground-Spike Radial Knockback Beat |
+| `0265` | `CON-0090` | **A2** | [REF-0030](https://www.instagram.com/p/DgGICr2t6cB/) | 3/5 | Anamorphic Flare Hand-Charge Beat |
+| `0266` | `CON-0100` | **A2** | [REF-0218](https://www.instagram.com/p/DerfwLthEF9/) | 4/5 | EP01 "Arjuna vs Karna" |
+| `0267` | `CON-0110` | **A2** | [REF-0096](https://www.instagram.com/p/DgHiq9KS2zP/) | 4/5 | EP01 "Arjuna vs Karna" |
+| `0268` | `CON-0120` | **A2** | [REF-0274](https://www.instagram.com/p/DecP_hWqoQ7/) | 5/5 | Vanaparva / Khandava forest clearing background painting & multi-plane depth |
+| `0269` | `CON-0130` | **A2** | [REF-0284](https://www.instagram.com/p/DKo88I8tQqY/) | 4/5 | High-contrast sepia/crimson color-grade & speed-ramp combat reference |
+| `0270` | `CON-0140` | **A2** | [REF-0206](https://www.instagram.com/p/DfTwHfhN-wZ/) | 3/5 | Hanuman on Arjuna's Kapidhwaja banner / Bhima–Hanuman Vanaparva meeting close-up & cr |
+| `0271` | `CON-0150` | **A2** | [REF-0232](https://www.instagram.com/p/Df67JSrCSZ-/) | 5/5 | Divine weapon awakening / Gandiva or Sudarshana Chakra hilt-summon insert shot & gold |
+| `0272` | `CON-0160` | **A2** | [REF-0251](https://www.instagram.com/p/Df9z-DxyA23/) | 5/5 | OTS silhouette over moonlit sea/clouds for Arjuna's journey to Indraloka or Dwaraka o |
+| `0273` | `CON-0170` | **A2** | [REF-0041](https://www.instagram.com/p/Dephki1sP6I/) | 4/5 | `LOOK` |
+| `0274` | `CON-0180` | **A2** | [REF-0069](https://www.instagram.com/p/DexOu7MMHfK/) | 4/5 | `STAGING` |
+| `0275` | `CON-0190` | **A2** | [REF-0101](https://www.instagram.com/p/DfDAdVKxfd8/) | 3/5 | `LOOK` |
+| `0276` | `CON-0200` | **A2** | [REF-0120](https://www.instagram.com/p/DaTBkPruuAq/) | 3/5 | `LOOK` |
+| `0277` | `CON-0210` | **A2** | [REF-0142](https://www.instagram.com/p/DgKhEU3o2Q7/) | 3/5 | Direct staging & lighting template for Karna's Ashram training / curse confrontation |
+| `0278` | `CON-0220` | **A2** | [REF-0183](https://www.instagram.com/p/DfkBabviOZZ/) | 4/5 | Cost-effective, ultra-cinematic pipeline for sweeping aerial flyovers of Indraprastha |
+| `0279` | `CON-0230` | **A2** | [REF-0297](https://www.instagram.com/p/Dfy07dAIWxi/) | 5/5 | Direct staging checklist for secret night-tent intrigues (Shakuni & Duryodhana plotti |
+| `0280` | `CON-0240` | **A2** | [REF-0307](https://www.instagram.com/p/DfAe7cjtc4I/) | 3/5 | Iconic establishing shot for nocturnal ritual scenes—Duryodhana's night counsel, Ashw |
+| `0281` | `CON-0250` | **A2** | [REF-0317](https://www.instagram.com/p/DdJSxhjzbif/) | 5/5 | Visual template for *Swargarohana* mountain ascents, celestial sage ashramas above th |
+| `0282` | `CON-0260` | **A2** | [REF-0327](https://www.instagram.com/p/DbVg2AriAwh/) | 5/5 | Staging & mist-lighting reference for Bhima or Ghatotkacha leaping across dust-choked |
+| `0283` | `CON-0270` | **A2** | [REF-0337](https://www.instagram.com/p/DbX99e5g6YK/) | 5/5 | Rapid pre-vis pipeline & mood reference for nocturnal *Vanaparva* monster encounters |
+| `0284` | `CON-0280` | **A2** | [REF-0347](https://www.instagram.com/p/DcK1xWpBxyj/) | 4/5 | Editing rhythm & graphic-ink lookdev for Ashwatthama's Rudra-possessed night rampage |
+| `0285` | `CON-0290` | **A2** | [REF-0357](https://www.instagram.com/p/Dc6kZdXs2F7/) | 5/5 | Visual template for Bhishma's or Krishna's cosmic scale reveals, Arjuna's Pashupatast |
+| `0286` | `CON-0300` | **A2** | [REF-0367](https://www.instagram.com/p/DAgEiKSylWP/) | 3/5 | Practical lighting cue for Astra mantra-transmission scenes (Drona/Parashurama impart |
+| `0287` | `CON-0310` | **A2** | [REF-0377](https://www.instagram.com/p/CnZJme1L7CL/) | 3/5 | Minimalist lesson for night-council scenes (Duryodhana-Shakuni-Karna plotting)—allowi |
+| `0288` | `CON-0320` | **A2** | [REF-0387](https://www.instagram.com/p/Cwb67r6p5qg/) | 3/5 | Direct two-shot staging & color-coding blueprint for night-tent war counsel scenes: p |
+| `0289` | `CON-0330` | **A2** | [REF-0098](https://www.instagram.com/p/DgKKpJIycV2/) | 3/5 | Reference for Day 14 night-battle Astra beam clashes (Ghatotkacha vs |
+| `0290` | `CON-0340` | **A2** | [REF-0178](https://www.instagram.com/p/DEalT58tQoQ/) | 2/5 | Palette, textile, and foliage reference for palace wall fresco textures in Hastinapur |
+| `0291` | `CON-0350` | **A2** | [REF-0263](https://www.instagram.com/p/DedGZ5_M-7z/) | 3/5 | Color-script and trailer-editing inspiration for contrasting Hastinapura palace warmt |
+| `0292` | `CON-0360` | **A2** | [REF-0397](https://www.instagram.com/p/tX6hUge/) | 3/5 | Action-timing and montage template for Drona's Gurukul martial training, Bhima mace d |
+| `0293` | `CON-0370` | **A2** | [REF-0407](https://www.instagram.com/p/DCVxPMDP1Nq/) | 3/5 | Useful pacing and elemental match-cut transition reference for a Pandava Vanavasam pi |
+| `0294` | `CON-0380` | **A2** | [REF-0417](https://www.instagram.com/p/Dea7F-hBIcA/) | 4/5 | Directly applicable Blender combat-blocking pipeline for 1-vs-many Mahabharata fights |
+| `0295` | `CON-0390` | **A2** | [REF-0427](https://www.instagram.com/p/DFsfbQHPgxA/) | 4/5 | Primary animation/mocap reference for Krishna Raas-leela, Apsara/Gandharva court danc |
+| `0296` | `REF-0008` | **A2** | [REF-0008](https://www.instagram.com/p/DdTgmcXhVrp/) | 1/5 | Concepts: CON-0022, CON-0023, CON-0024 · REF-0008 |
+| `0297` | `REF-0018` | **A2** | [REF-0018](https://www.instagram.com/p/DeM8VfaBLYa/) | 1/5 | Concepts: CON-0052, CON-0053, CON-0054 · REF-0018 |
+| `0298` | `REF-0028` | **A2** | [REF-0028](https://www.instagram.com/p/DfUPdookSGS/) | 2/5 | Concepts: CON-0082, CON-0083, CON-0084 · REF-0028 |
+| `0299` | `REF-0043` | **A2** | [REF-0043](https://www.instagram.com/p/Df45MAqzNAj/) | 3/5 | Concepts: CON-0171 · REF-0043 |
+| `0300` | `REF-0065` | **A2** | [REF-0065](https://www.instagram.com/p/DfmghWjSZzY/) | 3/5 | Concepts: CON-0177 · REF-0065 |
+| `0301` | `REF-0080` | **A2** | [REF-0080](https://www.instagram.com/p/Dfx6YfEBfZN/) | 4/5 | Concepts: CON-0183 · REF-0080 |
+| `0302` | `REF-0099` | **A2** | [REF-0099](https://www.instagram.com/p/DdXlwfXMcnx/) | 3/5 | Concepts: CON-0189 · REF-0099 |
+| `0303` | `REF-0114` | **A2** | [REF-0114](https://www.instagram.com/p/DgF07GVxsoQ/) | 3/5 | Concepts: CON-0195 · REF-0114 |
+| `0304` | `REF-0129` | **A2** | [REF-0129](https://www.instagram.com/p/DfiKfyAS84a/) | 3/5 | Concepts: CON-0334 · REF-0129 |
+| `0305` | `REF-0143` | **A2** | [REF-0143](https://www.instagram.com/p/DgDtPHmzfBx/) | 3/5 | Concepts: CON-0211 · REF-0143 |
+| `0306` | `REF-0176` | **A2** | [REF-0176](https://www.instagram.com/p/Df5BcGYI9O1/) | 5/5 | Concepts: CON-0218 · REF-0176 |
+| `0307` | `REF-0200` | **A2** | [REF-0200](https://www.instagram.com/p/Db0vevgtdGw/) | 5/5 | Concepts: CON-0138 · REF-0200 |
+| `0308` | `REF-0213` | **A2** | [REF-0213](https://www.instagram.com/p/Df7X3QrOnUX/) | 4/5 | Concepts: CON-0143 · REF-0213 |
+| `0309` | `REF-0231` | **A2** | [REF-0231](https://www.instagram.com/p/DeMp55XRxNp/) | 3/5 | Concepts: CON-0149 · REF-0231 |
+| `0310` | `REF-0242` | **A2** | [REF-0242](https://www.instagram.com/p/DewPzQXqJia/) | 4/5 | Concepts: CON-0157 · REF-0242 |
+| `0311` | `REF-0259` | **A2** | [REF-0259](https://www.instagram.com/p/DfH8N_5R_B4/) | 2/5 | Concepts: CON-0164 · REF-0259 |
+| `0312` | `REF-0299` | **A2** | [REF-0299](https://www.instagram.com/p/DfXB7lFvw5w/) | 4/5 | Concepts: CON-0232 · REF-0299 |
+| `0313` | `REF-0309` | **A2** | [REF-0309](https://www.instagram.com/p/Dbsw1UzMRb1/) | 4/5 | Concepts: CON-0242 · REF-0309 |
+| `0314` | `REF-0319` | **A2** | [REF-0319](https://www.instagram.com/p/DcDVUPtvrbd/) | 3/5 | Concepts: CON-0252 · REF-0319 |
+| `0315` | `REF-0329` | **A2** | [REF-0329](https://www.instagram.com/p/Dci8_3kjKvB/) | 4/5 | Concepts: CON-0262 · REF-0329 |
+| `0316` | `REF-0339` | **A2** | [REF-0339](https://www.instagram.com/p/DdWuMBFjY-x/) | 4/5 | Concepts: CON-0272 · REF-0339 |
+| `0317` | `REF-0349` | **A2** | [REF-0349](https://www.instagram.com/p/DarYRtxzISr/) | 5/5 | Concepts: CON-0282 · REF-0349 |
+| `0318` | `REF-0365` | **A2** | [REF-0365](https://www.instagram.com/p/C_23z-lyV-P/) | 3/5 | Concepts: CON-0298 · REF-0365 |
+| `0319` | `REF-0375` | **A2** | [REF-0375](https://www.instagram.com/p/Cmadqz5P4Br/) | 4/5 | Concepts: CON-0308 · REF-0375 |
+| `0320` | `REF-0385` | **A2** | [REF-0385](https://www.instagram.com/p/C2wCNOBRTuz/) | 4/5 | Concepts: CON-0318 · REF-0385 |
+| `0321` | `_agent1` | **A2** | — | — | _agent1 |
+| `0322` | `MISSING_SPEC_01` | **A2** | — | — | MISSING_SPEC_01 |
+| `0323` | `MISSING_SPEC_11` | **A2** | — | — | MISSING_SPEC_11 |
+| `0324` | `MISSING_SPEC_21` | **A2** | — | — | MISSING_SPEC_21 |
+| `0325` | `MISSING_SPEC_31` | **A2** | — | — | MISSING_SPEC_31 |
+| `0326` | `MISSING_SPEC_41` | **A2** | — | — | MISSING_SPEC_41 |
+| `0327` | `MISSING_SPEC_51` | **A2** | — | — | MISSING_SPEC_51 |
+| `0328` | `MISSING_SPEC_61` | **A2** | — | — | MISSING_SPEC_61 |
+| `0386` | `CON-0001` | **A3** | [REF-0001](https://www.instagram.com/p/DdbtW3vBZYe/) | 2/5 | Low-Angle Horse Chariot Surge Behind Wheel |
+| `0387` | `CON-0011` | **A3** | [REF-0004](https://www.instagram.com/p/DgIYGMptlPV/) | 2/5 | Spinning Uttariya Silk Slash Trail |
+| `0388` | `CON-0021` | **A3** | [REF-0007](https://www.instagram.com/p/Dc1BUYGPC9V/) | 4/5 | Carved Sandstone Backdrop Depth |
+| `0389` | `CON-0031` | **A3** | [REF-0011](https://www.instagram.com/p/Demr62Ez2-b/) | 2/5 | Vajra vs. Agneyastra Color Duel |
+| `0390` | `CON-0041` | **A3** | [REF-0014](https://www.instagram.com/p/DfhVg4GBH4I/) | 5/5 | Divyastra Ground Shockwave Pulse |
+| `0391` | `CON-0051` | **A3** | [REF-0017](https://www.instagram.com/p/DfecSr_p70o/) | 4/5 | Infantry Guard Chest-Strap Silhouette |
+| `0392` | `CON-0061` | **A3** | [REF-0021](https://www.instagram.com/p/Dfe9rttDryj/) | 3/5 | Draupadi / Subhadra Silk & Jewelry Palette |
+| `0393` | `CON-0071` | **A3** | [REF-0024](https://www.instagram.com/p/Dfn-cXuxtpd/) | 5/5 | Noise-Driven Bounce Light Sync |
+| `0394` | `CON-0081` | **A3** | [REF-0027](https://www.instagram.com/p/DdEcUI3Spl7/) | 5/5 | Low-Crouch Roar Over Downed Foe |
+| `0395` | `CON-0091` | **A3** | [REF-0031](https://www.instagram.com/p/DfSa6WFzkjo/) | 2/5 | Bare-Foot Scorched Gravel Ember Step |
+| `0396` | `CON-0101` | **A3** | [REF-0226](https://www.instagram.com/p/Dfw7FAPhtyU/) | 5/5 | EP01 "Arjuna vs Karna" |
+| `0397` | `CON-0111` | **A3** | [REF-0100](https://www.instagram.com/p/Df_ijH8sPyH/) | 5/5 | EP01 "Arjuna vs Karna" |
+| `0398` | `CON-0121` | **A3** | [REF-0275](https://www.instagram.com/p/Ded_zTQzTIT/) | 5/5 | Pacing & structural transition from Dyuta Sabhā (dice game) to Kurukshetra |
+| `0399` | `CON-0131` | **A3** | [REF-0285](https://www.instagram.com/p/DKj1S1cvPD4/) | 5/5 | Karna POV inner-monologue / Surya-lineage motif using fiery ring-of-light framing |
+| `0400` | `CON-0141` | **A3** | [REF-0207](https://www.instagram.com/p/DfX1kwmoqD0/) | 3/5 | Scale contrast between colossal Vishwaroopa torso/lotus and tiny kneeling Arjuna in b |
+| `0401` | `CON-0151` | **A3** | [REF-0233](https://www.instagram.com/p/DcZFxnlBjOy/) | 4/5 | Indra / Swarga / Khandava-Dahan confrontation staging (Arjuna & Krishna vs Indra on A |
+| `0402` | `CON-0161` | **A3** | [REF-0256](https://www.instagram.com/p/DgJb2nJSIkp/) | 5/5 | OTS two-warrior ashram-guard framing (Arjuna & Bhima / Pandavas guarding sages in Van |
+| `0403` | `CON-0171` | **A3** | [REF-0043](https://www.instagram.com/p/Df45MAqzNAj/) | 3/5 | `STAGING` |
+| `0404` | `CON-0181` | **A3** | [REF-0074](https://www.instagram.com/p/DgDL_8XyNyz/) | 5/5 | `STAGING` |
+| `0405` | `CON-0191` | **A3** | [REF-0102](https://www.instagram.com/p/DgIlvBrgwfg/) | 4/5 | `LOOK` |
+| `0406` | `CON-0201` | **A3** | [REF-0121](https://www.instagram.com/p/DgHwFO1K-bL/) | 5/5 | `LOOK` |
+| `0407` | `CON-0211` | **A3** | [REF-0143](https://www.instagram.com/p/DgDtPHmzfBx/) | 3/5 | Primary 2D character design, jewelry silhouette, and color-script reference for authe |
+| `0408` | `CON-0221` | **A3** | [REF-0288](https://www.instagram.com/p/Df6mmEpCwwt/) | 4/5 | Production-pipeline reference for translating sharp, distinctive Indian concept art ( |
+| `0409` | `CON-0231` | **A3** | [REF-0298](https://www.instagram.com/p/DdgbRG-TczE/) | 3/5 | Emotional beats & animatic-look reference for Hastinapur's generational tragedy |
+| `0410` | `CON-0241` | **A3** | [REF-0308](https://www.instagram.com/p/DdN212JzSy6/) | 3/5 | Interior set design reference for Maya Danava's *Mayasabha* (Palace of Illusions) car |
+| `0411` | `CON-0251` | **A3** | [REF-0318](https://www.instagram.com/p/DdMECwRi1H_/) | 5/5 | Direct reference for Krishna's *Vishwaroopam* reveal on the Kurukshetra battlefield—l |
+| `0412` | `CON-0261` | **A3** | [REF-0328](https://www.instagram.com/p/DaiPlQ3ox8F/) | 5/5 | Key visual benchmark for Krishna's effortless grace amidst lethal danger, or Nagaloka |
+| `0413` | `CON-0271` | **A3** | [REF-0338](https://www.instagram.com/p/Dbn5-kXqr3r/) | 5/5 | Ideal lightweight art-direction pipeline for interactive Mahabharata pre-vis, tactica |
+| `0414` | `CON-0281` | **A3** | [REF-0348](https://www.instagram.com/p/DahnBo2RzM4/) | 4/5 | Quiet palace-chamber lighting & cultural-musical interlude aesthetic for Gandhari/Kun |
+| `0415` | `CON-0291` | **A3** | [REF-0358](https://www.instagram.com/p/DcaoeiUKHf2/) | 2/5 | Reference for how a single narrow shaft of warm sun/divine light cutting through over |
+| `0416` | `CON-0301` | **A3** | [REF-0368](https://www.instagram.com/p/C9ovw-GxLYH/) | 1/5 | Powerful tonal counterpoint for Shakuni's or Krishna's quiet strategic scenes—muted o |
+| `0417` | `CON-0311` | **A3** | [REF-0378](https://www.instagram.com/p/CvHtQ-EJUZC/) | 4/5 | Set-dressing and costume texture reference for Panchala's Swayamvara hall—layered fab |
+| `0418` | `CON-0321` | **A3** | [REF-0032](https://www.instagram.com/p/DcwcsI5zcYU/) | 3/5 | Hastinapura palace courtyard / Indraprastha ceremonial colonnade establishing shots w |
+| `0419` | `CON-0331` | **A3** | [REF-0103](https://www.instagram.com/p/DfuA4Z5tv7_/) | 1/5 | Minor inspiration only for 2D stylized parallax Vanavas forest mood boards or episodi |
+| `0420` | `CON-0341` | **A3** | [REF-0182](https://www.instagram.com/p/DfkP7zYvY5N/) | 1/5 | Minimal direct use; reminds us to save clay-to-final progression passes for Hastinapu |
+| `0421` | `CON-0351` | **A3** | [REF-0388](https://www.instagram.com/p/C0jOe8YxazN/) | 5/5 | Ideal template for transitioning between 2D stylized storyboards/memories and photore |
+| `0422` | `CON-0361` | **A3** | [REF-0398](https://www.instagram.com/p/Cys3Vtxy-fK/) | 4/5 | Visual pacing blueprint for spiritual mentor counsel (Krishna/Vyasa) cutting directly |
+| `0423` | `CON-0371` | **A3** | [REF-0408](https://www.instagram.com/p/Dd-eNfgqoH0/) | 5/5 | Directly inspiring for dark Kurukshetra night-warfare (Ghatotkacha/Ashwatthama night |
+| `0424` | `CON-0381` | **A3** | [REF-0418](https://www.instagram.com/p/DedYItFxJgC/) | 5/5 | Gold-standard motion reference for Bhima or Duryodhana heavy gada combat—teaches exac |
+| `0425` | `CON-0391` | **A3** | [REF-0428](https://www.instagram.com/p/DZeWTUFxVnf/) | 2/5 | Prop and surface-detail reference for ancient carved granite temple altars, yantra sl |
+| `0426` | `REF-0009` | **A3** | [REF-0009](https://www.instagram.com/p/Dcvw9xGz6lh/) | 5/5 | Concepts: CON-0025, CON-0026, CON-0027 · REF-0009 |
+| `0427` | `REF-0019` | **A3** | [REF-0019](https://www.instagram.com/p/Df94HgBjg7B/) | 3/5 | Concepts: CON-0055, CON-0056, CON-0057 · REF-0019 |
+| `0428` | `REF-0029` | **A3** | [REF-0029](https://www.instagram.com/p/Deo7-1ts8AN/) | 3/5 | Concepts: CON-0085, CON-0086, CON-0087 · REF-0029 |
+| `0429` | `REF-0044` | **A3** | [REF-0044](https://www.instagram.com/p/DgMO9RcxvA9/) | 5/5 | Concepts: CON-0172 · REF-0044 |
+| `0430` | `REF-0066` | **A3** | [REF-0066](https://www.instagram.com/p/DfaMQq0sOvi/) | 4/5 | Concepts: CON-0178 · REF-0066 |
+| `0431` | `REF-0082` | **A3** | [REF-0082](https://www.instagram.com/p/Dd1OQ3rT8z8/) | 4/5 | Concepts: CON-0184 · REF-0082 |
+| `0432` | `REF-0100` | **A3** | [REF-0100](https://www.instagram.com/p/Df_ijH8sPyH/) | 5/5 | Concepts: CON-0111 · REF-0100 |
+| `0433` | `REF-0116` | **A3** | [REF-0116](https://www.instagram.com/p/DfsmbTkMCUn/) | 4/5 | Concepts: CON-0196 · REF-0116 |
+| `0434` | `REF-0130` | **A3** | [REF-0130](https://www.instagram.com/p/DgLLEjZKniC/) | 2/5 | Concepts: CON-0205 · REF-0130 |
+| `0435` | `REF-0146` | **A3** | [REF-0146](https://www.instagram.com/p/DBOcKwayl76/) | 5/5 | Concepts: CON-0212 · REF-0146 |
+| `0436` | `REF-0178` | **A3** | [REF-0178](https://www.instagram.com/p/DEalT58tQoQ/) | 2/5 | Concepts: CON-0340 · REF-0178 |
+| `0437` | `REF-0201` | **A3** | [REF-0201](https://www.instagram.com/p/DfJu5iOA-ep/) | 5/5 | Concepts: CON-0094 · REF-0201 |
+| `0438` | `REF-0216` | **A3** | [REF-0216](https://www.instagram.com/p/Df7azLgATJt/) | 1/5 | Concepts: CON-0343 · REF-0216 |
+| `0439` | `REF-0232` | **A3** | [REF-0232](https://www.instagram.com/p/Df67JSrCSZ-/) | 5/5 | Concepts: CON-0150 · REF-0232 |
+| `0440` | `REF-0244` | **A3** | [REF-0244](https://www.instagram.com/p/DfwcqYMC7xy/) | 3/5 | Concepts: CON-0103 · REF-0244 |
+| `0441` | `REF-0260` | **A3** | [REF-0260](https://www.instagram.com/p/DgKrfzHzC61/) | 5/5 | Concepts: CON-0105 · REF-0260 |
+| `0442` | `REF-0300` | **A3** | [REF-0300](https://www.instagram.com/p/DfcLNoQimvZ/) | 1/5 | Concepts: CON-0233 · REF-0300 |
+| `0443` | `REF-0310` | **A3** | [REF-0310](https://www.instagram.com/p/Db9854CpLDx/) | 4/5 | Concepts: CON-0243 · REF-0310 |
+| `0444` | `REF-0320` | **A3** | [REF-0320](https://www.instagram.com/p/DecmSNKzVa4/) | 2/5 | Concepts: CON-0253 · REF-0320 |
+| `0445` | `REF-0330` | **A3** | [REF-0330](https://www.instagram.com/p/Db8RbP4ifcv/) | 3/5 | Concepts: CON-0263 · REF-0330 |
+| `0446` | `REF-0340` | **A3** | [REF-0340](https://www.instagram.com/p/DeQuPmnzhlV/) | 5/5 | Concepts: CON-0273 · REF-0340 |
+| `0447` | `REF-0350` | **A3** | [REF-0350](https://www.instagram.com/p/DdWGITzJR2M/) | 4/5 | Concepts: CON-0283 · REF-0350 |
+| `0448` | `REF-0366` | **A3** | [REF-0366](https://www.instagram.com/p/C_ST21XpnMT/) | 5/5 | Concepts: CON-0299 · REF-0366 |
+| `0449` | `REF-0376` | **A3** | [REF-0376](https://www.instagram.com/p/CmrCBeTtbl8/) | 4/5 | Concepts: CON-0309 · REF-0376 |
+| `0450` | `REF-0386` | **A3** | [REF-0386](https://www.instagram.com/p/CzJUj3eI-xK/) | 3/5 | Concepts: CON-0319 · REF-0386 |
+| `0451` | `_agent2` | **A3** | — | — | _agent2 |
+| `0452` | `MISSING_SPEC_02` | **A3** | — | — | MISSING_SPEC_02 |
+| `0453` | `MISSING_SPEC_12` | **A3** | — | — | MISSING_SPEC_12 |
+| `0454` | `MISSING_SPEC_22` | **A3** | — | — | MISSING_SPEC_22 |
+| `0455` | `MISSING_SPEC_32` | **A3** | — | — | MISSING_SPEC_32 |
+| `0456` | `MISSING_SPEC_42` | **A3** | — | — | MISSING_SPEC_42 |
+| `0457` | `MISSING_SPEC_52` | **A3** | — | — | MISSING_SPEC_52 |
+| `0458` | `MISSING_SPEC_62` | **A3** | — | — | MISSING_SPEC_62 |
+| `0510` | `CON-0002` | **A4** | [REF-0001](https://www.instagram.com/p/DdbtW3vBZYe/) | 2/5 | Ghatotkacha Battlefield Silhouette Reveal |
+| `0511` | `CON-0012` | **A4** | [REF-0004](https://www.instagram.com/p/DgIYGMptlPV/) | 2/5 | Fortress Parapet Cliffside Plunge |
+| `0512` | `CON-0022` | **A4** | [REF-0008](https://www.instagram.com/p/DdTgmcXhVrp/) | 1/5 | Divyastra Radial God-Ray Detonation |
+| `0513` | `CON-0032` | **A4** | [REF-0011](https://www.instagram.com/p/Demr62Ez2-b/) | 2/5 | Impact-Frame Starburst Flash |
+| `0514` | `CON-0042` | **A4** | [REF-0014](https://www.instagram.com/p/DfhVg4GBH4I/) | 5/5 | Real-Time EEVEE Mist Look-Dev Template |
+| `0515` | `CON-0052` | **A4** | [REF-0018](https://www.instagram.com/p/DeM8VfaBLYa/) | 1/5 | Macro War-Elephant Shoulder Grip |
+| `0516` | `CON-0062` | **A4** | [REF-0021](https://www.instagram.com/p/Dfe9rttDryj/) | 3/5 | Palace Lounge Takia & Kalash Props |
+| `0517` | `CON-0072` | **A4** | [REF-0024](https://www.instagram.com/p/Dfn-cXuxtpd/) | 5/5 | Multi-Depth VFX Card Sandwich |
+| `0518` | `CON-0082` | **A4** | [REF-0028](https://www.instagram.com/p/DfUPdookSGS/) | 2/5 | White-Core Flame Blade Diagonal |
+| `0519` | `CON-0092` | **A4** | [REF-0031](https://www.instagram.com/p/DfSa6WFzkjo/) | 2/5 | Radial Fire-Vortex Hand Reach POV |
+| `0520` | `CON-0102` | **A4** | [REF-0241](https://www.instagram.com/p/DeWtRJNOEgd/) | 5/5 | S1E01 mystical river/divine aura FX & EP01 Nagastra/water-serpent VFX reference |
+| `0521` | `CON-0112` | **A4** | [REF-0135](https://www.instagram.com/p/Dbvw54UwTg-/) | 5/5 | EP01 "Arjuna vs Karna" |
+| `0522` | `CON-0122` | **A4** | [REF-0276](https://www.instagram.com/p/DebM34USWhZ/) | 4/5 | Karna Day 17 sunken-wheel stance, costume palette, and banner/mist composition |
+| `0523` | `CON-0132` | **A4** | [REF-0286](https://www.instagram.com/p/C74BSlnIdAc/) | 3/5 | Story beat reference for Day 17 Karna vs Arjuna bow-duel (cutting Gandiva's string 11 |
+| `0524` | `CON-0142` | **A4** | [REF-0212](https://www.instagram.com/p/De9riKQh1X2/) | 4/5 | Heavyweight physicality & foreshortening reference for Bhima or Ghatotkacha grappling |
+| `0525` | `CON-0152` | **A4** | [REF-0235](https://www.instagram.com/p/DcbI8ziBhgS/) | 4/5 | Bhima vs Duryodhana gada/staff parry choreography & celestial cloud-arena lighting |
+| `0526` | `CON-0162` | **A4** | [REF-0257](https://www.instagram.com/p/DgHXS__THZn/) | 4/5 | One-vs-many Kurukshetra crowd-clearing melee choreography (Abhimanyu inside Chakravyu |
+| `0527` | `CON-0172` | **A4** | [REF-0044](https://www.instagram.com/p/DgMO9RcxvA9/) | 5/5 | `LOOK` |
+| `0528` | `CON-0182` | **A4** | [REF-0076](https://www.instagram.com/p/Db3Jt0nOeXP/) | 4/5 | `STORY` |
+| `0529` | `CON-0192` | **A4** | [REF-0104](https://www.instagram.com/p/DfBjCWBh6_0/) | 5/5 | `STAGING` |
+| `0530` | `CON-0202` | **A4** | [REF-0122](https://www.instagram.com/p/DcmW3bxg1lZ/) | 5/5 | `LOOK` |
+| `0531` | `CON-0212` | **A4** | [REF-0146](https://www.instagram.com/p/DBOcKwayl76/) | 5/5 | Visual blueprint for Ashwatthama's nocturnal camp slaughter (*Sauptika Parva*), Shiva |
+| `0532` | `CON-0222` | **A4** | [REF-0289](https://www.instagram.com/p/DZu2WK2NV4P/) | 5/5 | Must-adopt storyboard technique for Bhima vs |
+| `0533` | `CON-0232` | **A4** | [REF-0299](https://www.instagram.com/p/DfXB7lFvw5w/) | 4/5 | Architectural & mechanical design inspiration for Maya Danava's *Maya-Sabha* kinetic |
+| `0534` | `CON-0242` | **A4** | [REF-0309](https://www.instagram.com/p/Dbsw1UzMRb1/) | 4/5 | Texture, trim-sheet, and modular relief-carving reference for 3D temple walls, city g |
+| `0535` | `CON-0252` | **A4** | [REF-0319](https://www.instagram.com/p/DcDVUPtvrbd/) | 3/5 | Reference for Rudra/Shiva-aspect awakening beats—Ashwatthama's rage, Bhima's *Vayu-pu |
+| `0536` | `CON-0262` | **A4** | [REF-0329](https://www.instagram.com/p/Dci8_3kjKvB/) | 4/5 | Camera-focus grammar for Drona's gurukul archery trials (Arjuna vs |
+| `0537` | `CON-0272` | **A4** | [REF-0339](https://www.instagram.com/p/DdWuMBFjY-x/) | 4/5 | Costume, ornate breastplate/mukut filigree, and gilded chariot craftsmanship referenc |
+| `0538` | `CON-0282` | **A4** | [REF-0349](https://www.instagram.com/p/DarYRtxzISr/) | 5/5 | World-building & prop-density blueprint for Dwaraka's coastal ports, Indraprastha mar |
+| `0539` | `CON-0292` | **A4** | [REF-0359](https://www.instagram.com/p/DJjXmQwAdSp/) | 4/5 | Pacing and tonal reference for transitional montage beats between war days—vast empty |
+| `0540` | `CON-0302` | **A4** | [REF-0369](https://www.instagram.com/p/C8W-w98v2OH/) | 4/5 | Color-contrast trick for hero-tracking in chaotic wide battles: keep elephant/infantr |
+| `0541` | `CON-0312` | **A4** | [REF-0379](https://www.instagram.com/p/C7iH5N3yYY0/) | 4/5 | Superb keyframe template for Ashwatthama's nocturnal Shiva temple invocation, Arjuna' |
+| `0542` | `CON-0322` | **A4** | [REF-0036](https://www.instagram.com/p/DfuZDYEyvxv/) | 3/5 | Ekalavya / Arjuna bamboo-forest archery/blade mastery pacing, or Krishna effortless c |
+| `0543` | `CON-0332` | **A4** | [REF-0108](https://www.instagram.com/p/DfDL7_ktyqB/) | 3/5 | Timing and wall-shatter reference for Bhima or Ghatotkacha delivering heavy mace/mele |
+| `0544` | `CON-0342` | **A4** | [REF-0195](https://www.instagram.com/p/Dc_HiLxDHOS/) | 2/5 | Useful scale and lighting transition reference for Pushpaka Vimana or divine Astra/De |
+| `0545` | `CON-0352` | **A4** | [REF-0389](https://www.instagram.com/p/C0qzzFHhE3l/) | 5/5 | Direct 3D Blender+UE5 pipeline blueprint for divine weapon/energy absorption shots, c |
+| `0546` | `CON-0362` | **A4** | [REF-0399](https://www.instagram.com/p/DaxV8waPco4/) | 5/5 | Premier stylized 3D look-dev and camera-blocking reference for heroic quest traversal |
+| `0547` | `CON-0372` | **A4** | [REF-0409](https://www.instagram.com/p/Dd1ZUFRAmpV/) | 4/5 | Ideal visual reference for Pandava Vanavasam (exile), Arjuna's Himalayan/Gandhamadana |
+| `0548` | `CON-0382` | **A4** | [REF-0419](https://www.instagram.com/p/DeGIT61Sxym/) | 3/5 | Creative look-dev reference for bright surreal illusion/vision sequences (Maya Sabha |
+| `0549` | `CON-0392` | **A4** | [REF-0429](https://www.instagram.com/p/DZv8lR7oxpi/) | 4/5 | Authentic Indian mountain geography reference for Gandhamadana, Sahyadri, or Himalaya |
+| `0550` | `REF-0010` | **A4** | [REF-0010](https://www.instagram.com/p/Dflb6FNzBAf/) | 5/5 | Concepts: CON-0028, CON-0029, CON-0030 · REF-0010 |
+| `0551` | `REF-0020` | **A4** | [REF-0020](https://www.instagram.com/p/Dfjuy3QIYHi/) | 4/5 | Concepts: CON-0058, CON-0059, CON-0060 · REF-0020 |
+| `0552` | `REF-0030` | **A4** | [REF-0030](https://www.instagram.com/p/DgGICr2t6cB/) | 3/5 | Concepts: CON-0088, CON-0089, CON-0090 · REF-0030 |
+| `0553` | `REF-0046` | **A4** | [REF-0046](https://www.instagram.com/p/DfpDgXcO_NI/) | 5/5 | Concepts: CON-0173 · REF-0046 |
+| `0554` | `REF-0068` | **A4** | [REF-0068](https://www.instagram.com/p/DeR8UxlBG4q/) | 5/5 | Concepts: CON-0179 · REF-0068 |
+| `0555` | `REF-0083` | **A4** | [REF-0083](https://www.instagram.com/p/DfgmYxBMAvw/) | 4/5 | Concepts: CON-0185 · REF-0083 |
+| `0556` | `REF-0101` | **A4** | [REF-0101](https://www.instagram.com/p/DfDAdVKxfd8/) | 3/5 | Concepts: CON-0190 · REF-0101 |
+| `0557` | `REF-0117` | **A4** | [REF-0117](https://www.instagram.com/p/DfmpxGfPNfM/) | 5/5 | Concepts: CON-0197 · REF-0117 |
+| `0558` | `REF-0131` | **A4** | [REF-0131](https://www.instagram.com/p/DgK59JFKVnq/) | 1/5 | Concepts: CON-0335 · REF-0131 |
+| `0559` | `REF-0147` | **A4** | [REF-0147](https://www.instagram.com/p/DJZV16oyNGP/) | 5/5 | Concepts: CON-0213 · REF-0147 |
+| `0560` | `REF-0180` | **A4** | [REF-0180](https://www.instagram.com/p/De92fsdR8sT/) | 5/5 | Concepts: CON-0219 · REF-0180 |
+| `0561` | `REF-0202` | **A4** | [REF-0202](https://www.instagram.com/p/DfHWjset3Vs/) | 2/5 | Concepts: CON-0095 · REF-0202 |
+| `0562` | `REF-0218` | **A4** | [REF-0218](https://www.instagram.com/p/DerfwLthEF9/) | 4/5 | Concepts: CON-0100 · REF-0218 |
+| `0563` | `REF-0233` | **A4** | [REF-0233](https://www.instagram.com/p/DcZFxnlBjOy/) | 4/5 | Concepts: CON-0151 · REF-0233 |
+| `0564` | `REF-0246` | **A4** | [REF-0246](https://www.instagram.com/p/DZaX6lYozCg/) | 5/5 | Concepts: CON-0158 · REF-0246 |
+| `0565` | `REF-0262` | **A4** | [REF-0262](https://www.instagram.com/p/DeJXmHOzQ9F/) | 3/5 | Concepts: CON-0349 · REF-0262 |
+| `0566` | `REF-0301` | **A4** | [REF-0301](https://www.instagram.com/p/DfTg0Z4gbJ_/) | 5/5 | Concepts: CON-0234 · REF-0301 |
+| `0567` | `REF-0311` | **A4** | [REF-0311](https://www.instagram.com/p/De_BsLWzCMl/) | 4/5 | Concepts: CON-0244 · REF-0311 |
+| `0568` | `REF-0321` | **A4** | [REF-0321](https://www.instagram.com/p/DcZcG1JRtZL/) | 3/5 | Concepts: CON-0254 · REF-0321 |
+| `0569` | `REF-0331` | **A4** | [REF-0331](https://www.instagram.com/p/DcYltinzIB2/) | 3/5 | Concepts: CON-0264 · REF-0331 |
+| `0570` | `REF-0341` | **A4** | [REF-0341](https://www.instagram.com/p/DeRF5X1PksZ/) | 3/5 | Concepts: CON-0274 · REF-0341 |
+| `0571` | `REF-0351` | **A4** | [REF-0351](https://www.instagram.com/p/DdtchoAT96j/) | 5/5 | Concepts: CON-0284 · REF-0351 |
+| `0572` | `REF-0367` | **A4** | [REF-0367](https://www.instagram.com/p/DAgEiKSylWP/) | 3/5 | Concepts: CON-0300 · REF-0367 |
+| `0573` | `REF-0377` | **A4** | [REF-0377](https://www.instagram.com/p/CnZJme1L7CL/) | 3/5 | Concepts: CON-0310 · REF-0377 |
+| `0574` | `REF-0387` | **A4** | [REF-0387](https://www.instagram.com/p/Cwb67r6p5qg/) | 3/5 | Concepts: CON-0320 · REF-0387 |
+| `0575` | `_agent3` | **A4** | — | — | _agent3 |
+| `0576` | `MISSING_SPEC_03` | **A4** | — | — | MISSING_SPEC_03 |
+| `0577` | `MISSING_SPEC_13` | **A4** | — | — | MISSING_SPEC_13 |
+| `0578` | `MISSING_SPEC_23` | **A4** | — | — | MISSING_SPEC_23 |
+| `0579` | `MISSING_SPEC_33` | **A4** | — | — | MISSING_SPEC_33 |
+| `0580` | `MISSING_SPEC_43` | **A4** | — | — | MISSING_SPEC_43 |
+| `0581` | `MISSING_SPEC_53` | **A4** | — | — | MISSING_SPEC_53 |
+| `0582` | `MISSING_SPEC_63` | **A4** | — | — | MISSING_SPEC_63 |
+| `0647` | `CON-0003` | **A5** | [REF-0001](https://www.instagram.com/p/DdbtW3vBZYe/) | 2/5 | Colossal Vedic Gate Guardian Scale Shot |
+| `0648` | `CON-0013` | **A5** | [REF-0005](https://www.instagram.com/p/De1pbGyBURN/) | 5/5 | 360° Citadel Gopuram Orbit Reveal |
+| `0649` | `CON-0023` | **A5** | [REF-0008](https://www.instagram.com/p/DdTgmcXhVrp/) | 1/5 | Golden Astra Eye-Leading Trail |
+| `0650` | `CON-0033` | **A5** | [REF-0011](https://www.instagram.com/p/Demr62Ez2-b/) | 2/5 | Forearm Energy-Gauntlet Framing |
+| `0651` | `CON-0043` | **A5** | [REF-0015](https://www.instagram.com/p/DgCYyshPE7v/) | 4/5 | Colossal Temple-Bell Archway Fly-Through |
+| `0652` | `CON-0053` | **A5** | [REF-0018](https://www.instagram.com/p/DeM8VfaBLYa/) | 1/5 | 90° Citadel Rampart Plunge |
+| `0653` | `CON-0063` | **A5** | [REF-0021](https://www.instagram.com/p/Dfe9rttDryj/) | 3/5 | Warm Peach-Gold Subsurface Portrait Key |
+| `0654` | `CON-0073` | **A5** | [REF-0025](https://www.instagram.com/p/DcqF1HuoVVK/) | 2/5 | Symmetrical Sabha Fire-Altar Overhead |
+| `0655` | `CON-0083` | **A5** | [REF-0028](https://www.instagram.com/p/DfUPdookSGS/) | 2/5 | Fractured Halo Ring Framing |
+| `0656` | `CON-0093` | **A5** | [REF-0031](https://www.instagram.com/p/DfSa6WFzkjo/) | 2/5 | Monochromatic Crimson Eye-Glow Loom |
+| `0657` | `CON-0103` | **A5** | [REF-0244](https://www.instagram.com/p/DfwcqYMC7xy/) | 3/5 | EP01 "Arjuna vs Karna" |
+| `0658` | `CON-0113` | **A5** | [REF-0267](https://www.instagram.com/p/Dfwzp-cz1oF/) | 5/5 | Astra release impact-frame flashes (e.g., Brahmastra/Pashupatastra) in stylized comba |
+| `0659` | `CON-0123` | **A5** | [REF-0277](https://www.instagram.com/p/Dc5UseKo7p6/) | 5/5 | Bhishma Parva Day 9 ("Krishna breaking his vow with the chariot wheel") keyframe & ra |
+| `0660` | `CON-0133` | **A5** | [REF-0287](https://www.instagram.com/p/C3prABMP_DA/) | 4/5 | Classic shot/reverse-shot dialogue & emotional beat pacing for the final Karna vs Arj |
+| `0661` | `CON-0143` | **A5** | [REF-0213](https://www.instagram.com/p/Df7X3QrOnUX/) | 4/5 | Aerial shockwave & lightning-trail FX for Indrastra / Vajra / Karna's Shakti Astra di |
+| `0662` | `CON-0153` | **A5** | [REF-0236](https://www.instagram.com/p/De6-9q1ppLp/) | 5/5 | Agneyastra / Nakula or Satyaki sword-arc flame trail & high-speed blade-dash VFX |
+| `0663` | `CON-0163` | **A5** | [REF-0258](https://www.instagram.com/p/DfrBOQDt-Y1/) | 2/5 | Warrior-introduction narrative pacing & neon-rimmed archer pose (Arjuna/Karna) |
+| `0664` | `CON-0173` | **A5** | [REF-0046](https://www.instagram.com/p/DfpDgXcO_NI/) | 5/5 | `STAGING` |
+| `0665` | `CON-0183` | **A5** | [REF-0080](https://www.instagram.com/p/Dfx6YfEBfZN/) | 4/5 | `STAGING` |
+| `0666` | `CON-0193` | **A5** | [REF-0109](https://www.instagram.com/p/DgCqzy4zCgR/) | 4/5 | `FX` |
+| `0667` | `CON-0203` | **A5** | [REF-0123](https://www.instagram.com/p/DgKiuQWgNiU/) | 5/5 | `STAGING` |
+| `0668` | `CON-0213` | **A5** | [REF-0147](https://www.instagram.com/p/DJZV16oyNGP/) | 5/5 | Pipeline & lookdev inspiration for Shikhandi / Brihannala dance sequences, Maya-Sabha |
+| `0669` | `CON-0223` | **A5** | [REF-0290](https://www.instagram.com/p/DbjaSwoBQ5z/) | 5/5 | Direct FX & compositing recipe for Arjuna's *Gandiva* bow-release or Bhima's mace cha |
+| `0670` | `CON-0233` | **A5** | [REF-0300](https://www.instagram.com/p/DfcLNoQimvZ/) | 1/5 | High-impact stylized sequence lookdev for *Panchajanya* conch-blow war declarations, |
+| `0671` | `CON-0243` | **A5** | [REF-0310](https://www.instagram.com/p/Db9854CpLDx/) | 4/5 | Color-script and production-design manifesto: embrace maximalist murals, patterned dr |
+| `0672` | `CON-0253` | **A5** | [REF-0320](https://www.instagram.com/p/DecmSNKzVa4/) | 2/5 | Title-sequence / end-credits aesthetic and war-memorial / *Stri Parva* mood reference |
+| `0673` | `CON-0263` | **A5** | [REF-0330](https://www.instagram.com/p/Db8RbP4ifcv/) | 3/5 | Extraordinary stylistic blueprint for *Bhagavad Gita* / *Brahmastra* dream sequences |
+| `0674` | `CON-0273` | **A5** | [REF-0340](https://www.instagram.com/p/DeQuPmnzhlV/) | 5/5 | Direct staging blueprint for Dhrishtadyumna, Nakula, or Abhimanyu cavalry breakthroug |
+| `0675` | `CON-0283` | **A5** | [REF-0350](https://www.instagram.com/p/DdWGITzJR2M/) | 4/5 | Conceptual reference for surreal camera-dive transitions (e.g., diving into Krishna's |
+| `0676` | `CON-0293` | **A5** | [REF-0360](https://www.instagram.com/p/DGs-r4uTJLy/) | 2/5 | Apply warm oil-lamp halation and organic grain to intimate night-camp council scenes |
+| `0677` | `CON-0303` | **A5** | [REF-0370](https://www.instagram.com/p/C6Qc9wMPVsu/) | 3/5 | Costume-jewelry craft reference for Angaraj Karna's sunburst filigree crown and crims |
+| `0678` | `CON-0313` | **A5** | [REF-0380](https://www.instagram.com/p/C8rjoHOtsL5/) | 3/5 | Eyeline-staging reference for the Matsya-yantra Swayamvaram—shooting from slightly be |
+| `0679` | `CON-0323` | **A5** | [REF-0054](https://www.instagram.com/p/De591SfR3__/) | 3/5 | Pacing and shot-progression template for Kurukshetra intro trailers: army wide -> bil |
+| `0680` | `CON-0333` | **A5** | [REF-0113](https://www.instagram.com/p/DfY8YTXzVfd/) | 1/5 | Not suitable for visual/lookdev reference; only basic weight-shift mechanics reminder |
+| `0681` | `CON-0343` | **A5** | [REF-0216](https://www.instagram.com/p/Df7azLgATJt/) | 1/5 | Minimal direct value; planar shockwave fracturing concept could inspire a Brahmashira |
+| `0682` | `CON-0353` | **A5** | [REF-0390](https://www.instagram.com/p/C1-CG4dvhBz/) | 2/5 | Color and lighting arc reference for Arjuna's Vishada Yoga despair—dark shadow doubts |
+| `0683` | `CON-0363` | **A5** | [REF-0400](https://www.instagram.com/p/DAYWIZUyxCi/) | 2/5 | Story beat pacing and traditional costume reference for Shakuni, Gandhari, and the di |
+| `0684` | `CON-0373` | **A5** | [REF-0410](https://www.instagram.com/p/DDEVsIsvhUF/) | 3/5 | Reference for poetic lyric-video interludes or episode outro montages (e.g., Krishna- |
+| `0685` | `CON-0383` | **A5** | [REF-0420](https://www.instagram.com/p/DeO0-LDBKGY/) | 4/5 | Reference for Pandava Vanavasam (forest exile) travel montages, sacred river/Himalaya |
+| `0686` | `REF-0001` | **A5** | [REF-0001](https://www.instagram.com/p/DdbtW3vBZYe/) | 2/5 | Concepts: CON-0001, CON-0002, CON-0003 · REF-0001 |
+| `0687` | `REF-0011` | **A5** | [REF-0011](https://www.instagram.com/p/Demr62Ez2-b/) | 2/5 | Concepts: CON-0031, CON-0032, CON-0033 · REF-0011 |
+| `0688` | `REF-0021` | **A5** | [REF-0021](https://www.instagram.com/p/Dfe9rttDryj/) | 3/5 | Concepts: CON-0061, CON-0062, CON-0063 · REF-0021 |
+| `0689` | `REF-0031` | **A5** | [REF-0031](https://www.instagram.com/p/DfSa6WFzkjo/) | 2/5 | Concepts: CON-0091, CON-0092, CON-0093 · REF-0031 |
+| `0690` | `REF-0049` | **A5** | [REF-0049](https://www.instagram.com/p/DgKz2knB1dk/) | 4/5 | Concepts: CON-0174 · REF-0049 |
+| `0691` | `REF-0069` | **A5** | [REF-0069](https://www.instagram.com/p/DexOu7MMHfK/) | 4/5 | Concepts: CON-0180 · REF-0069 |
+| `0692` | `REF-0085` | **A5** | [REF-0085](https://www.instagram.com/p/DgKpWsON6yA/) | 2/5 | Concepts: CON-0329 · REF-0085 |
+| `0693` | `REF-0102` | **A5** | [REF-0102](https://www.instagram.com/p/DgIlvBrgwfg/) | 4/5 | Concepts: CON-0191 · REF-0102 |
+| `0694` | `REF-0118` | **A5** | [REF-0118](https://www.instagram.com/p/DfkCnVDud3q/) | 3/5 | Concepts: CON-0198 · REF-0118 |
+| `0695` | `REF-0132` | **A5** | [REF-0132](https://www.instagram.com/p/Dfrd2toPSZd/) | 3/5 | Concepts: CON-0206 · REF-0132 |
+| `0696` | `REF-0148` | **A5** | [REF-0148](https://www.instagram.com/p/DNDqjYSRbsj/) | 3/5 | Concepts: CON-0337 · REF-0148 |
+| `0697` | `REF-0182` | **A5** | [REF-0182](https://www.instagram.com/p/DfkP7zYvY5N/) | 1/5 | Concepts: CON-0341 · REF-0182 |
+| `0698` | `REF-0203` | **A5** | [REF-0203](https://www.instagram.com/p/DdvyAnQPjK0/) | 3/5 | Concepts: CON-0139 · REF-0203 |
+| `0699` | `REF-0221` | **A5** | [REF-0221](https://www.instagram.com/p/DeuUzx-Mpgv/) | 2/5 | Concepts: CON-0344 · REF-0221 |
+| `0700` | `REF-0235` | **A5** | [REF-0235](https://www.instagram.com/p/DcbI8ziBhgS/) | 4/5 | Concepts: CON-0152 · REF-0235 |
+| `0701` | `REF-0247` | **A5** | [REF-0247](https://www.instagram.com/p/Df9xsC0xJNt/) | 3/5 | Concepts: CON-0159 · REF-0247 |
+| `0702` | `REF-0264` | **A5** | [REF-0264](https://www.instagram.com/p/DgK9kvDSR04/) | 2/5 | Concepts: CON-0166 · REF-0264 |
+| `0703` | `REF-0302` | **A5** | [REF-0302](https://www.instagram.com/p/DfGJiYEgGC4/) | 4/5 | Concepts: CON-0235 · REF-0302 |
+| `0704` | `REF-0312` | **A5** | [REF-0312](https://www.instagram.com/p/DcGP40IMqzq/) | 5/5 | Concepts: CON-0245 · REF-0312 |
+| `0705` | `REF-0322` | **A5** | [REF-0322](https://www.instagram.com/p/DegUTTrNRXy/) | 4/5 | Concepts: CON-0255 · REF-0322 |
+| `0706` | `REF-0332` | **A5** | [REF-0332](https://www.instagram.com/p/DbA9a9DBTHU/) | 4/5 | Concepts: CON-0265 · REF-0332 |
+| `0707` | `REF-0342` | **A5** | [REF-0342](https://www.instagram.com/p/DdzKd45Dt_T/) | 4/5 | Concepts: CON-0275 · REF-0342 |
+| `0708` | `REF-0352` | **A5** | [REF-0352](https://www.instagram.com/p/DeCEPXRzXP0/) | 4/5 | Concepts: CON-0285 · REF-0352 |
+| `0709` | `REF-0368` | **A5** | [REF-0368](https://www.instagram.com/p/C9ovw-GxLYH/) | 1/5 | Concepts: CON-0301 · REF-0368 |
+| `0710` | `REF-0378` | **A5** | [REF-0378](https://www.instagram.com/p/CvHtQ-EJUZC/) | 4/5 | Concepts: CON-0311 · REF-0378 |
+| `0711` | `REF-0388` | **A5** | [REF-0388](https://www.instagram.com/p/C0jOe8YxazN/) | 5/5 | Concepts: CON-0351 · REF-0388 |
+| `0712` | `_agent4` | **A5** | — | — | _agent4 |
+| `0713` | `MISSING_SPEC_04` | **A5** | — | — | MISSING_SPEC_04 |
+| `0714` | `MISSING_SPEC_14` | **A5** | — | — | MISSING_SPEC_14 |
+| `0715` | `MISSING_SPEC_24` | **A5** | — | — | MISSING_SPEC_24 |
+| `0716` | `MISSING_SPEC_34` | **A5** | — | — | MISSING_SPEC_34 |
+| `0717` | `MISSING_SPEC_44` | **A5** | — | — | MISSING_SPEC_44 |
+| `0718` | `MISSING_SPEC_54` | **A5** | — | — | MISSING_SPEC_54 |
+| `0760` | `CON-0004` | **A6** | [REF-0002](https://www.instagram.com/p/Dd1uP50Pp18/) | 1/5 | Aerial Agneyastra Descent |
+| `0761` | `CON-0014` | **A6** | [REF-0005](https://www.instagram.com/p/De1pbGyBURN/) | 5/5 | Burning Varanavata Parapet Rescue |
+| `0762` | `CON-0024` | **A6** | [REF-0008](https://www.instagram.com/p/DdTgmcXhVrp/) | 1/5 | Circular Astra-Channeling Stance |
+| `0763` | `CON-0034` | **A6** | [REF-0012](https://www.instagram.com/p/DgKb_LXmiEr/) | 1/5 | Luminous Yantra Temple Tapasya |
+| `0764` | `CON-0044` | **A6** | [REF-0015](https://www.instagram.com/p/DgCYyshPE7v/) | 4/5 | Gopuram Corridor Earthquake Flight |
+| `0765` | `CON-0054` | **A6** | [REF-0018](https://www.instagram.com/p/DeM8VfaBLYa/) | 1/5 | Shattering Pillar Whip-Pan |
+| `0766` | `CON-0064` | **A6** | [REF-0022](https://www.instagram.com/p/DgCqAwmutAK/) | 5/5 | Arrow-Fletching Depth Lead-In |
+| `0767` | `CON-0074` | **A6** | [REF-0025](https://www.instagram.com/p/DcqF1HuoVVK/) | 2/5 | Dual-Tone Cave Fire & Smoke Rim |
+| `0768` | `CON-0084` | **A6** | [REF-0028](https://www.instagram.com/p/DfUPdookSGS/) | 2/5 | Ash-Desaturated Sky Fire Contrast |
+| `0769` | `CON-0094` | **A6** | [REF-0201](https://www.instagram.com/p/DfJu5iOA-ep/) | 5/5 | S1E01 "The Scribe" |
+| `0770` | `CON-0104` | **A6** | [REF-0254](https://www.instagram.com/p/DfFG2-TK0VG/) | 3/5 | EP01 "Arjuna vs Karna" |
+| `0771` | `CON-0114` | **A6** | [REF-0268](https://www.instagram.com/p/DfpKhJAKFjN/) | 5/5 | Arjuna/Karna anatomical sculpting, sacred-thread draping, and non-AI 3D lookdev |
+| `0772` | `CON-0124` | **A6** | [REF-0278](https://www.instagram.com/p/DdWkOLdPg9v/) | 3/5 | Title-card / Surya-halo iconography motif for Karna's character intro |
+| `0773` | `CON-0134` | **A6** | [REF-0196](https://www.instagram.com/p/DfIEYjlMSHH/) | 3/5 | Rapid Kurukshetra / Himalayan terrain blockout using Gaea heightmaps + Blender asset |
+| `0774` | `CON-0144` | **A6** | [REF-0215](https://www.instagram.com/p/DcOQoyHCA-X/) | 4/5 | Mantra-invocation mudra close-up (Drona/Ashwatthama invoking Brahmastra on a blade of |
+| `0775` | `CON-0154` | **A6** | [REF-0238](https://www.instagram.com/p/Dfwp2j0MvFm/) | 4/5 | Classical Vishvaroopa color-palette, Vaijayanti-garland, and Brahma-lotus iconography |
+| `0776` | `CON-0164` | **A6** | [REF-0259](https://www.instagram.com/p/DfH8N_5R_B4/) | 2/5 | Pipeline inspiration for translating 2D hand-drawn character/environment art into nav |
+| `0777` | `CON-0174` | **A6** | [REF-0049](https://www.instagram.com/p/DgKz2knB1dk/) | 4/5 | `LOOK` |
+| `0778` | `CON-0184` | **A6** | [REF-0082](https://www.instagram.com/p/Dd1OQ3rT8z8/) | 4/5 | `STORY` |
+| `0779` | `CON-0194` | **A6** | [REF-0112](https://www.instagram.com/p/DgKjPCOozcx/) | 5/5 | `FX` |
+| `0780` | `CON-0204` | **A6** | [REF-0125](https://www.instagram.com/p/DgLFKIGgkUK/) | 4/5 | `LOOK` |
+| `0781` | `CON-0214` | **A6** | [REF-0149](https://www.instagram.com/p/DgILVdpAk7A/) | 5/5 | Reference for Kiratarjuniya (Shiva's manifestation before Arjuna), Ashwatthama channe |
+| `0782` | `CON-0224` | **A6** | [REF-0291](https://www.instagram.com/p/DfSrVG2yepw/) | 4/5 | High-priority lookdev benchmark (`@alcyde_studio` is also working on *Baahubali: The |
+| `0783` | `CON-0234` | **A6** | [REF-0301](https://www.instagram.com/p/DfTg0Z4gbJ_/) | 5/5 | Reference for celestial *astra* detonations (Agneyastra / Brahmastra) and stylized 2D |
+| `0784` | `CON-0244` | **A6** | [REF-0311](https://www.instagram.com/p/De_BsLWzCMl/) | 4/5 | Hero prop and relief-carving lookdev reference for Hastinapura/Dwaraka stone shrines, |
+| `0785` | `CON-0254` | **A6** | [REF-0321](https://www.instagram.com/p/DcZcG1JRtZL/) | 3/5 | Lighting, emotional blocking, and dusk-camp color palette benchmark for *Mahabharata* |
+| `0786` | `CON-0264` | **A6** | [REF-0331](https://www.instagram.com/p/DcYltinzIB2/) | 3/5 | Visual reference for Krishna's cosmic scale in *Vishwaroopam* or *Narayanastra* / *Br |
+| `0787` | `CON-0274` | **A6** | [REF-0341](https://www.instagram.com/p/DeRF5X1PksZ/) | 3/5 | Outstanding low-cost, ultra-authentic stylistic choice for flashbacks, prophecy visio |
+| `0788` | `CON-0284` | **A6** | [REF-0351](https://www.instagram.com/p/DdtchoAT96j/) | 5/5 | Essential budget-saver for rapid-cut duel sequences (Bhima vs |
+| `0789` | `CON-0294` | **A6** | [REF-0361](https://www.instagram.com/p/DDqoXZoIizg/) | 4/5 | Strong establishing-shot blueprint for Vanaparva exile arrivals, Vidura's pilgrimage, |
+| `0790` | `CON-0304` | **A6** | [REF-0371](https://www.instagram.com/p/C8o-rfDPYwA/) | 3/5 | Strong title-card / poster-frame composition for Karna's introduction—using the lumin |
+| `0791` | `CON-0314` | **A6** | [REF-0381](https://www.instagram.com/p/C0vTw-7LHsf/) | 3/5 | Character-design & lighting reference for elder Rishis (Parashurama, Vyasa, Vasishtha |
+| `0792` | `CON-0324` | **A6** | [REF-0057](https://www.instagram.com/p/DfrzayLzfF5/) | 2/5 | Useful only for stylized character title-card / motion-comic recap interludes and tra |
+| `0793` | `CON-0334` | **A6** | [REF-0129](https://www.instagram.com/p/DfiKfyAS84a/) | 3/5 | Great Blender View-Layer + Grease Pencil FX compositing method for stylized prophetic |
+| `0794` | `CON-0344` | **A6** | [REF-0221](https://www.instagram.com/p/DeuUzx-Mpgv/) | 2/5 | Great reference for Hastinapura Sabha / palace corridor arrivals, solemn royal guard |
+| `0795` | `CON-0354` | **A6** | [REF-0391](https://www.instagram.com/p/C3cvvnJvEU6/) | 4/5 | Direct architectural kitbash and lighting reference for Hastinapura/Indraprastha ston |
+| `0796` | `CON-0364` | **A6** | [REF-0401](https://www.instagram.com/p/DbCSX56kU5-/) | 5/5 | Directly actionable UE5 Sequencer pre-vis workflow for rapidly blocking Kurukshetra c |
+| `0797` | `CON-0374` | **A6** | [REF-0411](https://www.instagram.com/p/DdlM3PppL1u/) | 5/5 | Direct blueprint for night war-camp Astra invocations (e.g., Arjuna summoning Pashupa |
+| `0798` | `CON-0384` | **A6** | [REF-0421](https://www.instagram.com/p/DeRmg6RMGoc/) | 4/5 | Template for a celestial Vimana or Gandharva sky-beast gliding silently behind Hastin |
+| `0799` | `REF-0002` | **A6** | [REF-0002](https://www.instagram.com/p/Dd1uP50Pp18/) | 1/5 | Concepts: CON-0004, CON-0005, CON-0006 · REF-0002 |
+| `0800` | `REF-0012` | **A6** | [REF-0012](https://www.instagram.com/p/DgKb_LXmiEr/) | 1/5 | Concepts: CON-0034, CON-0035, CON-0036 · REF-0012 |
+| `0801` | `REF-0022` | **A6** | [REF-0022](https://www.instagram.com/p/DgCqAwmutAK/) | 5/5 | Concepts: CON-0064, CON-0065, CON-0066 · REF-0022 |
+| `0802` | `REF-0032` | **A6** | [REF-0032](https://www.instagram.com/p/DcwcsI5zcYU/) | 3/5 | Concepts: CON-0321 · REF-0032 |
+| `0803` | `REF-0050` | **A6** | [REF-0050](https://www.instagram.com/p/DdMGopjhwes/) | 5/5 | Concepts: CON-0107 · REF-0050 |
+| `0804` | `REF-0072` | **A6** | [REF-0072](https://www.instagram.com/p/DgIf3qKSP0L/) | 2/5 | Concepts: CON-0326 · REF-0072 |
+| `0805` | `REF-0086` | **A6** | [REF-0086](https://www.instagram.com/p/Df7x7rfNWid/) | 3/5 | Concepts: CON-0186 · REF-0086 |
+| `0806` | `REF-0103` | **A6** | [REF-0103](https://www.instagram.com/p/DfuA4Z5tv7_/) | 1/5 | Concepts: CON-0331 · REF-0103 |
+| `0807` | `REF-0119` | **A6** | [REF-0119](https://www.instagram.com/p/Deouz9PzP7S/) | 1/5 | Concepts: CON-0199 · REF-0119 |
+| `0808` | `REF-0133` | **A6** | [REF-0133](https://www.instagram.com/p/DgLJuIDoYn0/) | 4/5 | Concepts: CON-0207 · REF-0133 |
+| `0809` | `REF-0149` | **A6** | [REF-0149](https://www.instagram.com/p/DgILVdpAk7A/) | 5/5 | Concepts: CON-0214 · REF-0149 |
+| `0810` | `REF-0183` | **A6** | [REF-0183](https://www.instagram.com/p/DfkBabviOZZ/) | 4/5 | Concepts: CON-0220 · REF-0183 |
+| `0811` | `REF-0206` | **A6** | [REF-0206](https://www.instagram.com/p/DfTwHfhN-wZ/) | 3/5 | Concepts: CON-0140 · REF-0206 |
+| `0812` | `REF-0222` | **A6** | [REF-0222](https://www.instagram.com/p/DewaMZVuASM/) | 2/5 | Concepts: CON-0345 · REF-0222 |
+| `0813` | `REF-0236` | **A6** | [REF-0236](https://www.instagram.com/p/De6-9q1ppLp/) | 5/5 | Concepts: CON-0153 · REF-0236 |
+| `0814` | `REF-0251` | **A6** | [REF-0251](https://www.instagram.com/p/Df9z-DxyA23/) | 5/5 | Concepts: CON-0160 · REF-0251 |
+| `0815` | `REF-0268` | **A6** | [REF-0268](https://www.instagram.com/p/DfpKhJAKFjN/) | 5/5 | Concepts: CON-0114 · REF-0268 |
+| `0816` | `REF-0303` | **A6** | [REF-0303](https://www.instagram.com/p/DfFBMeszZwa/) | 5/5 | Concepts: CON-0236 · REF-0303 |
+| `0817` | `REF-0313` | **A6** | [REF-0313](https://www.instagram.com/p/DcC9fxkBrd5/) | 4/5 | Concepts: CON-0246 · REF-0313 |
+| `0818` | `REF-0323` | **A6** | [REF-0323](https://www.instagram.com/p/DcYdzobRx-b/) | 4/5 | Concepts: CON-0256 · REF-0323 |
+| `0819` | `REF-0333` | **A6** | [REF-0333](https://www.instagram.com/p/DcY6srHhmcf/) | 4/5 | Concepts: CON-0266 · REF-0333 |
+| `0820` | `REF-0343` | **A6** | [REF-0343](https://www.instagram.com/p/DdxZsXXJsUs/) | 5/5 | Concepts: CON-0276 · REF-0343 |
+| `0821` | `REF-0353` | **A6** | [REF-0353](https://www.instagram.com/p/Dd_qGIVByUT/) | 3/5 | Concepts: CON-0286 · REF-0353 |
+| `0822` | `REF-0369` | **A6** | [REF-0369](https://www.instagram.com/p/C8W-w98v2OH/) | 4/5 | Concepts: CON-0302 · REF-0369 |
+| `0823` | `REF-0379` | **A6** | [REF-0379](https://www.instagram.com/p/C7iH5N3yYY0/) | 4/5 | Concepts: CON-0312 · REF-0379 |
+| `0824` | `REF-0389` | **A6** | [REF-0389](https://www.instagram.com/p/C0qzzFHhE3l/) | 5/5 | Concepts: CON-0352 · REF-0389 |
+| `0825` | `_agent5` | **A6** | — | — | _agent5 |
+| `0826` | `MISSING_SPEC_05` | **A6** | — | — | MISSING_SPEC_05 |
+| `0827` | `MISSING_SPEC_15` | **A6** | — | — | MISSING_SPEC_15 |
+| `0828` | `MISSING_SPEC_25` | **A6** | — | — | MISSING_SPEC_25 |
+| `0829` | `MISSING_SPEC_35` | **A6** | — | — | MISSING_SPEC_35 |
+| `0830` | `MISSING_SPEC_45` | **A6** | — | — | MISSING_SPEC_45 |
+| `0831` | `MISSING_SPEC_55` | **A6** | — | — | MISSING_SPEC_55 |
+| `0887` | `CON-0005` | **A7** | [REF-0002](https://www.instagram.com/p/Dd1uP50Pp18/) | 1/5 | Armor Bracing Under Agneyastra |
+| `0888` | `CON-0015` | **A7** | [REF-0005](https://www.instagram.com/p/De1pbGyBURN/) | 5/5 | Night Camp Banner-Raise Crane |
+| `0889` | `CON-0025` | **A7** | [REF-0009](https://www.instagram.com/p/Dcvw9xGz6lh/) | 5/5 | Sunset Yamuna Stone Causeway |
+| `0890` | `CON-0035` | **A7** | [REF-0012](https://www.instagram.com/p/DgKb_LXmiEr/) | 1/5 | Symmetrical Multi-Arm Vishwaroopa Unfold |
+| `0891` | `CON-0045` | **A7** | [REF-0015](https://www.instagram.com/p/DgCYyshPE7v/) | 4/5 | City-Over-Mist Establish Push |
+| `0892` | `CON-0055` | **A7** | [REF-0019](https://www.instagram.com/p/Df94HgBjg7B/) | 3/5 | Pashupatastra Midnight Torana Portal |
+| `0893` | `CON-0065` | **A7** | [REF-0022](https://www.instagram.com/p/DgCqAwmutAK/) | 5/5 | Luminous Tripundra / Tilak Bloom |
+| `0894` | `CON-0075` | **A7** | [REF-0025](https://www.instagram.com/p/DcqF1HuoVVK/) | 2/5 | Sunburst Banner-Forest Army Silhouette |
+| `0895` | `CON-0085` | **A7** | [REF-0029](https://www.instagram.com/p/Deo7-1ts8AN/) | 3/5 | Blade-Brake Cliff Friction Trails |
+| `0896` | `CON-0095` | **A7** | [REF-0202](https://www.instagram.com/p/DfHWjset3Vs/) | 2/5 | EP01 "Arjuna vs Karna" |
+| `0897` | `CON-0105` | **A7** | [REF-0260](https://www.instagram.com/p/DgKrfzHzC61/) | 5/5 | EP01 "Arjuna vs Karna" |
+| `0898` | `CON-0115` | **A7** | [REF-0269](https://www.instagram.com/p/Dfza7nngCPP/) | 5/5 | OTS bow-draw framing for Arjuna/Krishna chariot standoff against the Kaurava line |
+| `0899` | `CON-0125` | **A7** | [REF-0279](https://www.instagram.com/p/Dc1AepAgKLc/) | 5/5 | Frontal 4-horse ratha charge composition for Arjuna's battle entry |
+| `0900` | `CON-0135` | **A7** | [REF-0197](https://www.instagram.com/p/DdhDAjMs9Bq/) | 4/5 | Overgrown ancient ruin / fallen colossal Asura or Yaksha statue discovery in Vanaparv |
+| `0901` | `CON-0145` | **A7** | [REF-0217](https://www.instagram.com/p/Dfrx1bNpdTW/) | 3/5 | Elemental astra clash (Varunastra tidal wave vs Parvatastra/Bhumiastra earth-giant) & |
+| `0902` | `CON-0155` | **A7** | [REF-0239](https://www.instagram.com/p/DfzkK6rzOF7/) | 4/5 | Rock-cut pillar proportions, bracket carvings, & cave-mouth bounce lighting for Maya |
+| `0903` | `CON-0165` | **A7** | [REF-0261](https://www.instagram.com/p/DgBJlFpAqbk/) | 4/5 | `STAGING` |
+| `0904` | `CON-0175` | **A7** | [REF-0062](https://www.instagram.com/p/DgI857ahUy0/) | 3/5 | `LOOK` |
+| `0905` | `CON-0185` | **A7** | [REF-0083](https://www.instagram.com/p/DfgmYxBMAvw/) | 4/5 | `LOOK` |
+| `0906` | `CON-0195` | **A7** | [REF-0114](https://www.instagram.com/p/DgF07GVxsoQ/) | 3/5 | `STAGING` |
+| `0907` | `CON-0205` | **A7** | [REF-0130](https://www.instagram.com/p/DgLLEjZKniC/) | 2/5 | `LOOK` |
+| `0908` | `CON-0215` | **A7** | [REF-0150](https://www.instagram.com/p/DgHutmjOd9B/) | 4/5 | Acting-reference workflow for Draupadi, Kunti, Gandhari, or Krishna–Rukmini emotional |
+| `0909` | `CON-0225` | **A7** | [REF-0292](https://www.instagram.com/p/Df4CP-uhfqF/) | 5/5 | Practical Blender environment checklist for Kurukshetra's rolling plains or Dandaka/D |
+| `0910` | `CON-0235` | **A7** | [REF-0302](https://www.instagram.com/p/DfGJiYEgGC4/) | 4/5 | Establishing shot template for Hastinapura or Indraprastha royal temple complexes and |
+| `0911` | `CON-0245` | **A7** | [REF-0312](https://www.instagram.com/p/DcGP40IMqzq/) | 5/5 | Lighting & scale reference for *Lakshagriha* escape tunnels, Naga-loka / Patala caves |
+| `0912` | `CON-0255` | **A7** | [REF-0322](https://www.instagram.com/p/DegUTTrNRXy/) | 4/5 | Direct FX & sound-design reference for Indra's *Vajra* / Arjuna's *Indrastra* ground |
+| `0913` | `CON-0265` | **A7** | [REF-0332](https://www.instagram.com/p/DbA9a9DBTHU/) | 4/5 | Costume, armor-plate detailing, and commanding antagonist framing for Duryodhana, Kar |
+| `0914` | `CON-0275` | **A7** | [REF-0342](https://www.instagram.com/p/DdzKd45Dt_T/) | 4/5 | Production pipeline reference for augmenting real Western Ghats / Himalayan drone pla |
+| `0915` | `CON-0285` | **A7** | [REF-0352](https://www.instagram.com/p/DeCEPXRzXP0/) | 4/5 | Directly applicable to Kurukshetra formation reveals, Draupadi Swayamvara sabha lineu |
+| `0916` | `CON-0295` | **A7** | [REF-0362](https://www.instagram.com/p/DCwLNB4BeDU/) | 3/5 | Prime real-world topography reference for Rishi Ashrama hilltops, Chitrakoot/Kishkind |
+| `0917` | `CON-0305` | **A7** | [REF-0372](https://www.instagram.com/p/Ckm9RcAJK9a/) | 2/5 | Clean warm-foreground vs |
+| `0918` | `CON-0315` | **A7** | [REF-0382](https://www.instagram.com/p/C5nHrwUp2fl/) | 3/5 | Brilliant visual motif for Karna–Arjuna duality: contrasting cool slate/ash linework |
+| `0919` | `CON-0325` | **A7** | [REF-0059](https://www.instagram.com/p/DdjHJV0h9ay/) | 5/5 | Top-tier lookdev and staging reference for divine forest episodes (Vana Parva), celes |
+| `0920` | `CON-0335` | **A7** | [REF-0131](https://www.instagram.com/p/DgK59JFKVnq/) | 1/5 | Minimal workflow value overall, though frames 003-007 (sunlit overgrown stone arches) |
+| `0921` | `CON-0345` | **A7** | [REF-0222](https://www.instagram.com/p/DewaMZVuASM/) | 2/5 | Useful camera-tracking and river-spray reference for young Krishna/Balarama playful f |
+| `0922` | `CON-0355` | **A7** | [REF-0392](https://www.instagram.com/p/C5qmblWpTtm/) | 4/5 | Environment mood and aerial drone camera choreography for Pandava Vanavasam forest sa |
+| `0923` | `CON-0365` | **A7** | [REF-0402](https://www.instagram.com/p/Dbk-I1PR-Qd/) | 1/5 | Negligible direct utility; essentially an off-axis talking-head reel without full-fra |
+| `0924` | `CON-0375` | **A7** | [REF-0412](https://www.instagram.com/p/DdWhJ4ei6kX/) | 2/5 | Useful as a pre-production workflow reference for organizing character turnaround she |
+| `0925` | `CON-0385` | **A7** | [REF-0422](https://www.instagram.com/p/DeUm8noJOxF/) | 4/5 | Blueprint for Hastinapura Sabha character introductions (Bhishma, Vidura, Drona, Shak |
+| `0926` | `REF-0003` | **A7** | [REF-0003](https://www.instagram.com/p/DfGsllVuDTf/) | 1/5 | Concepts: CON-0007, CON-0008, CON-0009 · REF-0003 |
+| `0927` | `REF-0013` | **A7** | [REF-0013](https://www.instagram.com/p/Df4IwpEiCe6/) | 2/5 | Concepts: CON-0037, CON-0038, CON-0039 · REF-0013 |
+| `0928` | `REF-0023` | **A7** | [REF-0023](https://www.instagram.com/p/DdDcUPizHMS/) | 4/5 | Concepts: CON-0067, CON-0068, CON-0069 · REF-0023 |
+| `0929` | `REF-0034` | **A7** | [REF-0034](https://www.instagram.com/p/DgJ5YGwGgQs/) | 4/5 | Concepts: CON-0168 · REF-0034 |
+| `0930` | `REF-0054` | **A7** | [REF-0054](https://www.instagram.com/p/De591SfR3__/) | 3/5 | Concepts: CON-0323 · REF-0054 |
+| `0931` | `REF-0074` | **A7** | [REF-0074](https://www.instagram.com/p/DgDL_8XyNyz/) | 5/5 | Concepts: CON-0181 · REF-0074 |
+| `0932` | `REF-0088` | **A7** | [REF-0088](https://www.instagram.com/p/DeAwxL5ocET/) | 4/5 | Concepts: CON-0187 · REF-0088 |
+| `0933` | `REF-0104` | **A7** | [REF-0104](https://www.instagram.com/p/DfBjCWBh6_0/) | 5/5 | Concepts: CON-0192 · REF-0104 |
+| `0934` | `REF-0120` | **A7** | [REF-0120](https://www.instagram.com/p/DaTBkPruuAq/) | 3/5 | Concepts: CON-0200 · REF-0120 |
+| `0935` | `REF-0134` | **A7** | [REF-0134](https://www.instagram.com/p/DgIp0xFjTxX/) | 3/5 | Concepts: CON-0336 · REF-0134 |
+| `0936` | `REF-0150` | **A7** | [REF-0150](https://www.instagram.com/p/DgHutmjOd9B/) | 4/5 | Concepts: CON-0215 · REF-0150 |
+| `0937` | `REF-0195` | **A7** | [REF-0195](https://www.instagram.com/p/Dc_HiLxDHOS/) | 2/5 | Concepts: CON-0342 · REF-0195 |
+| `0938` | `REF-0207` | **A7** | [REF-0207](https://www.instagram.com/p/DfX1kwmoqD0/) | 3/5 | Concepts: CON-0141 · REF-0207 |
+| `0939` | `REF-0223` | **A7** | [REF-0223](https://www.instagram.com/p/Df7EqPjxxUr/) | 1/5 | Concepts: CON-0346 · REF-0223 |
+| `0940` | `REF-0237` | **A7** | [REF-0237](https://www.instagram.com/p/DeXbdvbTPe-/) | 4/5 | Concepts: CON-0347 · REF-0237 |
+| `0941` | `REF-0253` | **A7** | [REF-0253](https://www.instagram.com/p/DehWrrNxPIu/) | 3/5 | Concepts: CON-0348 · REF-0253 |
+| `0942` | `REF-0270` | **A7** | [REF-0270](https://www.instagram.com/p/DfPQ4mfTSs9/) | 2/5 | Concepts: CON-0116 · REF-0270 |
+| `0943` | `REF-0304` | **A7** | [REF-0304](https://www.instagram.com/p/DdgltBsgSCQ/) | 3/5 | Concepts: CON-0237 · REF-0304 |
+| `0944` | `REF-0314` | **A7** | [REF-0314](https://www.instagram.com/p/DeC767Fz2UF/) | 5/5 | Concepts: CON-0247 · REF-0314 |
+| `0945` | `REF-0324` | **A7** | [REF-0324](https://www.instagram.com/p/DbajZaOMzHt/) | 3/5 | Concepts: CON-0257 · REF-0324 |
+| `0946` | `REF-0334` | **A7** | [REF-0334](https://www.instagram.com/p/Dci2U53KR2U/) | 4/5 | Concepts: CON-0267 · REF-0334 |
+| `0947` | `REF-0344` | **A7** | [REF-0344](https://www.instagram.com/p/DdrX0tQBWyT/) | 5/5 | Concepts: CON-0277 · REF-0344 |
+| `0948` | `REF-0354` | **A7** | [REF-0354](https://www.instagram.com/p/Da9xwZ6Sm_B/) | 3/5 | Concepts: CON-0287 · REF-0354 |
+| `0949` | `REF-0370` | **A7** | [REF-0370](https://www.instagram.com/p/C6Qc9wMPVsu/) | 3/5 | Concepts: CON-0303 · REF-0370 |
+| `0950` | `REF-0380` | **A7** | [REF-0380](https://www.instagram.com/p/C8rjoHOtsL5/) | 3/5 | Concepts: CON-0313 · REF-0380 |
+| `0951` | `REF-0390` | **A7** | [REF-0390](https://www.instagram.com/p/C1-CG4dvhBz/) | 2/5 | Concepts: CON-0353 · REF-0390 |
+| `0952` | `_s1` | **A7** | — | — | _s1 |
+| `0953` | `MISSING_SPEC_06` | **A7** | — | — | MISSING_SPEC_06 |
+| `0954` | `MISSING_SPEC_16` | **A7** | — | — | MISSING_SPEC_16 |
+| `0955` | `MISSING_SPEC_26` | **A7** | — | — | MISSING_SPEC_26 |
+| `0956` | `MISSING_SPEC_36` | **A7** | — | — | MISSING_SPEC_36 |
+| `0957` | `MISSING_SPEC_46` | **A7** | — | — | MISSING_SPEC_46 |
+| `0958` | `MISSING_SPEC_56` | **A7** | — | — | MISSING_SPEC_56 |
+| `0998` | `CON-0006` | **A8** | [REF-0002](https://www.instagram.com/p/Dd1uP50Pp18/) | 1/5 | Divya-Drishti Tactical Storm Reveal |
+| `0999` | `CON-0016` | **A8** | [REF-0006](https://www.instagram.com/p/Dfw1Loez37-/) | 2/5 | Diya-to-Vasavi-Shakti Match Cut |
+| `1000` | `CON-0026` | **A8** | [REF-0009](https://www.instagram.com/p/Dcvw9xGz6lh/) | 5/5 | Curse Crack Propagation on Stone |
+| `1001` | `CON-0036` | **A8** | [REF-0012](https://www.instagram.com/p/DgKb_LXmiEr/) | 1/5 | Monochrome Rim Look-Dev Pass |
+| `1002` | `CON-0046` | **A8** | [REF-0016](https://www.instagram.com/p/DfKbf3UvhPL/) | 2/5 | Himalayan Fort Roof & Banner Vista |
+| `1003` | `CON-0056` | **A8** | [REF-0019](https://www.instagram.com/p/Df94HgBjg7B/) | 3/5 | Kurukshetra Broken Gate Vigil |
+| `1004` | `CON-0066` | **A8** | [REF-0022](https://www.instagram.com/p/DgCqAwmutAK/) | 5/5 | Submerged Caustic God-Ray Reveal |
+| `1005` | `CON-0076` | **A8** | [REF-0026](https://www.instagram.com/p/DgAd2VFtJhD/) | 2/5 | Over-The-Shoulder Electrified Gada Close-Up |
+| `1006` | `CON-0086` | **A8** | [REF-0029](https://www.instagram.com/p/Deo7-1ts8AN/) | 3/5 | Aerial Town-to-Farmland Scale Layering |
+| `1007` | `CON-0096` | **A8** | [REF-0208](https://www.instagram.com/p/DfZDy3dhvoe/) | 5/5 | EP01 "Arjuna vs Karna" |
+| `1008` | `CON-0106` | **A8** | [REF-0042](https://www.instagram.com/p/DgALuVXyAzE/) | 5/5 | S1E01 "The Scribe" |
+| `1009` | `CON-0116` | **A8** | [REF-0270](https://www.instagram.com/p/DfPQ4mfTSs9/) | 2/5 | Karna kavacha-kundala silhouette and foreground/background selective-contrast framing |
+| `1010` | `CON-0126` | **A8** | [REF-0280](https://www.instagram.com/p/DeULGUrBXzN/) | 4/5 | Virata Parva solo-standoff pacing & dust-obscured whip-pan transitions |
+| `1011` | `CON-0136` | **A8** | [REF-0198](https://www.instagram.com/p/DfFPyl0I1dP/) | 2/5 | Stri Parva / Day 18 aftermath |
+| `1012` | `CON-0146` | **A8** | [REF-0225](https://www.instagram.com/p/DeBhkOCNfn1/) | 3/5 | Bhima vs Hidimba / Bakasura / Kirmira forest-ruin melee choreography & heavy-impact d |
+| `1013` | `CON-0156` | **A8** | [REF-0240](https://www.instagram.com/p/Dfj_GoOBi32/) | 4/5 | Hoysala soapstone Krishna sculpture, makara-torana archways, and palace/temple relief |
+| `1014` | `CON-0166` | **A8** | [REF-0264](https://www.instagram.com/p/DgK9kvDSR04/) | 2/5 | `LOOK` |
+| `1015` | `CON-0176` | **A8** | [REF-0063](https://www.instagram.com/p/DfuxE3GiPIt/) | 4/5 | `STORY` |
+| `1016` | `CON-0186` | **A8** | [REF-0086](https://www.instagram.com/p/Df7x7rfNWid/) | 3/5 | `STAGING` |
+| `1017` | `CON-0196` | **A8** | [REF-0116](https://www.instagram.com/p/DfsmbTkMCUn/) | 4/5 | `STAGING` |
+| `1018` | `CON-0206` | **A8** | [REF-0132](https://www.instagram.com/p/Dfrd2toPSZd/) | 3/5 | `LOOK` |
+| `1019` | `CON-0216` | **A8** | [REF-0163](https://www.instagram.com/p/DfK6tbYSNHd/) | 5/5 | Visual scale and horizon-curve staging reference for Surya's descent to Kunti/Karna, |
+| `1020` | `CON-0226` | **A8** | [REF-0293](https://www.instagram.com/p/DfJfmNiyIr1/) | 5/5 | Environment & scale inspiration for Kishkindha / Gandhamadana mountain sanctuaries (w |
+| `1021` | `CON-0236` | **A8** | [REF-0303](https://www.instagram.com/p/DfFBMeszZwa/) | 5/5 | Visual benchmark for divine manifestation beats—Krishna revealing his supreme authori |
+| `1022` | `CON-0246` | **A8** | [REF-0313](https://www.instagram.com/p/DcC9fxkBrd5/) | 4/5 | Reference for fierce *Yali*/lion motifs on royal thrones, chariot prows, palace balus |
+| `1023` | `CON-0256` | **A8** | [REF-0323](https://www.instagram.com/p/DcYdzobRx-b/) | 4/5 | Unreal Engine environment-weather reference for storm-laden omens before Kurukshetra, |
+| `1024` | `CON-0266` | **A8** | [REF-0333](https://www.instagram.com/p/DcY6srHhmcf/) | 4/5 | Direct blocking diagram for *Gita Upadesha* / *Vishwaroopam*: keeping Arjuna and the |
+| `1025` | `CON-0276` | **A8** | [REF-0343](https://www.instagram.com/p/DdxZsXXJsUs/) | 5/5 | Gold-standard combat pacing and camera-whip reference for Bhima vs |
+| `1026` | `CON-0286` | **A8** | [REF-0353](https://www.instagram.com/p/Dd_qGIVByUT/) | 3/5 | Strong previs pipeline for massive recurring setpieces (Hastinapura Rajya Sabha, Indr |
+| `1027` | `CON-0296` | **A8** | [REF-0363](https://www.instagram.com/p/DB_nIntsMvV/) | 4/5 | Visual anchor for peaceful civic & market life in Hastinapura, Virata Nagara, or Mats |
+| `1028` | `CON-0306` | **A8** | [REF-0373](https://www.instagram.com/p/ClpgjcRJOfT/) | 4/5 | Poetic framing device for Karna's birth prologue: combining a top-down shot of the ba |
+| `1029` | `CON-0316` | **A8** | [REF-0383](https://www.instagram.com/p/C27THA4rhdZ/) | 5/5 | Look-dev inspiration for lyrical dream sequences, Ganga–Shantanu romance, or Gandhari |
+| `1030` | `CON-0326` | **A8** | [REF-0072](https://www.instagram.com/p/DgIf3qKSP0L/) | 2/5 | Blocking reference for aerial Astra exchanges (Arjuna vs Karna) and dramatic extreme |
+| `1031` | `CON-0336` | **A8** | [REF-0134](https://www.instagram.com/p/DgIp0xFjTxX/) | 3/5 | Rapid Dev/QA clay-shaded look-dev breakdown method in UE5 for checking Krishna/warrio |
+| `1032` | `CON-0346` | **A8** | [REF-0223](https://www.instagram.com/p/Df7EqPjxxUr/) | 1/5 | Minor prop-modeling reference only (creating stylized Padma/lotus assets for Krishna, |
+| `1033` | `CON-0356` | **A8** | [REF-0393](https://www.instagram.com/p/C5xTn92oaUb/) | 4/5 | Direct visual pacing and colossal scale-reveal storyboard for the Bhagavad Gita Vishv |
+| `1034` | `CON-0366` | **A8** | [REF-0403](https://www.instagram.com/p/Dc3kkB8xnqP/) | 5/5 | Gold-standard direct lookdev blueprint for Krishna's blue skin shader, saffron silk d |
+| `1035` | `CON-0376` | **A8** | [REF-0413](https://www.instagram.com/p/DdYXTNfysGa/) | 5/5 | Prime choreography blueprint for divine Astra duels (Arjuna vs |
+| `1036` | `CON-0386` | **A8** | [REF-0423](https://www.instagram.com/p/DeWE3oRTMGh/) | 5/5 | Prime Blender/UE5 environment lookdev reference for Hastinapura, Indraprastha, ancien |
+| `1037` | `REF-0004` | **A8** | [REF-0004](https://www.instagram.com/p/DgIYGMptlPV/) | 2/5 | Concepts: CON-0010, CON-0011, CON-0012 · REF-0004 |
+| `1038` | `REF-0014` | **A8** | [REF-0014](https://www.instagram.com/p/DfhVg4GBH4I/) | 5/5 | Concepts: CON-0040, CON-0041, CON-0042 · REF-0014 |
+| `1039` | `REF-0024` | **A8** | [REF-0024](https://www.instagram.com/p/Dfn-cXuxtpd/) | 5/5 | Concepts: CON-0070, CON-0071, CON-0072 · REF-0024 |
+| `1040` | `REF-0035` | **A8** | [REF-0035](https://www.instagram.com/p/DgMrfcFhEtw/) | 4/5 | Concepts: CON-0169 · REF-0035 |
+| `1041` | `REF-0057` | **A8** | [REF-0057](https://www.instagram.com/p/DfrzayLzfF5/) | 2/5 | Concepts: CON-0324 · REF-0057 |
+| `1042` | `REF-0076` | **A8** | [REF-0076](https://www.instagram.com/p/Db3Jt0nOeXP/) | 4/5 | Concepts: CON-0182 · REF-0076 |
+| `1043` | `REF-0090` | **A8** | [REF-0090](https://www.instagram.com/p/De-McwLT1ki/) | 4/5 | Concepts: CON-0188 · REF-0090 |
+| `1044` | `REF-0108` | **A8** | [REF-0108](https://www.instagram.com/p/DfDL7_ktyqB/) | 3/5 | Concepts: CON-0332 · REF-0108 |
+| `1045` | `REF-0121` | **A8** | [REF-0121](https://www.instagram.com/p/DgHwFO1K-bL/) | 5/5 | Concepts: CON-0201 · REF-0121 |
+| `1046` | `REF-0135` | **A8** | [REF-0135](https://www.instagram.com/p/Dbvw54UwTg-/) | 5/5 | Concepts: CON-0112 · REF-0135 |
+| `1047` | `REF-0155` | **A8** | [REF-0155](https://www.instagram.com/p/DfSvi3DzJHe/) | 4/5 | Concepts: CON-0338 · REF-0155 |
+| `1048` | `REF-0196` | **A8** | [REF-0196](https://www.instagram.com/p/DfIEYjlMSHH/) | 3/5 | Concepts: CON-0134 · REF-0196 |
+| `1049` | `REF-0208` | **A8** | [REF-0208](https://www.instagram.com/p/DfZDy3dhvoe/) | 5/5 | Concepts: CON-0096 · REF-0208 |
+| `1050` | `REF-0225` | **A8** | [REF-0225](https://www.instagram.com/p/DeBhkOCNfn1/) | 3/5 | Concepts: CON-0146 · REF-0225 |
+| `1051` | `REF-0238` | **A8** | [REF-0238](https://www.instagram.com/p/Dfwp2j0MvFm/) | 4/5 | Concepts: CON-0154 · REF-0238 |
+| `1052` | `REF-0254` | **A8** | [REF-0254](https://www.instagram.com/p/DfFG2-TK0VG/) | 3/5 | Concepts: CON-0104 · REF-0254 |
+| `1053` | `REF-0273` | **A8** | [REF-0273](https://www.instagram.com/p/DeW0tB-hl-7/) | 5/5 | Concepts: CON-0119 · REF-0273 |
+| `1054` | `REF-0305` | **A8** | [REF-0305](https://www.instagram.com/p/DdDbUxcTezu/) | 4/5 | Concepts: CON-0238 · REF-0305 |
+| `1055` | `REF-0315` | **A8** | [REF-0315](https://www.instagram.com/p/DejdRchorSZ/) | 4/5 | Concepts: CON-0248 · REF-0315 |
+| `1056` | `REF-0325` | **A8** | [REF-0325](https://www.instagram.com/p/DebfMppiGcG/) | 4/5 | Concepts: CON-0258 · REF-0325 |
+| `1057` | `REF-0335` | **A8** | [REF-0335](https://www.instagram.com/p/Da2f5pjtYDz/) | 4/5 | Concepts: CON-0268 · REF-0335 |
+| `1058` | `REF-0345` | **A8** | [REF-0345](https://www.instagram.com/p/Dd-jxh1M5rr/) | 5/5 | Concepts: CON-0278 · REF-0345 |
+| `1059` | `REF-0355` | **A8** | [REF-0355](https://www.instagram.com/p/DdUOJazgvgK/) | 5/5 | Concepts: CON-0288 · REF-0355 |
+| `1060` | `REF-0371` | **A8** | [REF-0371](https://www.instagram.com/p/C8o-rfDPYwA/) | 3/5 | Concepts: CON-0304 · REF-0371 |
+| `1061` | `REF-0381` | **A8** | [REF-0381](https://www.instagram.com/p/C0vTw-7LHsf/) | 3/5 | Concepts: CON-0314 · REF-0381 |
+| `1062` | `REF-0391` | **A8** | [REF-0391](https://www.instagram.com/p/C3cvvnJvEU6/) | 4/5 | Concepts: CON-0354 · REF-0391 |
+| `1063` | `_s2` | **A8** | — | — | _s2 |
+| `1064` | `MISSING_SPEC_07` | **A8** | — | — | MISSING_SPEC_07 |
+| `1065` | `MISSING_SPEC_17` | **A8** | — | — | MISSING_SPEC_17 |
+| `1066` | `MISSING_SPEC_27` | **A8** | — | — | MISSING_SPEC_27 |
+| `1067` | `MISSING_SPEC_37` | **A8** | — | — | MISSING_SPEC_37 |
+| `1068` | `MISSING_SPEC_47` | **A8** | — | — | MISSING_SPEC_47 |
+| `1069` | `MISSING_SPEC_57` | **A8** | — | — | MISSING_SPEC_57 |
+| `1119` | `CON-0007` | **A9** | [REF-0003](https://www.instagram.com/p/DfGsllVuDTf/) | 1/5 | Vishwaroopa Silhouette Crowd Gaze |
+| `1120` | `CON-0017` | **A9** | [REF-0006](https://www.instagram.com/p/Dfw1Loez37-/) | 2/5 | Shattered Sky Omen Before War |
+| `1121` | `CON-0027` | **A9** | [REF-0009](https://www.instagram.com/p/Dcvw9xGz6lh/) | 5/5 | Dusk Rim-Lit Portrait Reaction |
+| `1122` | `CON-0037` | **A9** | [REF-0013](https://www.instagram.com/p/Df4IwpEiCe6/) | 2/5 | Kiritamukuta & Pleated Silk Blueprint |
+| `1123` | `CON-0047` | **A9** | [REF-0016](https://www.instagram.com/p/DfKbf3UvhPL/) | 2/5 | Garuda Worm's-Eye Wingspan Reveal |
+| `1124` | `CON-0057` | **A9** | [REF-0019](https://www.instagram.com/p/Df94HgBjg7B/) | 3/5 | Episode Key-Art Poster Composition Template |
+| `1125` | `CON-0067` | **A9** | [REF-0023](https://www.instagram.com/p/DdDcUPizHMS/) | 4/5 | Hollow-Tree Natural Frame Safe Haven |
+| `1126` | `CON-0077` | **A9** | [REF-0026](https://www.instagram.com/p/DgAd2VFtJhD/) | 2/5 | Color-Coded Multi-Astra Sky Vortex |
+| `1127` | `CON-0087` | **A9** | [REF-0029](https://www.instagram.com/p/Deo7-1ts8AN/) | 3/5 | Steep Canyon River Vertigo Tilt |
+| `1128` | `CON-0097` | **A9** | [REF-0209](https://www.instagram.com/p/Dfo935nNcs7/) | 5/5 | S1E01 hermitage forest lighting + EP01 high-velocity arrow trajectory staging |
+| `1129` | `CON-0107` | **A9** | [REF-0050](https://www.instagram.com/p/DdMGopjhwes/) | 5/5 | EP01 "Arjuna vs Karna" |
+| `1130` | `CON-0117` | **A9** | [REF-0271](https://www.instagram.com/p/DejPgdKNJce/) | 4/5 | Swargarohini / Pandava Himalayan exile establishing shot palette and aerial scale |
+| `1131` | `CON-0127` | **A9** | [REF-0281](https://www.instagram.com/p/DeHPKFns4yj/) | 5/5 | Bhagavad Gita Ch |
+| `1132` | `CON-0137` | **A9** | [REF-0199](https://www.instagram.com/p/DfEFWAPsU5k/) | 4/5 | Opening credits / Dashavatara or cosmic lineage 2.5D parallax montage technique |
+| `1133` | `CON-0147` | **A9** | [REF-0227](https://www.instagram.com/p/Df4nWpQy4PR/) | 4/5 | Bhima or Ghatotkacha growing to colossal scale / tearing pillars & shattering Kaurava |
+| `1134` | `CON-0157` | **A9** | [REF-0242](https://www.instagram.com/p/DewPzQXqJia/) | 4/5 | Mountain-ridge / Indrakila duel staging (Arjuna vs Kirata/Shiva or Bhishma vs Parashu |
+| `1135` | `CON-0167` | **A9** | [REF-0266](https://www.instagram.com/p/DgBbHu8vjFZ/) | 4/5 | `STAGING` |
+| `1136` | `CON-0177` | **A9** | [REF-0065](https://www.instagram.com/p/DfmghWjSZzY/) | 3/5 | `STAGING` |
+| `1137` | `CON-0187` | **A9** | [REF-0088](https://www.instagram.com/p/DeAwxL5ocET/) | 4/5 | `STAGING` |
+| `1138` | `CON-0197` | **A9** | [REF-0117](https://www.instagram.com/p/DfmpxGfPNfM/) | 5/5 | `STAGING` |
+| `1139` | `CON-0207` | **A9** | [REF-0133](https://www.instagram.com/p/DgLJuIDoYn0/) | 4/5 | `LOOK` |
+| `1140` | `CON-0217` | **A9** | [REF-0173](https://www.instagram.com/p/De4aJ5ATkAH/) | 5/5 | Essential staging reference for dense *Astra* arrow volleys (Arjuna vs |
+| `1141` | `CON-0227` | **A9** | [REF-0294](https://www.instagram.com/p/DfkaEcmJ6Jk/) | 5/5 | Stylistic transition/montage language for Vidura's prophecies, Vyasa's narration of f |
+| `1142` | `CON-0237` | **A9** | [REF-0304](https://www.instagram.com/p/DdgltBsgSCQ/) | 3/5 | Opening cosmic prologue ("Narayana on the cosmic ocean") or Arjuna's awe-struck perce |
+| `1143` | `CON-0247` | **A9** | [REF-0314](https://www.instagram.com/p/DeC767Fz2UF/) | 5/5 | Exterior palace and temple establishing angles for Hastinapura's grand corridors and |
+| `1144` | `CON-0257` | **A9** | [REF-0324](https://www.instagram.com/p/DbajZaOMzHt/) | 3/5 | Action-framing reference for multi-armed divine wrath (*Virat* forms, Bhima's mace st |
+| `1145` | `CON-0267` | **A9** | [REF-0334](https://www.instagram.com/p/Dci2U53KR2U/) | 4/5 | Scale & compositing reference for Bhima uprooting massive sal trees / boulders, Govar |
+| `1146` | `CON-0277` | **A9** | [REF-0344](https://www.instagram.com/p/DdrX0tQBWyT/) | 5/5 | Core animation-timing & weight reference for Bhima's heavy *gada* slams, Duryodhana's |
+| `1147` | `CON-0287` | **A9** | [REF-0354](https://www.instagram.com/p/Da9xwZ6Sm_B/) | 3/5 | Ideal look-dev benchmark for non-photorealistic stylized mythological prologues (Gang |
+| `1148` | `CON-0297` | **A9** | [REF-0364](https://www.instagram.com/p/C9jPlsQpDFK/) | 2/5 | Reference for stylized flashback/lore recaps (recounting Karna's three curses or Para |
+| `1149` | `CON-0307` | **A9** | [REF-0374](https://www.instagram.com/p/CmT1KIQpM7Y/) | 4/5 | Kinetic framing reference for forest hunts or cavalry skirmishes—shooting slightly lo |
+| `1150` | `CON-0317` | **A9** | [REF-0384](https://www.instagram.com/p/C4CRADqLpj5/) | 2/5 | Visual shorthand for moral corruption in the Dyut Sabha: dropping half of Karna's and |
+| `1151` | `CON-0327` | **A9** | [REF-0077](https://www.instagram.com/p/DfLlrApsb7w/) | 2/5 | Good format for short-form lore explainers comparing Astra physics (Agneyastra vs Var |
+| `1152` | `CON-0337` | **A9** | [REF-0148](https://www.instagram.com/p/DNDqjYSRbsj/) | 3/5 | Maya Sabha optical-illusion corridors, Ashwatthama's nocturnal Shiva temple invocatio |
+| `1153` | `CON-0347` | **A9** | [REF-0237](https://www.instagram.com/p/DeXbdvbTPe-/) | 4/5 | Clean shot-progression template for Shiva's third-eye/Pashupata awakening, Arjuna rec |
+| `1154` | `CON-0357` | **A9** | [REF-0394](https://www.instagram.com/p/C6Jdq40y1GC/) | 4/5 | Look-dev and shot-pacing template for Pandava pilgrimage along Ganga ghats and peacef |
+| `1155` | `CON-0367` | **A9** | [REF-0404](https://www.instagram.com/p/Dc3pqyUPucI/) | 3/5 | Direct natural reference for Vrindavan monsoon forest depth, mist layering, and authe |
+| `1156` | `CON-0377` | **A9** | [REF-0414](https://www.instagram.com/p/De6C5IbojjE/) | 5/5 | Ideal visual template for Bhima or Hanuman battlefield entrances, divine mace drops f |
+| `1157` | `CON-0387` | **A9** | [REF-0424](https://www.instagram.com/p/Df7cU-8t5gp/) | 4/5 | Great shader and layout reference for Indraprastha's Maya Sabha (Palace of Illusions) |
+| `1158` | `REF-0005` | **A9** | [REF-0005](https://www.instagram.com/p/De1pbGyBURN/) | 5/5 | Concepts: CON-0013, CON-0014, CON-0015 · REF-0005 |
+| `1159` | `REF-0015` | **A9** | [REF-0015](https://www.instagram.com/p/DgCYyshPE7v/) | 4/5 | Concepts: CON-0043, CON-0044, CON-0045 · REF-0015 |
+| `1160` | `REF-0025` | **A9** | [REF-0025](https://www.instagram.com/p/DcqF1HuoVVK/) | 2/5 | Concepts: CON-0073, CON-0074, CON-0075 · REF-0025 |
+| `1161` | `REF-0036` | **A9** | [REF-0036](https://www.instagram.com/p/DfuZDYEyvxv/) | 3/5 | Concepts: CON-0322 · REF-0036 |
+| `1162` | `REF-0059` | **A9** | [REF-0059](https://www.instagram.com/p/DdjHJV0h9ay/) | 5/5 | Concepts: CON-0325 · REF-0059 |
+| `1163` | `REF-0077` | **A9** | [REF-0077](https://www.instagram.com/p/DfLlrApsb7w/) | 2/5 | Concepts: CON-0327 · REF-0077 |
+| `1164` | `REF-0092` | **A9** | [REF-0092](https://www.instagram.com/p/DgAhP88N9Bm/) | 5/5 | Concepts: CON-0109 · REF-0092 |
+| `1165` | `REF-0109` | **A9** | [REF-0109](https://www.instagram.com/p/DgCqzy4zCgR/) | 4/5 | Concepts: CON-0193 · REF-0109 |
+| `1166` | `REF-0122` | **A9** | [REF-0122](https://www.instagram.com/p/DcmW3bxg1lZ/) | 5/5 | Concepts: CON-0202 · REF-0122 |
+| `1167` | `REF-0140` | **A9** | [REF-0140](https://www.instagram.com/p/DgAk1LDiWEU/) | 4/5 | Concepts: CON-0208 · REF-0140 |
+| `1168` | `REF-0162` | **A9** | [REF-0162](https://www.instagram.com/p/Df73ioZgU4P/) | 4/5 | Concepts: CON-0339 · REF-0162 |
+| `1169` | `REF-0197` | **A9** | [REF-0197](https://www.instagram.com/p/DdhDAjMs9Bq/) | 4/5 | Concepts: CON-0135 · REF-0197 |
+| `1170` | `REF-0209` | **A9** | [REF-0209](https://www.instagram.com/p/Dfo935nNcs7/) | 5/5 | Concepts: CON-0097 · REF-0209 |
+| `1171` | `REF-0226` | **A9** | [REF-0226](https://www.instagram.com/p/Dfw7FAPhtyU/) | 5/5 | Concepts: CON-0101 · REF-0226 |
+| `1172` | `REF-0239` | **A9** | [REF-0239](https://www.instagram.com/p/DfzkK6rzOF7/) | 4/5 | Concepts: CON-0155 · REF-0239 |
+| `1173` | `REF-0256` | **A9** | [REF-0256](https://www.instagram.com/p/DgJb2nJSIkp/) | 5/5 | Concepts: CON-0161 · REF-0256 |
+| `1174` | `REF-0275` | **A9** | [REF-0275](https://www.instagram.com/p/Ded_zTQzTIT/) | 5/5 | Concepts: CON-0121 · REF-0275 |
+| `1175` | `REF-0306` | **A9** | [REF-0306](https://www.instagram.com/p/DcTdNu9ssD4/) | 4/5 | Concepts: CON-0239 · REF-0306 |
+| `1176` | `REF-0316` | **A9** | [REF-0316](https://www.instagram.com/p/DeSZfoVPpoA/) | 4/5 | Concepts: CON-0249 · REF-0316 |
+| `1177` | `REF-0326` | **A9** | [REF-0326](https://www.instagram.com/p/Deb2oksOzpL/) | 5/5 | Concepts: CON-0259 · REF-0326 |
+| `1178` | `REF-0336` | **A9** | [REF-0336](https://www.instagram.com/p/DbGthJ7TBsb/) | 5/5 | Concepts: CON-0269 · REF-0336 |
+| `1179` | `REF-0346` | **A9** | [REF-0346](https://www.instagram.com/p/DcZAQWUxP12/) | 4/5 | Concepts: CON-0279 · REF-0346 |
+| `1180` | `REF-0356` | **A9** | [REF-0356](https://www.instagram.com/p/DdjmHZRzT0s/) | 4/5 | Concepts: CON-0289 · REF-0356 |
+| `1181` | `REF-0372` | **A9** | [REF-0372](https://www.instagram.com/p/Ckm9RcAJK9a/) | 2/5 | Concepts: CON-0305 · REF-0372 |
+| `1182` | `REF-0382` | **A9** | [REF-0382](https://www.instagram.com/p/C5nHrwUp2fl/) | 3/5 | Concepts: CON-0315 · REF-0382 |
+| `1183` | `REF-0392` | **A9** | [REF-0392](https://www.instagram.com/p/C5qmblWpTtm/) | 4/5 | Concepts: CON-0355 · REF-0392 |
+| `1184` | `_s3` | **A9** | — | — | _s3 |
+| `1185` | `MISSING_SPEC_08` | **A9** | — | — | MISSING_SPEC_08 |
+| `1186` | `MISSING_SPEC_18` | **A9** | — | — | MISSING_SPEC_18 |
+| `1187` | `MISSING_SPEC_28` | **A9** | — | — | MISSING_SPEC_28 |
+| `1188` | `MISSING_SPEC_38` | **A9** | — | — | MISSING_SPEC_38 |
+| `1189` | `MISSING_SPEC_48` | **A9** | — | — | MISSING_SPEC_48 |
+| `1190` | `MISSING_SPEC_58` | **A9** | — | — | MISSING_SPEC_58 |
 
 ## 4. All 176 Nano Banana 3 Asset Prompts (`A001–A200`)
 

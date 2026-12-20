@@ -11,44 +11,53 @@ Outputs:
 """
 from __future__ import annotations
 
+import csv
 import html
 import json
 import re
 import zipfile
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 TDIR = REPO / "studio" / "episodes" / "trailer_15min"
 SB_JSON = TDIR / "BALANCED_1234_10ACTS_STORYBOARD.json"
-STYLE_MD = REPO / "docs" / "claude_artifacts" / "08_style_reference_330_reels.md"
+LIB_DIR = REPO / "studio" / "refs" / "library"
 ZIP_PATH = Path(r"C:\Users\dharm\Downloads\Mahabharat Blender demos.zip")
 
 OUT_HTML = TDIR / "PHASE1_1234_APPROVAL_CONSOLE.html"
 OUT_MD = REPO / "docs" / "PHASE1_1234_MASTER_REVIEW_BOOK.md"
 
 
-def parse_reel_metadata() -> dict[str, dict[str, str]]:
-    """Extract shortcode, rating, style summary, and progression from 08_style_reference_330_reels.md."""
+def load_csv_by_id(filename: str, id_col: str) -> dict[str, dict[str, str]]:
+    p = LIB_DIR / filename
     out: dict[str, dict[str, str]] = {}
-    if not STYLE_MD.exists():
+    if not p.exists():
         return out
-    lines = STYLE_MD.read_text(encoding="utf-8", errors="replace").splitlines()
-    for i, ln in enumerate(lines):
-        m = re.match(r"^(REF-\d{4})\s*\(([^,]+),\s*([^)]+)\):\s*(.+)$", ln.strip())
-        if m:
-            rid, code, rating, desc = m.groups()
-            prog = lines[i + 1].strip() if i + 1 < len(lines) and lines[i + 1].startswith("Progression:") else ""
-            out[rid] = {"shortcode": code.strip(), "rating": rating.strip(), "desc": desc.strip(), "prog": prog}
-        m2 = re.match(r"^\|\s*(REF-\d{4})\s*\|\s*([^|]+)\|\s*([^|]+)\|\s*([^|]+)\|", ln.strip())
-        if m2 and m2.group(1) not in out:
-            out[m2.group(1)] = {"shortcode": "", "rating": m2.group(3).strip(), "desc": m2.group(2).strip(), "prog": ""}
+    with p.open("r", encoding="utf-8-sig", errors="replace") as f:
+        for row in csv.DictReader(f):
+            key = (row.get(id_col) or "").strip()
+            if key:
+                out[key] = {k.strip(): (v or "").strip() for k, v in row.items()}
     return out
+
+
+def load_real_reel_library() -> tuple[dict, dict, dict, dict, dict]:
+    refs = load_csv_by_id("01_references.csv", "reference_id")
+    cards = load_csv_by_id("02_analysis_cards.csv", "reference_id")
+    cons = load_csv_by_id("03_concepts.csv", "concept_id")
+    deep = load_csv_by_id("07_deep_style_matrix.csv", "reference_id")
+    # Reverse index: REF-xxxx -> list of CON-xxxx IDs derived from that reel
+    ref_to_cons: dict[str, list[str]] = defaultdict(list)
+    for cid, c in cons.items():
+        for rid in re.findall(r"REF-\d{4}", c.get("source_reference_ids", "")):
+            ref_to_cons[rid].append(cid)
+    return refs, cards, cons, deep, ref_to_cons
 
 
 def main() -> None:
     sb = json.loads(SB_JSON.read_text(encoding="utf-8"))
-    reel_meta = parse_reel_metadata()
+    refs, cards, cons, deep, ref_to_cons = load_real_reel_library()
 
     yt_zip: dict[str, dict] = {}
     if ZIP_PATH.exists():
@@ -64,21 +73,21 @@ def main() -> None:
             it["act_tc"] = act_obj["tc"]
             it["act_lens"] = act_obj["lens"]
             it["act_palette"] = act_obj["palette"]
-            if it["item_id"] in yt_zip:
-                z = yt_zip[it["item_id"]]
+            iid = it["item_id"]
+            if iid in yt_zip:
+                z = yt_zip[iid]
                 for k in ("video", "link", "channel", "cat", "concepts", "demo", "tools", "ep", "shot", "cast", "action", "where", "assets", "status"):
                     it[f"yt_{k}"] = str(z.get(k) or "")
-            if it["item_id"] in reel_meta:
-                rm = reel_meta[it["item_id"]]
-                it["reel_code"] = rm["shortcode"]
-                it["reel_rating"] = rm["rating"]
-                it["reel_desc"] = rm["desc"]
-                it["reel_prog"] = rm["prog"]
+            # Attach real Instagram CON / REF database records
+            if iid.startswith("CON-") and iid in cons:
+                it["con_obj"] = cons[iid]
+                it["ref_ids"] = re.findall(r"REF-\d{4}", cons[iid].get("source_reference_ids", ""))
+            elif iid.startswith("REF-"):
+                it["con_obj"] = None
+                it["ref_ids"] = [iid]
             else:
-                it["reel_code"] = ""
-                it["reel_rating"] = ""
-                it["reel_desc"] = it.get("reel_note", "")
-                it["reel_prog"] = ""
+                it["con_obj"] = None
+                it["ref_ids"] = []
             all_items.append(it)
 
     all_items.sort(key=lambda x: int(x["master_num"]))
@@ -111,16 +120,56 @@ def main() -> None:
             )
             src_col = f"YT · {html.escape(it.get('yt_channel','—'))}"
         elif g == "CONCEPT_REBUILD_722":
-            rc = f"https://www.instagram.com/reel/{it['reel_code']}/" if it["reel_code"] else ""
-            link_tag = f" · <a href='{html.escape(rc)}' target='_blank'>Reel {html.escape(it['reel_code'])}</a>" if rc else ""
+            con = it.get("con_obj")
+            rids = it.get("ref_ids", [])
+            # Build clickable Instagram reel links + creator + rating
+            reel_links = []
+            analysis_blocks = []
+            best_rating = ""
+            for rid in rids:
+                r_obj = refs.get(rid, {})
+                d_obj = deep.get(rid, {})
+                c_obj = cards.get(rid, {})
+                url = d_obj.get("instagram_url") or r_obj.get("instagram_url") or ""
+                creator = r_obj.get("creator_username") or ""
+                rating = d_obj.get("demo_usefulness_1_to_5") or r_obj.get("score") or ""
+                if rating and not best_rating:
+                    best_rating = f"{rating}/5"
+                if url:
+                    reel_links.append(f"<a href='{html.escape(url)}' target='_blank'>{rid} (@{html.escape(creator or 'reel')})</a>")
+                else:
+                    reel_links.append(f"{rid}")
+                if d_obj or c_obj:
+                    derived = ref_to_cons.get(rid, [])
+                    derived_html = ", ".join(f"<code>{cid}</code>" for cid in derived[:12]) if derived else "—"
+                    analysis_blocks.append(
+                        f"<div style='margin-top:6px;padding:6px 8px;background:#101a2e;border-radius:4px'>"
+                        f"<b>Source Reel {rid}</b> · <b>Style:</b> {html.escape(d_obj.get('art_style_cluster',''))} / {html.escape(d_obj.get('animation_cluster',''))} · <b>Usefulness:</b> {html.escape(rating or '—')}/5<br>"
+                        f"<b>Concepts Derived From This Reel:</b> {derived_html}<br>"
+                        f"<b>Visible Action:</b> {html.escape((c_obj.get('visible_action') or r_obj.get('subject') or '')[:260])}<br>"
+                        f"<b>Camera / Angle / Move:</b> {html.escape(d_obj.get('shot_scale') or c_obj.get('shot_scale',''))} · {html.escape(d_obj.get('camera_angle') or c_obj.get('camera_angle',''))} · {html.escape(d_obj.get('camera_movement') or c_obj.get('camera_movement',''))}<br>"
+                        f"<b>Lighting & Palette:</b> {html.escape(d_obj.get('lighting') or c_obj.get('lighting',''))} | {html.escape(d_obj.get('palette') or c_obj.get('palette',''))}<br>"
+                        f"<b>VFX / Atmosphere:</b> {html.escape(d_obj.get('vfx_elements',''))} | {html.escape(d_obj.get('atmosphere') or c_obj.get('atmosphere',''))}<br>"
+                        f"<b>Blender Tasks:</b> {html.escape(d_obj.get('blender_tasks') or c_obj.get('blender_tasks',''))}<br>"
+                        f"<b>Unreal Tasks:</b> {html.escape(d_obj.get('unreal_tasks') or c_obj.get('unreal_tasks',''))}</div>"
+                    )
+            con_block = ""
+            if con:
+                con_block = (
+                    f"<div><b>Original Shot Concept:</b> {html.escape(con.get('concept_title',''))} (<code>{html.escape(con.get('episode',''))}</code> / <code>{html.escape(con.get('scene',''))}</code>)</div>"
+                    f"<div><b>Description:</b> {html.escape(con.get('original_shot_description',''))}</div>"
+                    f"<div><b>Story Purpose:</b> {html.escape(con.get('story_purpose',''))}</div>"
+                    f"<div><b>Camera Plan:</b> {html.escape(con.get('camera_plan',''))} · <b>Anim:</b> {html.escape(con.get('animation_requirements',''))}</div>"
+                    f"<div><b>Lighting / VFX:</b> {html.escape(con.get('lighting_plan',''))} · {html.escape(con.get('vfx_requirements',''))}</div>"
+                    f"<div><b>Required Assets:</b> {html.escape(con.get('required_assets',''))}</div>"
+                )
             detail = (
-                f"<div><b>Reel / Concept:</b> {aid}{link_tag} · <b>Rating:</b> {html.escape(it['reel_rating'] or '—')}</div>"
+                f"<div><b>Instagram Reel Link(s):</b> {' · '.join(reel_links) if reel_links else '—'}</div>"
                 f"<div><b>Trailer Mapping:</b> Act {act} ({html.escape(it['act_title'])}) · Orig Shot <code>{html.escape(it.get('orig_shot',''))}</code> · Weight: <code>{html.escape(it.get('weight',''))}</code></div>"
-                f"<div><b>Why Selected:</b> {html.escape(it.get('reason',''))}</div>"
-                + (f"<div><b>Reel Analysis:</b> {html.escape(it['reel_desc'])}</div>" if it["reel_desc"] else "")
-                + (f"<div><b>{html.escape(it['reel_prog'])}</b></div>" if it["reel_prog"] else "")
+                f"{con_block}"
+                + "".join(analysis_blocks)
             )
-            src_col = f"IG · {html.escape(it['reel_rating'] or it['status'])}"
+            src_col = f"IG · {best_rating or it['status']}"
         elif g == "NB3_ASSETS":
             detail = (
                 f"<div><b>Nano Banana 3 Isolated 3D Asset Prompt (1:1, 2K, TRELLIS.2)</b></div>"
@@ -246,16 +295,31 @@ q.oninput=filt;g.onchange=filt;a.onchange=filt;trs.forEach(r=>r.querySelector('.
 
     md += [
         "",
-        "## 3. All 722 Instagram Reel / Rebuild Concepts (`392 CON + 330 REF`)",
+        "## 3. All 722 Instagram Reel / Rebuild Concepts (`392 CON + 330 REF` — With Real Reel URLs & Concepts Used)",
         "",
-        "| # | ID | Act | Orig Shot | Status | Rating | Title / Note |",
-        "|---:|---|---:|---|---|---|---|",
+        "| # | ID | Act | Source Reel Link(s) | Rating | Derived Concepts / Title |",
+        "|---:|---|---:|---|---|---|",
     ]
     for it in all_items:
         if it["group"] == "CONCEPT_REBUILD_722":
-            note = (it["reel_desc"] or it["reason"] or "").replace("|", "/")[:110]
+            rids = it.get("ref_ids", [])
+            rlinks = []
+            rating_str = "—"
+            derived_str = ""
+            for rid in rids:
+                url = deep.get(rid, {}).get("instagram_url") or refs.get(rid, {}).get("instagram_url") or ""
+                rlinks.append(f"[{rid}]({url})" if url else f"`{rid}`")
+                if rating_str == "—":
+                    rt = deep.get(rid, {}).get("demo_usefulness_1_to_5") or refs.get(rid, {}).get("score") or ""
+                    if rt:
+                        rating_str = f"{rt}/5"
+                if it["item_id"].startswith("REF-"):
+                    dc = ref_to_cons.get(rid, [])
+                    if dc:
+                        derived_str = "Concepts: " + ", ".join(dc[:8]) + (" · " if it["title"] else "")
+            con_t = (it.get("con_obj") or {}).get("concept_title") or it["title"]
             md.append(
-                f"| `{it['master_num']}` | `{it['item_id']}` | **A{it['balanced_act']}** | `{it.get('orig_shot','')}` | `{it['status']}` | {it['reel_rating'] or '—'} | {it['title'].replace('|','/')} — {note} |"
+                f"| `{it['master_num']}` | `{it['item_id']}` | **A{it['balanced_act']}** | {', '.join(rlinks) or '—'} | {rating_str} | {derived_str}{con_t.replace('|','/')[:100]} |"
             )
 
     md += [

@@ -1,0 +1,1235 @@
+num,item_id,group,title,status,act,shot,note
+0001,YT002,YOUTUBE_150,coverage grid,"Needs fix, re-render",0,MT001,It provides a systematic grid of shot sizes and angles to find the perfect close-up framing.
+0002,YT003,YOUTUBE_150,layered glow montage,Done,5,MT167,It uses flat layered shapes and emissive accents to create readable cosmic abstractions.
+0003,YT004,YOUTUBE_150,yantra war machine,Done,7,MT241,"(pass 2, new shot TR101 mixes 5 studies) Combines war machine design with arrow ballistics and procedural collapse for a high-impact war beat."
+0004,YT005,YOUTUBE_150,streaming lod city,Done,1,MT029,"(pass 2, new shot TR102 mixes 5 studies) Uses LOD city streaming for the interior scale and dread lighting to introduce the legendary bow."
+0005,YT006,YOUTUBE_150,grey previs readability,Done,4,MT137,It ensures large-scale compositions remain readable by checking the balance of big shapes in flat grey.
+0006,YT007,YOUTUBE_150,mesh audit,Done,5,MT168,(pass 2) Audit hero meshes for the massive army lines to ensure clean geometry for the wide render.
+0007,YT008,YOUTUBE_150,lookdev light rig,Done,6,MT201,It applies a standardized three-point light rig to ensure hero characters look finished rather than like wax figures.
+0008,YT009,YOUTUBE_150,principles pass,Done,7,MT242,It adds professional animation polish like slow-in/out and overlapping action to character movements.
+0009,YT010,YOUTUBE_150,gp fx on twos,Done,7,MT243,It provides stylized Grease Pencil impact flashes and dust bursts for high-energy moments.
+0010,YT011,YOUTUBE_150,unlit painted set ref cube,Done,9,MT337,It creates a 2D-over-3D look using unlit emission shaders to mimic a hand-painted aesthetic.
+0011,YT012,YOUTUBE_150,nla layer fix,Done,0,MT002,(pass 2) Fix NLA layers to blend the base pose with the subtle hand trembling animation.
+0012,YT013,YOUTUBE_150,sculpt repair prep,Done,6,MT202,"(pass 2) Repair the high-poly sculpt of Draupadi's face to ensure fierce, clean features."
+0013,YT014,YOUTUBE_150,key pose onion sheet,Done,2,MT063,It allows for judging the strength of key storytelling poses before committing to full animation.
+0014,YT015,YOUTUBE_150,painterly set and post,"Needs fix, re-render",3,MT099,It applies a global painterly finish using brush-stroke textures and compositor filters.
+0015,YT016,YOUTUBE_150,palette atlas,Done,4,MT138,(pass 2) Use a palette atlas for the crystal floors to keep the material count low.
+0016,YT017,YOUTUBE_150,depth layer passes,"Needs fix, re-render",5,MT169,It allows for animatable depth of field and proper stacking of Grease Pencil effects with 3D layers.
+0017,YT018,YOUTUBE_150,rig audit,Done,6,MT203,(pass 2) Ensure rigs for the thousands of background soldiers are normalized and optimized.
+0018,YT019,YOUTUBE_150,box mannequins,Done,1,MT030,(pass 2) Use box mannequins for crowd layout on the Hastinapur terraces.
+0019,YT020,YOUTUBE_150,arc spacing check,Done,8,MT289,It ensures smooth motion paths and spacing for weapons and character heads during fast action.
+0020,YT021,YOUTUBE_150,phone ref and tracker,Done,9,MT338,(pass 2) Track the three-strike progress of the throne shot to ensure the lighting is perfect.
+0021,YT022,YOUTUBE_150,scene budget audit,Done,0,MT003,(pass 2) Manage the render budget for the extreme wide Kurukshetra shot to prevent GPU crashes.
+0022,YT023,YOUTUBE_150,insert cam rig gobo,Done,1,MT031,It provides a macro camera rig and wave-texture light gobo for extreme close-up insert shots.
+0023,YT024,YOUTUBE_150,shot detail map,Done,6,MT204,(pass 2) Map detail levels so only the foreground chariot receives high-resolution textures.
+0024,YT025,YOUTUBE_150,daily habit log,Done,3,MT100,(pass 2) Track daily progress on this complex environment to ensure the cold open is finished.
+0025,YT026,YOUTUBE_150,colour models by beat,Done,8,MT290,"It establishes consistent character color palettes for different lighting conditions like dawn, sunset, and night across the entire trailer."
+0026,YT027,YOUTUBE_150,card forest and separation,"Needs fix, re-render",4,MT139,It uses image-card trees for distant backgrounds and ensures subjects are brighter than their backgrounds for visual separation in wide shots.
+0027,YT028,YOUTUBE_150,blockout to backlit reveal,Done,5,MT170,It uses symmetrical staging with strong backlighting and gold emissive glows to create heroic and divine reveals.
+0028,YT029,YOUTUBE_150,fire flicker and halation,Done,5,MT171,"It adds procedural light flicker and halation effects to shots featuring fire, lamps, or glowing divine elements."
+0029,YT030,YOUTUBE_150,insert shadow reflection passes,Done,3,MT101,It allows for better integration of supernatural elements by rendering them with dedicated shadow and reflection passes.
+0030,YT031,YOUTUBE_150,semantic labels and splat backdrop,Done,1,MT032,(pass 2) Label city zones for agent-assisted set dressing of the gopurams and banners.
+0031,YT032,YOUTUBE_150,free virtual camera,Done,0,MT004,It uses phone gyroscope data to add realistic handheld camera shake and movement to high-action impact frames.
+0032,YT033,YOUTUBE_150,petal manifestation,Done,5,MT172,It uses geometry nodes to manifest divine figures or objects from a cloud of particles or petals.
+0033,YT034,YOUTUBE_150,backups and mood curve,"Needs fix, re-render",1,MT033,It defines the emotional progression of the trailer through a shifting color script from dawn gold to cold aftermath.
+0034,YT035,YOUTUBE_150,eyelines and sim preroll,"Needs fix, re-render",7,MT244,It ensures character eyelines are precisely targeted and that physics simulations like fire or cloth are settled before the shot begins.
+0035,YT036,YOUTUBE_150,deep focus living layers,"Needs fix, re-render",4,MT140,It creates a sense of scale and realism by using deep focus and adding subtle movement to different depth layers of wide shots.
+0036,YT037,YOUTUBE_150,prop weight and grip layers,Done,5,MT173,"It adds realistic weight to weapon handling and ensures precise hand grips for bows, maces, and divine objects."
+0037,YT038,YOUTUBE_150,comp relight passes,Done,1,MT034,It uses compositing passes to design specific lighting effects like gold rims and soft-key ramps without heavy 3D re-rendering.
+0038,YT039,YOUTUBE_150,map overlay set layout,"Needs fix, re-render",4,MT141,(pass 2) Scale the city layout based on a top-down map of the Ganga riverbank.
+0039,YT040,YOUTUBE_150,arcane mask lighting,Done,3,MT102,"It applies a stylized lighting process using masks to separate shadow, base, and rim light for a consistent visual look."
+0040,YT041,YOUTUBE_150,screen direction check,Done,9,MT339,It ensures visual continuity by checking and maintaining consistent screen direction for characters facing off or moving.
+0041,YT042,YOUTUBE_150,hero head to metahuman,Done,6,MT205,It converts hero sculpts into rigged MetaHuman faces for high-fidelity facial performance in Arjuna's close-ups.
+0042,YT043,YOUTUBE_150,secondary wiggle bake,Done,1,MT035,It adds secondary physics-based wiggle to clothing and banners to convey weight and movement.
+0043,YT044,YOUTUBE_150,uneven timing chart,Done,2,MT064,It applies Ghibli-style uneven timing with long holds and fast glides to the character animation.
+0044,YT045,YOUTUBE_150,scale atmosphere layers,Done,5,MT174,It uses drifting volume layers between the camera and subjects to establish a sense of colossal scale.
+0045,YT046,YOUTUBE_150,aov photo stack,"Needs fix, re-render",4,MT142,"It establishes a professional AOV-based compositing stack including bloom, halation, and grain."
+0046,YT047,YOUTUBE_150,negative prompt split,Done,5,MT175,(pass 2) Use negative prompts to refine the silk textures of Gandhari's blindfold.
+0047,YT048,YOUTUBE_150,camera move library,Done,6,MT206,It applies a standardized library of cinematic camera moves like slow pushes and orbits to the layout.
+0048,YT049,YOUTUBE_150,plate match haze,Done,7,MT245,It uses depth-pass-driven haze and softening to integrate CG elements into atmospheric backgrounds.
+0049,YT050,YOUTUBE_150,raster vs trace bench,"Needs fix, re-render",4,MT143,(pass 2) Benchmark ray-tracing for the clear water pools to avoid temporal boiling.
+0050,YT051,YOUTUBE_150,tiny net light mask,Done,7,MT246,"(pass 2, new shot TR101 mixes 5 studies) Combines war machine design with arrow ballistics and procedural collapse for a high-impact war beat."
+0051,YT052,YOUTUBE_150,alpha fringe check,Done,7,MT247,It checks for edge artifacts in transparent impact frames and 2D FX overlays.
+0052,YT053,YOUTUBE_150,bounce roughness ladder,Done,6,MT207,It optimizes secondary light bounces and material roughness for gold and brass surfaces.
+0053,YT054,YOUTUBE_150,many lights sampling,Done,2,MT065,"It improves the sampling efficiency of many small light sources like torches, lamps, and embers."
+0054,YT055,YOUTUBE_150,lookdev test chamber,Done,3,MT103,It provides a standardized lookdev environment and rack-focus techniques for prop-heavy shots.
+0055,YT056,YOUTUBE_150,lambert gold blue shader,"Needs fix, re-render",3,MT104,It implements a stylized painted Lambert shader with a gold key and blue ambient shadows.
+0056,YT057,YOUTUBE_150,arrow ballistics,Done,7,MT248,"(pass 2, new shot TR101 mixes 5 studies) Combines war machine design with arrow ballistics and procedural collapse for a high-impact war beat."
+0057,YT058,YOUTUBE_150,face flipbook rig,"Needs fix, re-render",6,MT208,It uses a 2D flipbook texture rig for expressive hand-drawn mouth shapes on 3D character heads.
+0058,YT059,YOUTUBE_150,lens ladder,Done,7,MT249,It uses specific focal lengths and tilt-shift effects to change the emotional meaning or perceived scale of a scene.
+0059,YT060,YOUTUBE_150,sc01 transition plan,"Needs fix, re-render",8,MT291,It manages the timing and style of scene transitions including match dissolves and smash cuts.
+0060,YT061,YOUTUBE_150,chariot path and projection,Re-rendering (bug fixed),6,MT209,It uses camera-projected mattes for backdrops and spline-driven paths for chariot movement.
+0061,YT062,YOUTUBE_150,sculpt paint reference sheet,Done,7,MT250,(pass 2) Create paint references for the fire lighting hitting her dark skin.
+0062,YT063,YOUTUBE_150,agent asset loop,Done,1,MT036,(pass 2) Use an agent loop to generate throne room props like the royal lamps.
+0063,YT064,YOUTUBE_150,first 15s hook audit,Done,0,MT005,It provides a pacing and engagement audit for the opening sequence to ensure the viewer's interest is captured within the first fifteen seconds.
+0064,YT065,YOUTUBE_150,expression far read check,Done,3,MT105,It ensures character facial expressions remain readable and impactful even when viewed as small thumbnails or from a distance.
+0065,YT066,YOUTUBE_150,scene weight budget,Done,1,MT037,"(pass 2, new shot TR102 mixes 5 studies) Uses LOD city streaming for the interior scale and dread lighting to introduce the legendary bow."
+0066,YT067,YOUTUBE_150,cine light recipes,Done,5,MT176,It applies professional cinematography lighting recipes like book lights and practical-motivated sources to character-driven close-ups.
+0067,YT068,YOUTUBE_150,hut kit blockout,"Needs fix, re-render",1,MT038,(pass 2) Block out background huts for the lower city terraces using the modular kit.
+0068,YT069,YOUTUBE_150,wiggle followthrough,Done,5,MT177,"It adds secondary motion to hair, cloth, and divine elements like peacock feathers or many arms using efficient bone wiggles."
+0069,YT070,YOUTUBE_150,gp fx on twos,Done,7,MT251,It provides a framework for hand-drawn 2D impact flashes and dust effects using Grease Pencil on ones and twos.
+0070,YT071,YOUTUBE_150,deform stretch map,Done,9,MT340,(pass 2) Map skin stretch around the fingers as they lose their grip on Gandiva.
+0071,YT072,YOUTUBE_150,fx frame budget,Done,7,MT252,"(pass 2, new shot TR101 mixes 5 studies) Combines war machine design with arrow ballistics and procedural collapse for a high-impact war beat."
+0072,YT073,YOUTUBE_150,prop sheet review loop,Done,1,MT039,(pass 2) Review prop sheets for the royal furniture in the background of the throne.
+0073,YT074,YOUTUBE_150,vishvarupa reveal,Done,5,MT178,"It defines the specific staging of the divine reveal using a central halo, foreground silhouettes, and a light swell."
+0074,YT075,YOUTUBE_150,painted dot shader,Done,0,MT006,It establishes the global painted 3D look with specific light terms and rim controls while avoiding flat cel-shading.
+0075,YT076,YOUTUBE_150,tunnel dread lamps,Done,1,MT040,"(pass 2, new shot TR102 mixes 5 studies) Uses LOD city streaming for the interior scale and dread lighting to introduce the legendary bow."
+0076,YT077,YOUTUBE_150,dailies loop,Done,5,MT179,(pass 2) Review daily animation iterations for the performance of Arjuna's hands.
+0077,YT078,YOUTUBE_150,per hero light rig,Done,6,MT210,"It uses light linking to provide flattering, customized lighting for individual heroes in two-shots and close-ups."
+0078,YT079,YOUTUBE_150,master style prompt pack,"Needs fix, re-render",0,MT007,It applies a consistent painted aesthetic to wide establishing shots and environmental plates using AI-driven style prompts.
+0079,YT080,YOUTUBE_150,ref pose kit,Done,8,MT292,It facilitates the hand-polishing of hero poses and keyframe animation using reference video and pose libraries.
+0080,YT081,YOUTUBE_150,beat grade value check,Done,4,MT144,It provides a global color grading and depth-fog pass to ensure visual consistency across all trailer beats.
+0081,YT082,YOUTUBE_150,lac house collapse,"Needs fix, re-render",7,MT253,"(pass 2, new shot TR101 mixes 5 studies) Combines war machine design with arrow ballistics and procedural collapse for a high-impact war beat."
+0082,YT083,YOUTUBE_150,gradient volume fog,Done,4,MT145,It adds depth mist and scattered vegetation to the wide landscape shots of Kurukshetra and Hastinapur.
+0083,YT084,YOUTUBE_150,chain moves one take,Done,2,MT066,It smooths the transition between separate mocap actions for continuous combat movement.
+0084,YT085,YOUTUBE_150,dynamic paint ground,Re-rendering (bug fixed),8,MT293,It creates the physical interaction of the chariot wheel sinking into the earth.
+0085,YT086,YOUTUBE_150,chariot speed cheat rig,Re-rendering (bug fixed),6,MT211,It uses a path-based rig and motion blur to sell the high-speed intensity of the chariot charge.
+0086,YT087,YOUTUBE_150,cell bomb ground,"Needs fix, re-render",5,MT180,It prevents visible tiling patterns on the vast Kurukshetra plains.
+0087,YT088,YOUTUBE_150,sky plate comp,Done,6,MT212,It composites 3D renders over photographic sky plates for a cinematic finish.
+0088,YT089,YOUTUBE_150,weathering masks,Done,1,MT041,(pass 2) Apply weathering masks to the stone pillars to break up the tiling.
+0089,YT090,YOUTUBE_150,crowd cards,Done,8,MT294,It populates the massive armies of Kurukshetra using efficient 2D soldier cards in the background.
+0090,YT091,YOUTUBE_150,muscle jiggle,"Needs fix, re-render",9,MT341,It adds realistic settle and wobble to the muscles of the heroes during high-tension poses.
+0091,YT092,YOUTUBE_150,camera only dressing,Done,0,MT008,It optimizes render performance by only loading assets visible within the camera frustum.
+0092,YT093,YOUTUBE_150,flat fire arc,Done,7,MT254,It generates stylized 2D flame tongues and arcs for the sacred fire and magical arrows.
+0093,YT094,YOUTUBE_150,proxy breath skinbrush,Done,2,MT067,It adds subtle breathing movement and skin detail to character close-ups.
+0094,YT095,YOUTUBE_150,light isolation eevee,"Needs fix, re-render",0,MT009,It establishes a lighting workflow using off-screen blockers and isolated light passes for EEVEE.
+0095,YT096,YOUTUBE_150,parts to rig,Done,3,MT106,(pass 2) Derive texture maps from the color attribute data for the Maya Sabha props.
+0096,YT097,YOUTUBE_150,camera projected paintover,Done,5,MT181,It creates the painted world aesthetic by projecting hand-painted textures onto 3D geometry.
+0097,YT098,YOUTUBE_150,ascii plan blockout,Done,3,MT107,It rapidly blocks out the architectural layouts of the royal sabhas and halls.
+0098,YT099,YOUTUBE_150,reusable light systems,Done,7,MT255,It applies consistent color schemes and gobo-textured lighting across all trailer environments.
+0099,YT100,YOUTUBE_150,weight audit ik pin,Done,0,MT010,It ensures precise hand placement and interaction with props like the conch and bow.
+0100,YT101,YOUTUBE_150,squash control arrival,Done,7,MT256,(pass 2) Use squash and stretch for her rising motion out of the yajna fire.
+0101,YT102,YOUTUBE_150,rig three layer audit,Done,0,MT011,(pass 2) Audit the three-layer rig to ensure the skeleton and skin deform correctly during the drop.
+0102,YT103,YOUTUBE_150,stepped per cut and linked lights,"Needs fix, re-render",1,MT042,Applies a stylized stepped animation on twos and linked character lighting to maintain a consistent visual language across the trailer.
+0103,YT104,YOUTUBE_150,keys holds interp,Done,2,MT068,"Uses linear interpolation and hold keys to ensure smooth, consistent camera pushes and intentional character pauses."
+0104,YT105,YOUTUBE_150,pinned cloth layers,Done,3,MT108,Manages secondary motion for flowing silk and environmental haze as separate render layers for better compositing control.
+0105,YT106,YOUTUBE_150,plan to set agent loop,Done,1,MT043,(pass 2) Use an agent loop to build the palace architecture from a dimensioned plan.
+0106,YT107,YOUTUBE_150,growing asymmetry bands,Done,5,MT182,(pass 2) Add asymmetric detail to her expression as she rises from the flames.
+0107,YT108,YOUTUBE_150,parts first creature rig loop,Done,6,MT213,Provides the underlying trot cycle and rigging logic for the chariot horses in the large-scale battle sequences.
+0108,YT109,YOUTUBE_150,scale cues kit,Done,5,MT183,Adds scale cues like atmospheric haze and bird flocks to emphasize the colossal size of the Kurukshetra battlefield and divine forms.
+0109,YT110,YOUTUBE_150,matte phone reference ghost,Done,8,MT295,(pass 2) Use phone reference for Gandhari's blindfold gesture to capture realistic timing.
+0110,YT111,YOUTUBE_150,pass outputs and photography template,Done,0,MT012,Establishes a unified compositing and color grading pipeline for all shots to ensure a consistent photographic finish.
+0111,YT112,YOUTUBE_150,honest render label,Done,2,MT069,(pass 2) Label the render passes for the complex reflections in the crystal hall.
+0112,YT113,YOUTUBE_150,silhouette value keys and camera budget,Done,7,MT257,Uses flat-value silhouettes to ensure clear composition and readability in high-contrast or wide battlefield shots.
+0113,YT114,YOUTUBE_150,gandiva object biography,"Needs fix, re-render",1,MT044,"(pass 2, new shot TR102 mixes 5 studies) Uses LOD city streaming for the interior scale and dread lighting to introduce the legendary bow."
+0114,YT115,YOUTUBE_150,indra varuna light registers,Done,5,MT184,Applies the Indra storm register for lightning effects and the Varuna still register for divine light columns.
+0115,YT116,YOUTUBE_150,camera only previs,Done,4,MT146,Uses camera-only previs to lock down complex crane and tracking paths before final character animation.
+0116,YT117,YOUTUBE_150,daily drill gp,Done,7,MT258,"Informs the hand-drawn FX for the Sri Yantra, fire bursts, and stylized impact frames."
+0117,YT118,YOUTUBE_150,clay base library,Done,6,MT214,Provides a clay-render base for timing and paintover references for complex mechanical actions like bow draws.
+0118,YT119,YOUTUBE_150,height lineup anchor stills,Done,3,MT109,Ensures consistent character scaling and spatial relationships in shots featuring multiple heroes or the royal court.
+0119,YT120,YOUTUBE_150,camera brief to blender,Done,5,MT185,"Automates the generation of precise, slow-push camera scripts for emotional close-ups and divine reveals."
+0120,YT121,YOUTUBE_150,shot folders and logs,"Needs fix, re-render",1,MT045,"(pass 2, new shot TR102 mixes 5 studies) Uses LOD city streaming for the interior scale and dread lighting to introduce the legendary bow."
+0121,YT122,YOUTUBE_150,naga sculpt parts and paintover passes,Done,0,MT013,(pass 2) Sculpt her ornate silk and jewelry as separate high-detail parts.
+0122,YT123,YOUTUBE_150,rig picker,Done,1,MT046,Uses a click-to-select rig picker to polish the complex hand and finger poses required for archery shots.
+0123,YT124,YOUTUBE_150,unimate inbetween,Done,2,MT070,Generates smooth in-between motion for the specific mechanical action of drawing a bowstring.
+0124,YT125,YOUTUBE_150,painted layers parallax,Done,3,MT110,Creates 3D parallax depth by splitting painted environment layers for slow camera pushes and pans.
+0125,YT126,YOUTUBE_150,hero wardrobe,Done,5,MT186,Manages rigid gold ornaments and body masking for characters wearing complex divine armour.
+0126,YT127,YOUTUBE_150,battle atmosphere,"Needs fix, re-render",7,MT259,Adds cyclic marching motion and procedural camera noise to enhance the scale of the battlefield.
+0127,YT128,YOUTUBE_150,crowd motion variety,Done,6,MT215,Breaks up robotic movement in large armies by applying staggered motion loops with random offsets.
+0128,YT129,YOUTUBE_150,wrap to base head,Done,7,MT260,Ensures consistent facial topology for high-detail close-ups to support complex emotional expressions.
+0129,YT130,YOUTUBE_150,ganga river water,Done,4,MT147,"Directly stages the calm, painted water of the Ganga using a procedural Ocean-modifier kit."
+0130,YT131,YOUTUBE_150,crew long run,Done,9,MT342,(pass 2) Use a crew protocol to manage the animation rounds for this critical performance beat.
+0131,YT132,YOUTUBE_150,previz beats,"Needs fix, re-render",0,MT014,Defines precise camera beats and speed ramps for high-impact action and dramatic slow-motion sequences.
+0132,YT133,YOUTUBE_150,harappan grid town,Done,1,MT047,(pass 2) Implements a Harappan grid town layout for the city's architectural foundation.
+0133,YT134,YOUTUBE_150,scale giants lineup,"Needs fix, re-render",5,MT187,(pass 2) Uses a scale giants lineup to establish Ghatotkacha's massive size relative to the torches.
+0134,YT135,YOUTUBE_150,hybrid 3d set 2d figure,Done,5,MT188,Combines 3D environment depth with hand-drawn character layers and divine visual effects.
+0135,YT136,YOUTUBE_150,vo first agent cut,Done,4,MT148,Automates the initial edit by timing shot durations and padding to the voiceover track.
+0136,YT137,YOUTUBE_150,agent light loop,Done,5,MT189,"(pass 2, new shot TR104 mixes 5 studies) Uses aerial banking and agent light loops to reveal Indra on Airavata amidst a cosmic manifestation."
+0137,YT138,YOUTUBE_150,vista reveal fortress,"Needs fix, re-render",1,MT048,(pass 2) Uses a vista reveal fortress technique to introduce the monumental scale of Hastinapur.
+0138,YT139,YOUTUBE_150,painted hull twos,Done,7,MT261,Applies inverted-hull outlines and stepped animation on twos to achieve a hand-crafted 2D aesthetic.
+0139,YT140,YOUTUBE_150,image to blockout,Done,8,MT296,(pass 2) Converts 2D concept images to 3D blockouts for rapid environment staging.
+0140,YT141,YOUTUBE_150,gp sketch over set,Done,9,MT343,Uses Grease Pencil to sketch compositions and lighting directly over 3D set blockouts for key frames.
+0141,YT142,YOUTUBE_150,colossal reveal backview,"Needs fix, re-render",5,MT190,It defines the staging of a tiny hero silhouette against a massive divine light source.
+0142,YT143,YOUTUBE_150,html title subtitle cards,"Needs fix, re-render",1,MT049,It provides the technical framework for rendering the gold-on-black title and end cards.
+0143,YT144,YOUTUBE_150,blend file xray,Done,5,MT191,"(pass 2, new shot TR104 mixes 5 studies) Uses aerial banking and agent light loops to reveal Indra on Airavata amidst a cosmic manifestation."
+0144,YT145,YOUTUBE_150,multiview turnaround inputs,Done,3,MT111,(pass 2) Uses multiview turnaround inputs to ensure Krishna's blue-skinned model is consistent across all angles.
+0145,YT146,YOUTUBE_150,layered projection backdrop,Done,4,MT149,It creates depth and parallax for the wide environment shots using layered projection planes.
+0146,YT147,YOUTUBE_150,turnaround sheet split,Done,5,MT192,(pass 2) Applies turnaround sheet splits to define the character design for the teaser hero.
+0147,YT148,YOUTUBE_150,correctives and face controls,Done,6,MT216,It enables the subtle facial expressions and eye movements required for the emotional close-ups.
+0148,YT149,YOUTUBE_150,high low bake and eyes,Done,6,MT217,It provides the high-fidelity eye geometry and baked surface detail needed for extreme close-ups.
+0149,YT150,YOUTUBE_150,cast scale audit,Done,8,MT297,(pass 2) Performs a cast scale audit to ensure Krishna's height is accurately measured before rigging.
+0150,YT151,YOUTUBE_150,painted ring halo fx,Done,5,MT193,"It creates the stylized, hand-painted light halos and spiritual glows for divine appearances."
+0151,CON-0001,CONCEPT_REBUILD_722,CON-0001,SCORED_FAIL,3,MT132,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_FAIL)
+0152,CON-0002,CONCEPT_REBUILD_722,CON-0002,SCORED_PASS,4,MT161,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0153,CON-0003,CONCEPT_REBUILD_722,CON-0003,SCORED_PASS,5,MT174,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0154,CON-0004,CONCEPT_REBUILD_722,CON-0004,SCORED_FAIL,6,MT207,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_FAIL)
+0155,CON-0005,CONCEPT_REBUILD_722,CON-0005,SCORED_PASS,7,MT258,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0156,CON-0006,CONCEPT_REBUILD_722,CON-0006,SCORED_PASS,8,MT303,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0157,CON-0007,CONCEPT_REBUILD_722,CON-0007,SCORED_FAIL,9,MT356,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_FAIL)
+0158,CON-0008,CONCEPT_REBUILD_722,CON-0008,SCORED_PASS,0,MT004,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0159,CON-0009,CONCEPT_REBUILD_722,CON-0009,SCORED_PASS,1,MT047,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0160,CON-0010,CONCEPT_REBUILD_722,CON-0010,SCORED_PASS,2,MT086,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0161,CON-0011,CONCEPT_REBUILD_722,CON-0011,SCORED_FAIL,3,MT133,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_FAIL)
+0162,CON-0012,CONCEPT_REBUILD_722,CON-0012,SCORED_PASS,4,MT162,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0163,CON-0013,CONCEPT_REBUILD_722,CON-0013,SCORED_PASS,5,MT175,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0164,CON-0014,CONCEPT_REBUILD_722,CON-0014,SCORED_PASS,6,MT208,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0165,CON-0015,CONCEPT_REBUILD_722,CON-0015,SCORED_FAIL,7,MT259,Concept rebuild mapped to The War Unleashed (SCORED_FAIL)
+0166,CON-0016,CONCEPT_REBUILD_722,CON-0016,SCORED_PASS,8,MT304,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0167,CON-0017,CONCEPT_REBUILD_722,CON-0017,SCORED_PASS,9,MT357,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0168,CON-0018,CONCEPT_REBUILD_722,CON-0018,SCORED_PASS,0,MT005,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0169,CON-0019,CONCEPT_REBUILD_722,CON-0019,SCORED_PASS,1,MT048,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0170,CON-0020,CONCEPT_REBUILD_722,CON-0020,SCORED_PASS,2,MT087,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0171,CON-0021,CONCEPT_REBUILD_722,CON-0021,SCORED_PASS,3,MT134,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0172,CON-0022,CONCEPT_REBUILD_722,CON-0022,SCORED_PASS,4,MT163,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0173,CON-0023,CONCEPT_REBUILD_722,CON-0023,SCORED_PASS,5,MT176,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0174,CON-0024,CONCEPT_REBUILD_722,CON-0024,SCORED_PASS,6,MT209,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0175,CON-0025,CONCEPT_REBUILD_722,CON-0025,SCORED_PASS,7,MT260,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0176,CON-0026,CONCEPT_REBUILD_722,CON-0026,SCORED_PASS,8,MT305,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0177,CON-0027,CONCEPT_REBUILD_722,CON-0027,SCORED_PASS,9,MT358,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0178,CON-0028,CONCEPT_REBUILD_722,CON-0028,SCORED_PASS,0,MT006,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0179,CON-0029,CONCEPT_REBUILD_722,CON-0029,SCORED_PASS,1,MT049,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0180,CON-0030,CONCEPT_REBUILD_722,CON-0030,SCORED_PASS,2,MT088,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0181,CON-0031,CONCEPT_REBUILD_722,CON-0031,SCORED_PASS,3,MT135,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0182,CON-0032,CONCEPT_REBUILD_722,CON-0032,SCORED_PASS,4,MT164,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0183,CON-0033,CONCEPT_REBUILD_722,CON-0033,SCORED_PASS,5,MT177,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0184,CON-0034,CONCEPT_REBUILD_722,CON-0034,SCORED_PASS,6,MT210,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0185,CON-0035,CONCEPT_REBUILD_722,CON-0035,SCORED_PASS,7,MT261,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0186,CON-0036,CONCEPT_REBUILD_722,CON-0036,SCORED_PASS,8,MT306,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0187,CON-0037,CONCEPT_REBUILD_722,CON-0037,SCORED_PASS,9,MT359,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0188,CON-0038,CONCEPT_REBUILD_722,CON-0038,SCORED_PASS,0,MT007,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0189,CON-0039,CONCEPT_REBUILD_722,CON-0039,SCORED_PASS,1,MT050,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0190,CON-0040,CONCEPT_REBUILD_722,CON-0040,SCORED_PASS,2,MT089,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0191,CON-0041,CONCEPT_REBUILD_722,CON-0041,SCORED_PASS,3,MT136,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0192,CON-0042,CONCEPT_REBUILD_722,CON-0042,SCORED_PASS,4,MT165,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0193,CON-0043,CONCEPT_REBUILD_722,CON-0043,SCORED_PASS,5,MT178,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0194,CON-0044,CONCEPT_REBUILD_722,CON-0044,SCORED_PASS,6,MT211,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0195,CON-0045,CONCEPT_REBUILD_722,CON-0045,SCORED_PASS,7,MT262,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0196,CON-0046,CONCEPT_REBUILD_722,CON-0046,SCORED_PASS,8,MT307,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0197,CON-0047,CONCEPT_REBUILD_722,CON-0047,SCORED_PASS,9,MT360,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0198,CON-0048,CONCEPT_REBUILD_722,CON-0048,SCORED_PASS,0,MT008,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0199,CON-0049,CONCEPT_REBUILD_722,CON-0049,SPEC_READY_UNRENDERED,1,MT051,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0200,CON-0050,CONCEPT_REBUILD_722,CON-0050,SPEC_READY_UNRENDERED,2,MT090,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0201,CON-0051,CONCEPT_REBUILD_722,CON-0051,SPEC_READY_UNRENDERED,3,MT099,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0202,CON-0052,CONCEPT_REBUILD_722,CON-0052,SPEC_READY_UNRENDERED,4,MT166,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0203,CON-0053,CONCEPT_REBUILD_722,CON-0053,SPEC_READY_UNRENDERED,5,MT179,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0204,CON-0054,CONCEPT_REBUILD_722,CON-0054,SPEC_READY_UNRENDERED,6,MT212,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0205,CON-0055,CONCEPT_REBUILD_722,CON-0055,SPEC_READY_UNRENDERED,7,MT263,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0206,CON-0056,CONCEPT_REBUILD_722,CON-0056,SPEC_READY_UNRENDERED,8,MT308,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0207,CON-0057,CONCEPT_REBUILD_722,CON-0057,SPEC_READY_UNRENDERED,9,MT337,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0208,CON-0058,CONCEPT_REBUILD_722,CON-0058,SPEC_READY_UNRENDERED,0,MT009,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0209,CON-0059,CONCEPT_REBUILD_722,CON-0059,SPEC_READY_UNRENDERED,1,MT052,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0210,CON-0060,CONCEPT_REBUILD_722,CON-0060,SPEC_READY_UNRENDERED,2,MT091,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0211,CON-0061,CONCEPT_REBUILD_722,CON-0061,SPEC_READY_UNRENDERED,3,MT100,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0212,CON-0062,CONCEPT_REBUILD_722,CON-0062,SPEC_READY_UNRENDERED,4,MT137,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0213,CON-0063,CONCEPT_REBUILD_722,CON-0063,SPEC_READY_UNRENDERED,5,MT180,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0214,CON-0064,CONCEPT_REBUILD_722,CON-0064,SPEC_READY_UNRENDERED,6,MT213,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0215,CON-0065,CONCEPT_REBUILD_722,CON-0065,SPEC_READY_UNRENDERED,7,MT264,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0216,CON-0066,CONCEPT_REBUILD_722,CON-0066,SPEC_READY_UNRENDERED,8,MT309,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0217,CON-0067,CONCEPT_REBUILD_722,CON-0067,SPEC_READY_UNRENDERED,9,MT338,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0218,CON-0068,CONCEPT_REBUILD_722,CON-0068,SPEC_READY_UNRENDERED,0,MT010,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0219,CON-0069,CONCEPT_REBUILD_722,CON-0069,SPEC_READY_UNRENDERED,1,MT053,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0220,CON-0070,CONCEPT_REBUILD_722,CON-0070,SPEC_READY_UNRENDERED,2,MT092,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0221,CON-0071,CONCEPT_REBUILD_722,CON-0071,SPEC_READY_UNRENDERED,3,MT101,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0222,CON-0072,CONCEPT_REBUILD_722,CON-0072,SPEC_READY_UNRENDERED,4,MT138,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0223,CON-0073,CONCEPT_REBUILD_722,CON-0073,SPEC_READY_UNRENDERED,5,MT181,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0224,CON-0074,CONCEPT_REBUILD_722,CON-0074,SPEC_READY_UNRENDERED,6,MT214,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0225,CON-0075,CONCEPT_REBUILD_722,CON-0075,SPEC_READY_UNRENDERED,7,MT265,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0226,CON-0076,CONCEPT_REBUILD_722,CON-0076,SPEC_READY_UNRENDERED,8,MT310,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0227,CON-0077,CONCEPT_REBUILD_722,CON-0077,SPEC_READY_UNRENDERED,9,MT339,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0228,CON-0078,CONCEPT_REBUILD_722,CON-0078,SPEC_READY_UNRENDERED,0,MT011,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0229,CON-0079,CONCEPT_REBUILD_722,CON-0079,SPEC_READY_UNRENDERED,1,MT054,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0230,CON-0080,CONCEPT_REBUILD_722,CON-0080,SCORED_PASS,2,MT093,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0231,CON-0081,CONCEPT_REBUILD_722,CON-0081,SCORED_PASS,3,MT102,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0232,CON-0082,CONCEPT_REBUILD_722,CON-0082,SCORED_PASS,4,MT139,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0233,CON-0083,CONCEPT_REBUILD_722,CON-0083,SCORED_PASS,5,MT182,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0234,CON-0084,CONCEPT_REBUILD_722,CON-0084,SCORED_PASS,6,MT215,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0235,CON-0085,CONCEPT_REBUILD_722,CON-0085,SCORED_FAIL,7,MT266,Concept rebuild mapped to The War Unleashed (SCORED_FAIL)
+0236,CON-0086,CONCEPT_REBUILD_722,CON-0086,SCORED_PASS,8,MT311,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0237,CON-0087,CONCEPT_REBUILD_722,CON-0087,SCORED_FAIL,9,MT340,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_FAIL)
+0238,CON-0088,CONCEPT_REBUILD_722,CON-0088,SCORED_PASS,0,MT012,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0239,CON-0089,CONCEPT_REBUILD_722,CON-0089,SCORED_FAIL,1,MT055,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_FAIL)
+0240,CON-0090,CONCEPT_REBUILD_722,CON-0090,SCORED_PASS,2,MT094,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0241,CON-0091,CONCEPT_REBUILD_722,CON-0091,SCORED_PASS,3,MT103,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0242,CON-0092,CONCEPT_REBUILD_722,CON-0092,SCORED_PASS,4,MT140,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0243,CON-0093,CONCEPT_REBUILD_722,CON-0093,SCORED_PASS,5,MT183,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0244,CON-0094,CONCEPT_REBUILD_722,CON-0094,SCORED_PASS,6,MT216,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0245,CON-0095,CONCEPT_REBUILD_722,CON-0095,SCORED_FAIL,7,MT267,Concept rebuild mapped to The War Unleashed (SCORED_FAIL)
+0246,CON-0096,CONCEPT_REBUILD_722,CON-0096,SCORED_PASS,8,MT312,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0247,CON-0097,CONCEPT_REBUILD_722,CON-0097,SCORED_PASS,9,MT341,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0248,CON-0098,CONCEPT_REBUILD_722,CON-0098,SCORED_PASS,0,MT013,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0249,CON-0099,CONCEPT_REBUILD_722,CON-0099,SCORED_PASS,1,MT056,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0250,CON-0100,CONCEPT_REBUILD_722,CON-0100,SCORED_FAIL,2,MT095,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_FAIL)
+0251,CON-0101,CONCEPT_REBUILD_722,CON-0101,SCORED_PASS,3,MT104,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0252,CON-0102,CONCEPT_REBUILD_722,CON-0102,SCORED_PASS,4,MT141,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0253,CON-0103,CONCEPT_REBUILD_722,CON-0103,SCORED_PASS,5,MT184,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0254,CON-0104,CONCEPT_REBUILD_722,CON-0104,SCORED_PASS,6,MT217,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0255,CON-0105,CONCEPT_REBUILD_722,CON-0105,SCORED_PASS,7,MT268,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0256,CON-0106,CONCEPT_REBUILD_722,CON-0106,SCORED_PASS,8,MT313,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0257,CON-0107,CONCEPT_REBUILD_722,CON-0107,SCORED_PASS,9,MT342,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0258,CON-0108,CONCEPT_REBUILD_722,CON-0108,SCORED_PASS,0,MT014,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0259,CON-0109,CONCEPT_REBUILD_722,CON-0109,SCORED_PASS,1,MT057,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0260,CON-0110,CONCEPT_REBUILD_722,CON-0110,SCORED_PASS,2,MT096,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0261,CON-0111,CONCEPT_REBUILD_722,CON-0111,SCORED_PASS,3,MT105,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0262,CON-0112,CONCEPT_REBUILD_722,CON-0112,SCORED_PASS,4,MT142,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0263,CON-0113,CONCEPT_REBUILD_722,CON-0113,SCORED_PASS,5,MT185,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0264,CON-0114,CONCEPT_REBUILD_722,CON-0114,SCORED_PASS,6,MT218,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0265,CON-0115,CONCEPT_REBUILD_722,CON-0115,SCORED_PASS,7,MT269,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0266,CON-0116,CONCEPT_REBUILD_722,CON-0116,SCORED_PASS,8,MT314,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0267,CON-0117,CONCEPT_REBUILD_722,CON-0117,SCORED_PASS,9,MT343,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0268,CON-0118,CONCEPT_REBUILD_722,CON-0118,SCORED_PASS,0,MT015,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0269,CON-0119,CONCEPT_REBUILD_722,CON-0119,SCORED_PASS,1,MT058,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0270,CON-0120,CONCEPT_REBUILD_722,CON-0120,SCORED_PASS,2,MT097,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0271,CON-0121,CONCEPT_REBUILD_722,CON-0121,SCORED_PASS,3,MT106,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0272,CON-0122,CONCEPT_REBUILD_722,CON-0122,SCORED_PASS,4,MT143,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0273,CON-0123,CONCEPT_REBUILD_722,CON-0123,SCORED_PASS,5,MT186,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0274,CON-0124,CONCEPT_REBUILD_722,CON-0124,SCORED_PASS,6,MT219,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0275,CON-0125,CONCEPT_REBUILD_722,CON-0125,SCORED_PASS,7,MT270,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0276,CON-0126,CONCEPT_REBUILD_722,CON-0126,SCORED_PASS,8,MT315,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0277,CON-0127,CONCEPT_REBUILD_722,CON-0127,SCORED_PASS,9,MT344,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0278,CON-0128,CONCEPT_REBUILD_722,CON-0128,SCORED_PASS,0,MT016,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0279,CON-0129,CONCEPT_REBUILD_722,CON-0129,SCORED_PASS,1,MT059,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0280,CON-0130,CONCEPT_REBUILD_722,CON-0130,SCORED_PASS,2,MT098,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0281,CON-0131,CONCEPT_REBUILD_722,CON-0131,SCORED_PASS,3,MT107,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0282,CON-0132,CONCEPT_REBUILD_722,CON-0132,SCORED_PASS,4,MT144,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0283,CON-0133,CONCEPT_REBUILD_722,CON-0133,SPEC_READY_UNRENDERED,5,MT187,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0284,CON-0134,CONCEPT_REBUILD_722,CON-0134,SPEC_READY_UNRENDERED,6,MT220,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0285,CON-0135,CONCEPT_REBUILD_722,CON-0135,SPEC_READY_UNRENDERED,7,MT271,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0286,CON-0136,CONCEPT_REBUILD_722,CON-0136,SPEC_READY_UNRENDERED,8,MT316,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0287,CON-0137,CONCEPT_REBUILD_722,CON-0137,SPEC_READY_UNRENDERED,9,MT345,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0288,CON-0138,CONCEPT_REBUILD_722,CON-0138,SPEC_READY_UNRENDERED,0,MT017,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0289,CON-0139,CONCEPT_REBUILD_722,CON-0139,SPEC_READY_UNRENDERED,1,MT060,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0290,CON-0140,CONCEPT_REBUILD_722,CON-0140,SPEC_READY_UNRENDERED,2,MT063,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0291,CON-0141,CONCEPT_REBUILD_722,CON-0141,SPEC_READY_UNRENDERED,3,MT108,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0292,CON-0142,CONCEPT_REBUILD_722,CON-0142,SPEC_READY_UNRENDERED,4,MT145,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0293,CON-0143,CONCEPT_REBUILD_722,CON-0143,SPEC_READY_UNRENDERED,5,MT188,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0294,CON-0144,CONCEPT_REBUILD_722,CON-0144,SPEC_READY_UNRENDERED,6,MT221,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0295,CON-0145,CONCEPT_REBUILD_722,CON-0145,SPEC_READY_UNRENDERED,7,MT272,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0296,CON-0146,CONCEPT_REBUILD_722,CON-0146,SPEC_READY_UNRENDERED,8,MT317,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0297,CON-0147,CONCEPT_REBUILD_722,CON-0147,SPEC_READY_UNRENDERED,9,MT346,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0298,CON-0148,CONCEPT_REBUILD_722,CON-0148,SPEC_READY_UNRENDERED,0,MT018,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0299,CON-0149,CONCEPT_REBUILD_722,CON-0149,SPEC_READY_UNRENDERED,1,MT061,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0300,CON-0150,CONCEPT_REBUILD_722,CON-0150,SPEC_READY_UNRENDERED,2,MT064,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0301,CON-0151,CONCEPT_REBUILD_722,CON-0151,SPEC_READY_UNRENDERED,3,MT109,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0302,CON-0152,CONCEPT_REBUILD_722,CON-0152,SPEC_READY_UNRENDERED,4,MT146,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0303,CON-0153,CONCEPT_REBUILD_722,CON-0153,SPEC_READY_UNRENDERED,5,MT189,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0304,CON-0154,CONCEPT_REBUILD_722,CON-0154,SPEC_READY_UNRENDERED,6,MT222,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0305,CON-0155,CONCEPT_REBUILD_722,CON-0155,SPEC_READY_UNRENDERED,7,MT273,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0306,CON-0156,CONCEPT_REBUILD_722,CON-0156,SPEC_READY_UNRENDERED,8,MT318,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0307,CON-0157,CONCEPT_REBUILD_722,CON-0157,SPEC_READY_UNRENDERED,9,MT347,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0308,CON-0158,CONCEPT_REBUILD_722,CON-0158,SCORED_PASS,0,MT019,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0309,CON-0159,CONCEPT_REBUILD_722,CON-0159,SCORED_PASS,1,MT062,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0310,CON-0160,CONCEPT_REBUILD_722,CON-0160,SCORED_PASS,2,MT065,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0311,CON-0161,CONCEPT_REBUILD_722,CON-0161,SCORED_PASS,3,MT110,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0312,CON-0162,CONCEPT_REBUILD_722,CON-0162,SCORED_PASS,4,MT147,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0313,CON-0163,CONCEPT_REBUILD_722,CON-0163,SCORED_PASS,5,MT190,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0314,CON-0164,CONCEPT_REBUILD_722,CON-0164,SCORED_PASS,6,MT223,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0315,CON-0165,CONCEPT_REBUILD_722,CON-0165,SCORED_PASS,7,MT274,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0316,CON-0166,CONCEPT_REBUILD_722,CON-0166,SCORED_PASS,8,MT319,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0317,CON-0167,CONCEPT_REBUILD_722,CON-0167,SCORED_PASS,9,MT348,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0318,CON-0168,CONCEPT_REBUILD_722,CON-0168,SCORED_PASS,0,MT020,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0319,CON-0169,CONCEPT_REBUILD_722,CON-0169,SCORED_PASS,1,MT029,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0320,CON-0170,CONCEPT_REBUILD_722,CON-0170,SCORED_PASS,2,MT066,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0321,CON-0171,CONCEPT_REBUILD_722,CON-0171,SCORED_PASS,3,MT111,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0322,CON-0172,CONCEPT_REBUILD_722,CON-0172,SCORED_PASS,4,MT148,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0323,CON-0173,CONCEPT_REBUILD_722,CON-0173,SCORED_PASS,5,MT191,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0324,CON-0174,CONCEPT_REBUILD_722,CON-0174,SCORED_PASS,6,MT224,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0325,CON-0175,CONCEPT_REBUILD_722,CON-0175,SCORED_PASS,7,MT275,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0326,CON-0176,CONCEPT_REBUILD_722,CON-0176,SCORED_PASS,8,MT320,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0327,CON-0177,CONCEPT_REBUILD_722,CON-0177,SCORED_PASS,9,MT349,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0328,CON-0178,CONCEPT_REBUILD_722,CON-0178,SCORED_PASS,0,MT021,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0329,CON-0179,CONCEPT_REBUILD_722,CON-0179,SCORED_PASS,1,MT030,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0330,CON-0180,CONCEPT_REBUILD_722,CON-0180,SCORED_PASS,2,MT067,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0331,CON-0181,CONCEPT_REBUILD_722,CON-0181,SCORED_PASS,3,MT112,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0332,CON-0182,CONCEPT_REBUILD_722,CON-0182,SCORED_PASS,4,MT149,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0333,CON-0183,CONCEPT_REBUILD_722,CON-0183,SCORED_PASS,5,MT192,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0334,CON-0184,CONCEPT_REBUILD_722,CON-0184,SCORED_PASS,6,MT225,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0335,CON-0185,CONCEPT_REBUILD_722,CON-0185,SCORED_PASS,7,MT276,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0336,CON-0186,CONCEPT_REBUILD_722,CON-0186,SCORED_PASS,8,MT321,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0337,CON-0187,CONCEPT_REBUILD_722,CON-0187,SCORED_PASS,9,MT350,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0338,CON-0188,CONCEPT_REBUILD_722,CON-0188,SCORED_PASS,0,MT022,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0339,CON-0189,CONCEPT_REBUILD_722,CON-0189,SCORED_PASS,1,MT031,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0340,CON-0190,CONCEPT_REBUILD_722,CON-0190,SCORED_PASS,2,MT068,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0341,CON-0191,CONCEPT_REBUILD_722,CON-0191,SCORED_PASS,3,MT113,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0342,CON-0192,CONCEPT_REBUILD_722,CON-0192,SCORED_PASS,4,MT150,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0343,CON-0193,CONCEPT_REBUILD_722,CON-0193,SCORED_PASS,5,MT193,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0344,CON-0194,CONCEPT_REBUILD_722,CON-0194,SCORED_PASS,6,MT226,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0345,CON-0195,CONCEPT_REBUILD_722,CON-0195,SCORED_PASS,7,MT277,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0346,CON-0196,CONCEPT_REBUILD_722,CON-0196,SCORED_PASS,8,MT322,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0347,CON-0197,CONCEPT_REBUILD_722,CON-0197,SCORED_PASS,9,MT351,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0348,CON-0198,CONCEPT_REBUILD_722,CON-0198,SCORED_PASS,0,MT023,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0349,CON-0199,CONCEPT_REBUILD_722,CON-0199,SCORED_PASS,1,MT032,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0350,CON-0200,CONCEPT_REBUILD_722,CON-0200,SCORED_PASS,2,MT069,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0351,CON-0201,CONCEPT_REBUILD_722,CON-0201,SCORED_PASS,3,MT114,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0352,CON-0202,CONCEPT_REBUILD_722,CON-0202,SCORED_PASS,4,MT151,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0353,CON-0203,CONCEPT_REBUILD_722,CON-0203,SCORED_PASS,5,MT194,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0354,CON-0204,CONCEPT_REBUILD_722,CON-0204,SCORED_PASS,6,MT227,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0355,CON-0205,CONCEPT_REBUILD_722,CON-0205,SPEC_READY_UNRENDERED,7,MT278,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0356,CON-0206,CONCEPT_REBUILD_722,CON-0206,SCORED_PASS,8,MT323,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0357,CON-0207,CONCEPT_REBUILD_722,CON-0207,SPEC_READY_UNRENDERED,9,MT352,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0358,CON-0208,CONCEPT_REBUILD_722,CON-0208,SPEC_READY_UNRENDERED,0,MT024,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0359,CON-0209,CONCEPT_REBUILD_722,CON-0209,SPEC_READY_UNRENDERED,1,MT033,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0360,CON-0210,CONCEPT_REBUILD_722,CON-0210,SPEC_READY_UNRENDERED,2,MT070,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0361,CON-0211,CONCEPT_REBUILD_722,CON-0211,SPEC_READY_UNRENDERED,3,MT115,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0362,CON-0212,CONCEPT_REBUILD_722,CON-0212,SPEC_READY_UNRENDERED,4,MT152,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0363,CON-0213,CONCEPT_REBUILD_722,CON-0213,SPEC_READY_UNRENDERED,5,MT195,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0364,CON-0214,CONCEPT_REBUILD_722,CON-0214,SPEC_READY_UNRENDERED,6,MT228,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0365,CON-0215,CONCEPT_REBUILD_722,CON-0215,SPEC_READY_UNRENDERED,7,MT279,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0366,CON-0216,CONCEPT_REBUILD_722,CON-0216,SPEC_READY_UNRENDERED,8,MT324,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0367,CON-0217,CONCEPT_REBUILD_722,CON-0217,SPEC_READY_UNRENDERED,9,MT353,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0368,CON-0218,CONCEPT_REBUILD_722,CON-0218,SPEC_READY_UNRENDERED,0,MT025,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0369,CON-0219,CONCEPT_REBUILD_722,CON-0219,SPEC_READY_UNRENDERED,1,MT034,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0370,CON-0220,CONCEPT_REBUILD_722,CON-0220,SPEC_READY_UNRENDERED,2,MT071,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0371,CON-0221,CONCEPT_REBUILD_722,CON-0221,SPEC_READY_UNRENDERED,3,MT116,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0372,CON-0222,CONCEPT_REBUILD_722,CON-0222,SPEC_READY_UNRENDERED,4,MT153,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0373,CON-0223,CONCEPT_REBUILD_722,CON-0223,SPEC_READY_UNRENDERED,5,MT196,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0374,CON-0224,CONCEPT_REBUILD_722,CON-0224,SPEC_READY_UNRENDERED,6,MT229,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0375,CON-0225,CONCEPT_REBUILD_722,CON-0225,SPEC_READY_UNRENDERED,7,MT280,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0376,CON-0226,CONCEPT_REBUILD_722,CON-0226,SPEC_READY_UNRENDERED,8,MT325,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0377,CON-0227,CONCEPT_REBUILD_722,CON-0227,SPEC_READY_UNRENDERED,9,MT354,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0378,CON-0228,CONCEPT_REBUILD_722,CON-0228,SPEC_READY_UNRENDERED,0,MT026,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0379,CON-0229,CONCEPT_REBUILD_722,CON-0229,SPEC_READY_UNRENDERED,1,MT035,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0380,CON-0230,CONCEPT_REBUILD_722,CON-0230,SPEC_READY_UNRENDERED,2,MT072,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0381,CON-0231,CONCEPT_REBUILD_722,CON-0231,SPEC_READY_UNRENDERED,3,MT117,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0382,CON-0232,CONCEPT_REBUILD_722,CON-0232,SPEC_READY_UNRENDERED,4,MT154,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0383,CON-0233,CONCEPT_REBUILD_722,CON-0233,SPEC_READY_UNRENDERED,5,MT197,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0384,CON-0234,CONCEPT_REBUILD_722,CON-0234,SPEC_READY_UNRENDERED,6,MT230,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0385,CON-0235,CONCEPT_REBUILD_722,CON-0235,SPEC_READY_UNRENDERED,7,MT281,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0386,CON-0236,CONCEPT_REBUILD_722,CON-0236,SPEC_READY_UNRENDERED,8,MT326,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0387,CON-0237,CONCEPT_REBUILD_722,CON-0237,SCORED_PASS,9,MT355,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0388,CON-0238,CONCEPT_REBUILD_722,CON-0238,SCORED_PASS,0,MT027,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0389,CON-0239,CONCEPT_REBUILD_722,CON-0239,SCORED_PASS,1,MT036,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0390,CON-0240,CONCEPT_REBUILD_722,CON-0240,SCORED_FAIL,2,MT073,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_FAIL)
+0391,CON-0241,CONCEPT_REBUILD_722,CON-0241,SCORED_PASS,3,MT118,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0392,CON-0242,CONCEPT_REBUILD_722,CON-0242,SCORED_PASS,4,MT155,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0393,CON-0243,CONCEPT_REBUILD_722,CON-0243,SCORED_PASS,5,MT198,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0394,CON-0244,CONCEPT_REBUILD_722,CON-0244,SCORED_PASS,6,MT231,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0395,CON-0245,CONCEPT_REBUILD_722,CON-0245,SCORED_PASS,7,MT282,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0396,CON-0246,CONCEPT_REBUILD_722,CON-0246,SCORED_PASS,8,MT327,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0397,CON-0247,CONCEPT_REBUILD_722,CON-0247,SCORED_PASS,9,MT356,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0398,CON-0248,CONCEPT_REBUILD_722,CON-0248,SCORED_PASS,0,MT028,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0399,CON-0249,CONCEPT_REBUILD_722,CON-0249,SCORED_PASS,1,MT037,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0400,CON-0250,CONCEPT_REBUILD_722,CON-0250,SCORED_PASS,2,MT074,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0401,CON-0251,CONCEPT_REBUILD_722,CON-0251,SCORED_PASS,3,MT119,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0402,CON-0252,CONCEPT_REBUILD_722,CON-0252,SCORED_PASS,4,MT156,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0403,CON-0253,CONCEPT_REBUILD_722,CON-0253,SCORED_PASS,5,MT199,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0404,CON-0254,CONCEPT_REBUILD_722,CON-0254,SCORED_PASS,6,MT232,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0405,CON-0255,CONCEPT_REBUILD_722,CON-0255,SCORED_PASS,7,MT283,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0406,CON-0256,CONCEPT_REBUILD_722,CON-0256,SCORED_PASS,8,MT328,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0407,CON-0257,CONCEPT_REBUILD_722,CON-0257,SCORED_PASS,9,MT357,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0408,CON-0258,CONCEPT_REBUILD_722,CON-0258,SCORED_PASS,0,MT001,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0409,CON-0259,CONCEPT_REBUILD_722,CON-0259,SCORED_PASS,1,MT038,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0410,CON-0260,CONCEPT_REBUILD_722,CON-0260,SCORED_PASS,2,MT075,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0411,CON-0261,CONCEPT_REBUILD_722,CON-0261,SCORED_PASS,3,MT120,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0412,CON-0262,CONCEPT_REBUILD_722,CON-0262,SCORED_PASS,4,MT157,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0413,CON-0263,CONCEPT_REBUILD_722,CON-0263,SCORED_PASS,5,MT200,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0414,CON-0264,CONCEPT_REBUILD_722,CON-0264,SCORED_PASS,6,MT233,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0415,CON-0265,CONCEPT_REBUILD_722,CON-0265,SCORED_PASS,7,MT284,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0416,CON-0266,CONCEPT_REBUILD_722,CON-0266,SCORED_PASS,8,MT329,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0417,CON-0267,CONCEPT_REBUILD_722,CON-0267,SCORED_PASS,9,MT358,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0418,CON-0268,CONCEPT_REBUILD_722,CON-0268,SCORED_PASS,0,MT002,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0419,CON-0269,CONCEPT_REBUILD_722,CON-0269,SCORED_PASS,1,MT039,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0420,CON-0270,CONCEPT_REBUILD_722,CON-0270,SCORED_PASS,2,MT076,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0421,CON-0271,CONCEPT_REBUILD_722,CON-0271,SCORED_PASS,3,MT121,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0422,CON-0272,CONCEPT_REBUILD_722,CON-0272,SCORED_PASS,4,MT158,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0423,CON-0273,CONCEPT_REBUILD_722,CON-0273,SCORED_PASS,5,MT167,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0424,CON-0274,CONCEPT_REBUILD_722,CON-0274,SCORED_PASS,6,MT234,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0425,CON-0275,CONCEPT_REBUILD_722,CON-0275,SCORED_PASS,7,MT285,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0426,CON-0276,CONCEPT_REBUILD_722,CON-0276,SCORED_PASS,8,MT330,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0427,CON-0277,CONCEPT_REBUILD_722,CON-0277,SCORED_PASS,9,MT359,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0428,CON-0278,CONCEPT_REBUILD_722,CON-0278,SCORED_PASS,0,MT003,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0429,CON-0279,CONCEPT_REBUILD_722,CON-0279,SCORED_PASS,1,MT040,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0430,CON-0280,CONCEPT_REBUILD_722,CON-0280,SCORED_PASS,2,MT077,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0431,CON-0281,CONCEPT_REBUILD_722,CON-0281,SCORED_PASS,3,MT122,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0432,CON-0282,CONCEPT_REBUILD_722,CON-0282,SCORED_PASS,4,MT159,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0433,CON-0283,CONCEPT_REBUILD_722,CON-0283,SCORED_PASS,5,MT168,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0434,CON-0284,CONCEPT_REBUILD_722,CON-0284,SCORED_PASS,6,MT235,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0435,CON-0285,CONCEPT_REBUILD_722,CON-0285,SCORED_PASS,7,MT286,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0436,CON-0286,CONCEPT_REBUILD_722,CON-0286,SPEC_READY_UNRENDERED,8,MT331,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0437,CON-0287,CONCEPT_REBUILD_722,CON-0287,SPEC_READY_UNRENDERED,9,MT360,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0438,CON-0288,CONCEPT_REBUILD_722,CON-0288,SPEC_READY_UNRENDERED,0,MT004,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0439,CON-0289,CONCEPT_REBUILD_722,CON-0289,SPEC_READY_UNRENDERED,1,MT041,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0440,CON-0290,CONCEPT_REBUILD_722,CON-0290,SPEC_READY_UNRENDERED,2,MT078,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0441,CON-0291,CONCEPT_REBUILD_722,CON-0291,SPEC_READY_UNRENDERED,3,MT123,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0442,CON-0292,CONCEPT_REBUILD_722,CON-0292,SPEC_READY_UNRENDERED,4,MT160,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0443,CON-0293,CONCEPT_REBUILD_722,CON-0293,SPEC_READY_UNRENDERED,5,MT169,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0444,CON-0294,CONCEPT_REBUILD_722,CON-0294,SPEC_READY_UNRENDERED,6,MT236,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0445,CON-0295,CONCEPT_REBUILD_722,CON-0295,SPEC_READY_UNRENDERED,7,MT287,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0446,CON-0296,CONCEPT_REBUILD_722,CON-0296,SPEC_READY_UNRENDERED,8,MT332,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0447,CON-0297,CONCEPT_REBUILD_722,CON-0297,SPEC_READY_UNRENDERED,9,MT337,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0448,CON-0298,CONCEPT_REBUILD_722,CON-0298,SPEC_READY_UNRENDERED,0,MT005,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0449,CON-0299,CONCEPT_REBUILD_722,CON-0299,SPEC_READY_UNRENDERED,1,MT042,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0450,CON-0300,CONCEPT_REBUILD_722,CON-0300,SPEC_READY_UNRENDERED,2,MT079,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0451,CON-0301,CONCEPT_REBUILD_722,CON-0301,SPEC_READY_UNRENDERED,3,MT124,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0452,CON-0302,CONCEPT_REBUILD_722,CON-0302,SPEC_READY_UNRENDERED,4,MT161,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0453,CON-0303,CONCEPT_REBUILD_722,CON-0303,SPEC_READY_UNRENDERED,5,MT170,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0454,CON-0304,CONCEPT_REBUILD_722,CON-0304,SPEC_READY_UNRENDERED,6,MT237,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0455,CON-0305,CONCEPT_REBUILD_722,CON-0305,SPEC_READY_UNRENDERED,7,MT288,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0456,CON-0306,CONCEPT_REBUILD_722,CON-0306,SPEC_READY_UNRENDERED,8,MT333,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0457,CON-0307,CONCEPT_REBUILD_722,CON-0307,SPEC_READY_UNRENDERED,9,MT338,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0458,CON-0308,CONCEPT_REBUILD_722,CON-0308,SPEC_READY_UNRENDERED,0,MT006,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0459,CON-0309,CONCEPT_REBUILD_722,CON-0309,SPEC_READY_UNRENDERED,1,MT043,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0460,CON-0310,CONCEPT_REBUILD_722,CON-0310,SPEC_READY_UNRENDERED,2,MT080,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0461,CON-0311,CONCEPT_REBUILD_722,CON-0311,SPEC_READY_UNRENDERED,3,MT125,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0462,CON-0312,CONCEPT_REBUILD_722,CON-0312,SPEC_READY_UNRENDERED,4,MT162,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0463,CON-0313,CONCEPT_REBUILD_722,CON-0313,SPEC_READY_UNRENDERED,5,MT171,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0464,CON-0314,CONCEPT_REBUILD_722,CON-0314,SPEC_READY_UNRENDERED,6,MT238,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0465,CON-0315,CONCEPT_REBUILD_722,CON-0315,SCORED_FAIL,7,MT241,Concept rebuild mapped to The War Unleashed (SCORED_FAIL)
+0466,CON-0316,CONCEPT_REBUILD_722,CON-0316,SCORED_PASS,8,MT334,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0467,CON-0317,CONCEPT_REBUILD_722,CON-0317,SCORED_PASS,9,MT339,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0468,CON-0318,CONCEPT_REBUILD_722,CON-0318,SCORED_PASS,0,MT007,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0469,CON-0319,CONCEPT_REBUILD_722,CON-0319,SCORED_PASS,1,MT044,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0470,CON-0320,CONCEPT_REBUILD_722,CON-0320,SCORED_PASS,2,MT081,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0471,CON-0321,CONCEPT_REBUILD_722,CON-0321,SCORED_PASS,3,MT126,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0472,CON-0322,CONCEPT_REBUILD_722,CON-0322,SCORED_PASS,4,MT163,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0473,CON-0323,CONCEPT_REBUILD_722,CON-0323,SCORED_PASS,5,MT172,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0474,CON-0324,CONCEPT_REBUILD_722,CON-0324,SCORED_PASS,6,MT239,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0475,CON-0325,CONCEPT_REBUILD_722,CON-0325,SCORED_PASS,7,MT242,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0476,CON-0326,CONCEPT_REBUILD_722,CON-0326,SCORED_PASS,8,MT335,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0477,CON-0327,CONCEPT_REBUILD_722,CON-0327,SCORED_PASS,9,MT340,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0478,CON-0328,CONCEPT_REBUILD_722,CON-0328,SCORED_PASS,0,MT008,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0479,CON-0329,CONCEPT_REBUILD_722,CON-0329,SCORED_PASS,1,MT045,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0480,CON-0330,CONCEPT_REBUILD_722,CON-0330,SCORED_PASS,2,MT082,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0481,CON-0331,CONCEPT_REBUILD_722,CON-0331,SCORED_PASS,3,MT127,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0482,CON-0332,CONCEPT_REBUILD_722,CON-0332,SCORED_PASS,4,MT164,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0483,CON-0333,CONCEPT_REBUILD_722,CON-0333,SCORED_PASS,5,MT173,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0484,CON-0334,CONCEPT_REBUILD_722,CON-0334,SCORED_PASS,6,MT240,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0485,CON-0335,CONCEPT_REBUILD_722,CON-0335,SCORED_PASS,7,MT243,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0486,CON-0336,CONCEPT_REBUILD_722,CON-0336,SCORED_PASS,8,MT336,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0487,CON-0337,CONCEPT_REBUILD_722,CON-0337,SCORED_PASS,9,MT341,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0488,CON-0338,CONCEPT_REBUILD_722,CON-0338,SCORED_PASS,0,MT009,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0489,CON-0339,CONCEPT_REBUILD_722,CON-0339,SCORED_PASS,1,MT046,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0490,CON-0340,CONCEPT_REBUILD_722,CON-0340,SCORED_PASS,2,MT083,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0491,CON-0341,CONCEPT_REBUILD_722,CON-0341,SCORED_PASS,3,MT128,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0492,CON-0342,CONCEPT_REBUILD_722,CON-0342,SCORED_PASS,4,MT165,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0493,CON-0343,CONCEPT_REBUILD_722,CON-0343,SCORED_PASS,5,MT174,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0494,CON-0344,CONCEPT_REBUILD_722,CON-0344,SCORED_PASS,6,MT201,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0495,CON-0345,CONCEPT_REBUILD_722,CON-0345,SCORED_PASS,7,MT244,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0496,CON-0346,CONCEPT_REBUILD_722,CON-0346,SCORED_PASS,8,MT289,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0497,CON-0347,CONCEPT_REBUILD_722,CON-0347,SCORED_PASS,9,MT342,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0498,CON-0348,CONCEPT_REBUILD_722,CON-0348,SCORED_PASS,0,MT010,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0499,CON-0349,CONCEPT_REBUILD_722,CON-0349,SCORED_PASS,1,MT047,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0500,CON-0350,CONCEPT_REBUILD_722,CON-0350,SCORED_PASS,2,MT084,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0501,CON-0351,CONCEPT_REBUILD_722,CON-0351,SCORED_PASS,3,MT129,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0502,CON-0352,CONCEPT_REBUILD_722,CON-0352,SCORED_PASS,4,MT166,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0503,CON-0353,CONCEPT_REBUILD_722,CON-0353,SCORED_PASS,5,MT175,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0504,CON-0354,CONCEPT_REBUILD_722,CON-0354,SCORED_PASS,6,MT202,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0505,CON-0355,CONCEPT_REBUILD_722,CON-0355,SCORED_PASS,7,MT245,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0506,CON-0356,CONCEPT_REBUILD_722,CON-0356,SCORED_PASS,8,MT290,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0507,CON-0357,CONCEPT_REBUILD_722,CON-0357,SCORED_PASS,9,MT343,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0508,CON-0358,CONCEPT_REBUILD_722,CON-0358,SCORED_PASS,0,MT011,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0509,CON-0359,CONCEPT_REBUILD_722,CON-0359,SCORED_PASS,1,MT048,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0510,CON-0360,CONCEPT_REBUILD_722,CON-0360,SPEC_READY_UNRENDERED,2,MT085,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0511,CON-0361,CONCEPT_REBUILD_722,CON-0361,SPEC_READY_UNRENDERED,3,MT130,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0512,CON-0362,CONCEPT_REBUILD_722,CON-0362,SPEC_READY_UNRENDERED,4,MT137,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0513,CON-0363,CONCEPT_REBUILD_722,CON-0363,SPEC_READY_UNRENDERED,5,MT176,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0514,CON-0364,CONCEPT_REBUILD_722,CON-0364,SPEC_READY_UNRENDERED,6,MT203,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0515,CON-0365,CONCEPT_REBUILD_722,CON-0365,SPEC_READY_UNRENDERED,7,MT246,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0516,CON-0366,CONCEPT_REBUILD_722,CON-0366,SPEC_READY_UNRENDERED,8,MT291,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0517,CON-0367,CONCEPT_REBUILD_722,CON-0367,SPEC_READY_UNRENDERED,9,MT344,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0518,CON-0368,CONCEPT_REBUILD_722,CON-0368,SPEC_READY_UNRENDERED,0,MT012,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0519,CON-0369,CONCEPT_REBUILD_722,CON-0369,SPEC_READY_UNRENDERED,1,MT049,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0520,CON-0370,CONCEPT_REBUILD_722,CON-0370,SPEC_READY_UNRENDERED,2,MT086,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0521,CON-0371,CONCEPT_REBUILD_722,CON-0371,SPEC_READY_UNRENDERED,3,MT131,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0522,CON-0372,CONCEPT_REBUILD_722,CON-0372,SPEC_READY_UNRENDERED,4,MT138,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0523,CON-0373,CONCEPT_REBUILD_722,CON-0373,SPEC_READY_UNRENDERED,5,MT177,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0524,CON-0374,CONCEPT_REBUILD_722,CON-0374,SPEC_READY_UNRENDERED,6,MT204,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0525,CON-0375,CONCEPT_REBUILD_722,CON-0375,SPEC_READY_UNRENDERED,7,MT247,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0526,CON-0376,CONCEPT_REBUILD_722,CON-0376,SPEC_READY_UNRENDERED,8,MT292,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0527,CON-0377,CONCEPT_REBUILD_722,CON-0377,SPEC_READY_UNRENDERED,9,MT345,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0528,CON-0378,CONCEPT_REBUILD_722,CON-0378,SPEC_READY_UNRENDERED,0,MT013,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0529,CON-0379,CONCEPT_REBUILD_722,CON-0379,SPEC_READY_UNRENDERED,1,MT050,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0530,CON-0380,CONCEPT_REBUILD_722,CON-0380,SPEC_READY_UNRENDERED,2,MT087,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0531,CON-0381,CONCEPT_REBUILD_722,CON-0381,SPEC_READY_UNRENDERED,3,MT132,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0532,CON-0382,CONCEPT_REBUILD_722,CON-0382,SPEC_READY_UNRENDERED,4,MT139,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0533,CON-0383,CONCEPT_REBUILD_722,CON-0383,SPEC_READY_UNRENDERED,5,MT178,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0534,CON-0384,CONCEPT_REBUILD_722,CON-0384,SPEC_READY_UNRENDERED,6,MT205,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0535,CON-0385,CONCEPT_REBUILD_722,CON-0385,SPEC_READY_UNRENDERED,7,MT248,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0536,CON-0386,CONCEPT_REBUILD_722,CON-0386,SPEC_READY_UNRENDERED,8,MT293,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0537,CON-0387,CONCEPT_REBUILD_722,CON-0387,SPEC_READY_UNRENDERED,9,MT346,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0538,CON-0388,CONCEPT_REBUILD_722,CON-0388,SPEC_READY_UNRENDERED,0,MT014,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0539,CON-0389,CONCEPT_REBUILD_722,CON-0389,SPEC_READY_UNRENDERED,1,MT051,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0540,CON-0390,CONCEPT_REBUILD_722,CON-0390,SPEC_READY_UNRENDERED,2,MT088,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0541,CON-0391,CONCEPT_REBUILD_722,CON-0391,SPEC_READY_UNRENDERED,3,MT133,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0542,CON-0392,CONCEPT_REBUILD_722,CON-0392,SPEC_READY_UNRENDERED,4,MT140,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0543,REF-0001,CONCEPT_REBUILD_722,REF-0001,SCORED_PASS,5,MT179,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0544,REF-0002,CONCEPT_REBUILD_722,REF-0002,SCORED_PASS,6,MT206,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0545,REF-0003,CONCEPT_REBUILD_722,REF-0003,SCORED_PASS,7,MT249,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0546,REF-0004,CONCEPT_REBUILD_722,REF-0004,SCORED_PASS,8,MT294,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0547,REF-0005,CONCEPT_REBUILD_722,REF-0005,SCORED_PASS,9,MT347,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0548,REF-0006,CONCEPT_REBUILD_722,REF-0006,SCORED_PASS,0,MT015,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0549,REF-0007,CONCEPT_REBUILD_722,REF-0007,SCORED_PASS,1,MT052,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0550,REF-0008,CONCEPT_REBUILD_722,REF-0008,SCORED_PASS,2,MT089,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0551,REF-0009,CONCEPT_REBUILD_722,REF-0009,SCORED_PASS,3,MT134,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0552,REF-0010,CONCEPT_REBUILD_722,REF-0010,SCORED_PASS,4,MT141,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0553,REF-0011,CONCEPT_REBUILD_722,REF-0011,SCORED_PASS,5,MT180,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0554,REF-0012,CONCEPT_REBUILD_722,REF-0012,SCORED_PASS,6,MT207,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0555,REF-0013,CONCEPT_REBUILD_722,REF-0013,SCORED_PASS,7,MT250,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0556,REF-0014,CONCEPT_REBUILD_722,REF-0014,SCORED_PASS,8,MT295,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0557,REF-0015,CONCEPT_REBUILD_722,REF-0015,SCORED_PASS,9,MT348,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0558,REF-0016,CONCEPT_REBUILD_722,REF-0016,SCORED_PASS,0,MT016,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0559,REF-0017,CONCEPT_REBUILD_722,REF-0017,SCORED_PASS,1,MT053,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0560,REF-0018,CONCEPT_REBUILD_722,REF-0018,SCORED_PASS,2,MT090,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0561,REF-0019,CONCEPT_REBUILD_722,REF-0019,SCORED_PASS,3,MT135,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0562,REF-0020,CONCEPT_REBUILD_722,REF-0020,SCORED_PASS,4,MT142,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0563,REF-0021,CONCEPT_REBUILD_722,REF-0021,SCORED_PASS,5,MT181,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0564,REF-0022,CONCEPT_REBUILD_722,REF-0022,SCORED_PASS,6,MT208,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0565,REF-0023,CONCEPT_REBUILD_722,REF-0023,SCORED_PASS,7,MT251,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0566,REF-0024,CONCEPT_REBUILD_722,REF-0024,SCORED_PASS,8,MT296,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0567,REF-0025,CONCEPT_REBUILD_722,REF-0025,SCORED_PASS,9,MT349,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0568,REF-0026,CONCEPT_REBUILD_722,REF-0026,SCORED_PASS,0,MT017,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0569,REF-0027,CONCEPT_REBUILD_722,REF-0027,SCORED_PASS,1,MT054,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0570,REF-0028,CONCEPT_REBUILD_722,REF-0028,SCORED_PASS,2,MT091,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0571,REF-0029,CONCEPT_REBUILD_722,REF-0029,SCORED_PASS,3,MT136,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0572,REF-0030,CONCEPT_REBUILD_722,REF-0030,SPEC_READY_UNRENDERED,4,MT143,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0573,REF-0031,CONCEPT_REBUILD_722,REF-0031,SPEC_READY_UNRENDERED,5,MT182,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0574,REF-0032,CONCEPT_REBUILD_722,REF-0032,SPEC_READY_UNRENDERED,6,MT209,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0575,REF-0034,CONCEPT_REBUILD_722,REF-0034,SPEC_READY_UNRENDERED,7,MT252,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0576,REF-0035,CONCEPT_REBUILD_722,REF-0035,SPEC_READY_UNRENDERED,8,MT297,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0577,REF-0036,CONCEPT_REBUILD_722,REF-0036,SPEC_READY_UNRENDERED,9,MT350,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0578,REF-0041,CONCEPT_REBUILD_722,REF-0041,SPEC_READY_UNRENDERED,0,MT018,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0579,REF-0042,CONCEPT_REBUILD_722,REF-0042,SPEC_READY_UNRENDERED,1,MT055,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0580,REF-0043,CONCEPT_REBUILD_722,REF-0043,SPEC_READY_UNRENDERED,2,MT092,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0581,REF-0044,CONCEPT_REBUILD_722,REF-0044,SPEC_READY_UNRENDERED,3,MT099,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0582,REF-0046,CONCEPT_REBUILD_722,REF-0046,SPEC_READY_UNRENDERED,4,MT144,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0583,REF-0049,CONCEPT_REBUILD_722,REF-0049,SPEC_READY_UNRENDERED,5,MT183,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0584,REF-0050,CONCEPT_REBUILD_722,REF-0050,SPEC_READY_UNRENDERED,6,MT210,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0585,REF-0054,CONCEPT_REBUILD_722,REF-0054,SPEC_READY_UNRENDERED,7,MT253,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0586,REF-0057,CONCEPT_REBUILD_722,REF-0057,SPEC_READY_UNRENDERED,8,MT298,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0587,REF-0059,CONCEPT_REBUILD_722,REF-0059,SPEC_READY_UNRENDERED,9,MT351,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0588,REF-0062,CONCEPT_REBUILD_722,REF-0062,SPEC_READY_UNRENDERED,0,MT019,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0589,REF-0063,CONCEPT_REBUILD_722,REF-0063,SPEC_READY_UNRENDERED,1,MT056,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0590,REF-0065,CONCEPT_REBUILD_722,REF-0065,SPEC_READY_UNRENDERED,2,MT093,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0591,REF-0066,CONCEPT_REBUILD_722,REF-0066,SPEC_READY_UNRENDERED,3,MT100,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0592,REF-0068,CONCEPT_REBUILD_722,REF-0068,SPEC_READY_UNRENDERED,4,MT145,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0593,REF-0069,CONCEPT_REBUILD_722,REF-0069,SPEC_READY_UNRENDERED,5,MT184,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0594,REF-0072,CONCEPT_REBUILD_722,REF-0072,SPEC_READY_UNRENDERED,6,MT211,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0595,REF-0074,CONCEPT_REBUILD_722,REF-0074,SPEC_READY_UNRENDERED,7,MT254,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0596,REF-0076,CONCEPT_REBUILD_722,REF-0076,SPEC_READY_UNRENDERED,8,MT299,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0597,REF-0077,CONCEPT_REBUILD_722,REF-0077,SPEC_READY_UNRENDERED,9,MT352,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0598,REF-0078,CONCEPT_REBUILD_722,REF-0078,SPEC_READY_UNRENDERED,0,MT020,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0599,REF-0079,CONCEPT_REBUILD_722,REF-0079,SPEC_READY_UNRENDERED,1,MT057,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0600,REF-0080,CONCEPT_REBUILD_722,REF-0080,SPEC_READY_UNRENDERED,2,MT094,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0601,REF-0082,CONCEPT_REBUILD_722,REF-0082,SPEC_READY_UNRENDERED,3,MT101,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0602,REF-0083,CONCEPT_REBUILD_722,REF-0083,SPEC_READY_UNRENDERED,4,MT146,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0603,REF-0085,CONCEPT_REBUILD_722,REF-0085,SPEC_READY_UNRENDERED,5,MT185,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0604,REF-0086,CONCEPT_REBUILD_722,REF-0086,SPEC_READY_UNRENDERED,6,MT212,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0605,REF-0088,CONCEPT_REBUILD_722,REF-0088,SPEC_READY_UNRENDERED,7,MT255,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0606,REF-0090,CONCEPT_REBUILD_722,REF-0090,SPEC_READY_UNRENDERED,8,MT300,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0607,REF-0092,CONCEPT_REBUILD_722,REF-0092,SPEC_READY_UNRENDERED,9,MT353,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0608,REF-0096,CONCEPT_REBUILD_722,REF-0096,SPEC_READY_UNRENDERED,0,MT021,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0609,REF-0098,CONCEPT_REBUILD_722,REF-0098,SCORED_FAIL,1,MT058,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_FAIL)
+0610,REF-0099,CONCEPT_REBUILD_722,REF-0099,SCORED_FAIL,2,MT095,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_FAIL)
+0611,REF-0100,CONCEPT_REBUILD_722,REF-0100,SCORED_FAIL,3,MT102,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_FAIL)
+0612,REF-0101,CONCEPT_REBUILD_722,REF-0101,SCORED_PASS,4,MT147,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0613,REF-0102,CONCEPT_REBUILD_722,REF-0102,SCORED_PASS,5,MT186,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0614,REF-0103,CONCEPT_REBUILD_722,REF-0103,SCORED_PASS,6,MT213,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0615,REF-0104,CONCEPT_REBUILD_722,REF-0104,SCORED_PASS,7,MT256,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0616,REF-0108,CONCEPT_REBUILD_722,REF-0108,SCORED_FAIL,8,MT301,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_FAIL)
+0617,REF-0109,CONCEPT_REBUILD_722,REF-0109,SCORED_PASS,9,MT354,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0618,REF-0112,CONCEPT_REBUILD_722,REF-0112,SCORED_PASS,0,MT022,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0619,REF-0113,CONCEPT_REBUILD_722,REF-0113,SCORED_PASS,1,MT059,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0620,REF-0114,CONCEPT_REBUILD_722,REF-0114,SCORED_PASS,2,MT096,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0621,REF-0116,CONCEPT_REBUILD_722,REF-0116,SCORED_PASS,3,MT103,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0622,REF-0117,CONCEPT_REBUILD_722,REF-0117,SCORED_PASS,4,MT148,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0623,REF-0118,CONCEPT_REBUILD_722,REF-0118,SCORED_PASS,5,MT187,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0624,REF-0119,CONCEPT_REBUILD_722,REF-0119,SCORED_PASS,6,MT214,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0625,REF-0120,CONCEPT_REBUILD_722,REF-0120,SCORED_PASS,7,MT257,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0626,REF-0121,CONCEPT_REBUILD_722,REF-0121,SCORED_PASS,8,MT302,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0627,REF-0122,CONCEPT_REBUILD_722,REF-0122,SCORED_PASS,9,MT355,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0628,REF-0123,CONCEPT_REBUILD_722,REF-0123,SCORED_PASS,0,MT023,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0629,REF-0125,CONCEPT_REBUILD_722,REF-0125,SCORED_PASS,1,MT060,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0630,REF-0129,CONCEPT_REBUILD_722,REF-0129,SCORED_PASS,2,MT097,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0631,REF-0130,CONCEPT_REBUILD_722,REF-0130,SCORED_PASS,3,MT104,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0632,REF-0131,CONCEPT_REBUILD_722,REF-0131,SCORED_PASS,4,MT149,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0633,REF-0132,CONCEPT_REBUILD_722,REF-0132,SCORED_PASS,5,MT188,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0634,REF-0133,CONCEPT_REBUILD_722,REF-0133,SCORED_PASS,6,MT215,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0635,REF-0134,CONCEPT_REBUILD_722,REF-0134,SCORED_PASS,7,MT258,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0636,REF-0135,CONCEPT_REBUILD_722,REF-0135,SCORED_PASS,8,MT303,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0637,REF-0140,CONCEPT_REBUILD_722,REF-0140,SCORED_PASS,9,MT356,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0638,REF-0141,CONCEPT_REBUILD_722,REF-0141,SCORED_PASS,0,MT024,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0639,REF-0142,CONCEPT_REBUILD_722,REF-0142,SCORED_PASS,1,MT061,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0640,REF-0143,CONCEPT_REBUILD_722,REF-0143,SPEC_READY_UNRENDERED,2,MT098,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0641,REF-0146,CONCEPT_REBUILD_722,REF-0146,SPEC_READY_UNRENDERED,3,MT105,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0642,REF-0147,CONCEPT_REBUILD_722,REF-0147,SPEC_READY_UNRENDERED,4,MT150,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0643,REF-0148,CONCEPT_REBUILD_722,REF-0148,SPEC_READY_UNRENDERED,5,MT189,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0644,REF-0149,CONCEPT_REBUILD_722,REF-0149,SPEC_READY_UNRENDERED,6,MT216,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0645,REF-0150,CONCEPT_REBUILD_722,REF-0150,SPEC_READY_UNRENDERED,7,MT259,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0646,REF-0155,CONCEPT_REBUILD_722,REF-0155,SPEC_READY_UNRENDERED,8,MT304,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0647,REF-0162,CONCEPT_REBUILD_722,REF-0162,SPEC_READY_UNRENDERED,9,MT357,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0648,REF-0163,CONCEPT_REBUILD_722,REF-0163,SPEC_READY_UNRENDERED,0,MT025,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0649,REF-0173,CONCEPT_REBUILD_722,REF-0173,SPEC_READY_UNRENDERED,1,MT062,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0650,REF-0176,CONCEPT_REBUILD_722,REF-0176,SPEC_READY_UNRENDERED,2,MT063,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0651,REF-0178,CONCEPT_REBUILD_722,REF-0178,SPEC_READY_UNRENDERED,3,MT106,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0652,REF-0180,CONCEPT_REBUILD_722,REF-0180,SPEC_READY_UNRENDERED,4,MT151,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0653,REF-0182,CONCEPT_REBUILD_722,REF-0182,SPEC_READY_UNRENDERED,5,MT190,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0654,REF-0183,CONCEPT_REBUILD_722,REF-0183,SPEC_READY_UNRENDERED,6,MT217,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0655,REF-0195,CONCEPT_REBUILD_722,REF-0195,SPEC_READY_UNRENDERED,7,MT260,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0656,REF-0196,CONCEPT_REBUILD_722,REF-0196,SPEC_READY_UNRENDERED,8,MT305,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0657,REF-0197,CONCEPT_REBUILD_722,REF-0197,SPEC_READY_UNRENDERED,9,MT358,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0658,REF-0198,CONCEPT_REBUILD_722,REF-0198,SPEC_READY_UNRENDERED,0,MT026,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0659,REF-0199,CONCEPT_REBUILD_722,REF-0199,SPEC_READY_UNRENDERED,1,MT029,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0660,REF-0200,CONCEPT_REBUILD_722,REF-0200,SPEC_READY_UNRENDERED,2,MT064,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0661,REF-0201,CONCEPT_REBUILD_722,REF-0201,SPEC_READY_UNRENDERED,3,MT107,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0662,REF-0202,CONCEPT_REBUILD_722,REF-0202,SPEC_READY_UNRENDERED,4,MT152,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0663,REF-0203,CONCEPT_REBUILD_722,REF-0203,SPEC_READY_UNRENDERED,5,MT191,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0664,REF-0206,CONCEPT_REBUILD_722,REF-0206,SPEC_READY_UNRENDERED,6,MT218,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0665,REF-0207,CONCEPT_REBUILD_722,REF-0207,SPEC_READY_UNRENDERED,7,MT261,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0666,REF-0208,CONCEPT_REBUILD_722,REF-0208,SPEC_READY_UNRENDERED,8,MT306,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0667,REF-0209,CONCEPT_REBUILD_722,REF-0209,SPEC_READY_UNRENDERED,9,MT359,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0668,REF-0210,CONCEPT_REBUILD_722,REF-0210,SPEC_READY_UNRENDERED,0,MT027,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0669,REF-0211,CONCEPT_REBUILD_722,REF-0211,SPEC_READY_UNRENDERED,1,MT030,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0670,REF-0213,CONCEPT_REBUILD_722,REF-0213,SPEC_READY_UNRENDERED,2,MT065,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0671,REF-0216,CONCEPT_REBUILD_722,REF-0216,SPEC_READY_UNRENDERED,3,MT108,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0672,REF-0218,CONCEPT_REBUILD_722,REF-0218,SCORED_FAIL,4,MT153,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_FAIL)"
+0673,REF-0221,CONCEPT_REBUILD_722,REF-0221,SCORED_PASS,5,MT192,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0674,REF-0222,CONCEPT_REBUILD_722,REF-0222,SCORED_PASS,6,MT219,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0675,REF-0223,CONCEPT_REBUILD_722,REF-0223,SCORED_PASS,7,MT262,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0676,REF-0225,CONCEPT_REBUILD_722,REF-0225,SCORED_PASS,8,MT307,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0677,REF-0226,CONCEPT_REBUILD_722,REF-0226,SCORED_FAIL,9,MT360,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_FAIL)
+0678,REF-0227,CONCEPT_REBUILD_722,REF-0227,SCORED_PASS,0,MT028,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0679,REF-0228,CONCEPT_REBUILD_722,REF-0228,SCORED_PASS,1,MT031,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0680,REF-0231,CONCEPT_REBUILD_722,REF-0231,SCORED_PASS,2,MT066,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0681,REF-0232,CONCEPT_REBUILD_722,REF-0232,SCORED_PASS,3,MT109,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0682,REF-0233,CONCEPT_REBUILD_722,REF-0233,SCORED_PASS,4,MT154,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0683,REF-0235,CONCEPT_REBUILD_722,REF-0235,SCORED_PASS,5,MT193,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0684,REF-0236,CONCEPT_REBUILD_722,REF-0236,SCORED_PASS,6,MT220,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0685,REF-0237,CONCEPT_REBUILD_722,REF-0237,SCORED_PASS,7,MT263,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0686,REF-0238,CONCEPT_REBUILD_722,REF-0238,SCORED_PASS,8,MT308,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0687,REF-0239,CONCEPT_REBUILD_722,REF-0239,SCORED_PASS,9,MT337,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0688,REF-0240,CONCEPT_REBUILD_722,REF-0240,SCORED_PASS,0,MT001,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0689,REF-0241,CONCEPT_REBUILD_722,REF-0241,SCORED_PASS,1,MT032,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0690,REF-0242,CONCEPT_REBUILD_722,REF-0242,SCORED_PASS,2,MT067,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0691,REF-0244,CONCEPT_REBUILD_722,REF-0244,SCORED_PASS,3,MT110,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0692,REF-0246,CONCEPT_REBUILD_722,REF-0246,SCORED_PASS,4,MT155,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0693,REF-0247,CONCEPT_REBUILD_722,REF-0247,SCORED_PASS,5,MT194,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0694,REF-0251,CONCEPT_REBUILD_722,REF-0251,SCORED_PASS,6,MT221,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0695,REF-0253,CONCEPT_REBUILD_722,REF-0253,SCORED_PASS,7,MT264,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0696,REF-0254,CONCEPT_REBUILD_722,REF-0254,SCORED_PASS,8,MT309,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0697,REF-0256,CONCEPT_REBUILD_722,REF-0256,SCORED_PASS,9,MT338,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0698,REF-0257,CONCEPT_REBUILD_722,REF-0257,SCORED_PASS,0,MT002,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0699,REF-0258,CONCEPT_REBUILD_722,REF-0258,SCORED_PASS,1,MT033,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0700,REF-0259,CONCEPT_REBUILD_722,REF-0259,SCORED_PASS,2,MT068,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0701,REF-0260,CONCEPT_REBUILD_722,REF-0260,SCORED_PASS,3,MT111,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0702,REF-0262,CONCEPT_REBUILD_722,REF-0262,SPEC_READY_UNRENDERED,4,MT156,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0703,REF-0264,CONCEPT_REBUILD_722,REF-0264,SPEC_READY_UNRENDERED,5,MT195,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0704,REF-0268,CONCEPT_REBUILD_722,REF-0268,SPEC_READY_UNRENDERED,6,MT222,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0705,REF-0270,CONCEPT_REBUILD_722,REF-0270,SPEC_READY_UNRENDERED,7,MT265,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0706,REF-0273,CONCEPT_REBUILD_722,REF-0273,SPEC_READY_UNRENDERED,8,MT310,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0707,REF-0275,CONCEPT_REBUILD_722,REF-0275,SPEC_READY_UNRENDERED,9,MT339,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0708,REF-0278,CONCEPT_REBUILD_722,REF-0278,SPEC_READY_UNRENDERED,0,MT003,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0709,REF-0298,CONCEPT_REBUILD_722,REF-0298,SCORED_PASS,1,MT034,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0710,REF-0299,CONCEPT_REBUILD_722,REF-0299,SCORED_PASS,2,MT069,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0711,REF-0300,CONCEPT_REBUILD_722,REF-0300,SCORED_PASS,3,MT112,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0712,REF-0301,CONCEPT_REBUILD_722,REF-0301,SCORED_PASS,4,MT157,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0713,REF-0302,CONCEPT_REBUILD_722,REF-0302,SCORED_PASS,5,MT196,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0714,REF-0303,CONCEPT_REBUILD_722,REF-0303,SCORED_PASS,6,MT223,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0715,REF-0304,CONCEPT_REBUILD_722,REF-0304,SCORED_PASS,7,MT266,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0716,REF-0305,CONCEPT_REBUILD_722,REF-0305,SCORED_PASS,8,MT311,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0717,REF-0306,CONCEPT_REBUILD_722,REF-0306,SCORED_PASS,9,MT340,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0718,REF-0307,CONCEPT_REBUILD_722,REF-0307,SCORED_PASS,0,MT004,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0719,REF-0308,CONCEPT_REBUILD_722,REF-0308,SCORED_PASS,1,MT035,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0720,REF-0309,CONCEPT_REBUILD_722,REF-0309,SCORED_PASS,2,MT070,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0721,REF-0310,CONCEPT_REBUILD_722,REF-0310,SCORED_PASS,3,MT113,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0722,REF-0311,CONCEPT_REBUILD_722,REF-0311,SCORED_PASS,4,MT158,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0723,REF-0312,CONCEPT_REBUILD_722,REF-0312,SCORED_PASS,5,MT197,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0724,REF-0313,CONCEPT_REBUILD_722,REF-0313,SCORED_PASS,6,MT224,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0725,REF-0314,CONCEPT_REBUILD_722,REF-0314,SCORED_PASS,7,MT267,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0726,REF-0315,CONCEPT_REBUILD_722,REF-0315,SCORED_PASS,8,MT312,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0727,REF-0316,CONCEPT_REBUILD_722,REF-0316,SCORED_PASS,9,MT341,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0728,REF-0317,CONCEPT_REBUILD_722,REF-0317,SCORED_PASS,0,MT005,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0729,REF-0318,CONCEPT_REBUILD_722,REF-0318,SCORED_PASS,1,MT036,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0730,REF-0319,CONCEPT_REBUILD_722,REF-0319,SCORED_PASS,2,MT071,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0731,REF-0320,CONCEPT_REBUILD_722,REF-0320,SCORED_PASS,3,MT114,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0732,REF-0321,CONCEPT_REBUILD_722,REF-0321,SCORED_PASS,4,MT159,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0733,REF-0322,CONCEPT_REBUILD_722,REF-0322,SCORED_PASS,5,MT198,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0734,REF-0323,CONCEPT_REBUILD_722,REF-0323,SCORED_PASS,6,MT225,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0735,REF-0324,CONCEPT_REBUILD_722,REF-0324,SCORED_PASS,7,MT268,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0736,REF-0325,CONCEPT_REBUILD_722,REF-0325,SCORED_PASS,8,MT313,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0737,REF-0326,CONCEPT_REBUILD_722,REF-0326,SCORED_PASS,9,MT342,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0738,REF-0327,CONCEPT_REBUILD_722,REF-0327,SCORED_PASS,0,MT006,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0739,REF-0328,CONCEPT_REBUILD_722,REF-0328,SCORED_PASS,1,MT037,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0740,REF-0329,CONCEPT_REBUILD_722,REF-0329,SCORED_PASS,2,MT072,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0741,REF-0330,CONCEPT_REBUILD_722,REF-0330,SCORED_PASS,3,MT115,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0742,REF-0331,CONCEPT_REBUILD_722,REF-0331,SCORED_PASS,4,MT160,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0743,REF-0332,CONCEPT_REBUILD_722,REF-0332,SCORED_PASS,5,MT199,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0744,REF-0333,CONCEPT_REBUILD_722,REF-0333,SCORED_PASS,6,MT226,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0745,REF-0334,CONCEPT_REBUILD_722,REF-0334,SCORED_PASS,7,MT269,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0746,REF-0335,CONCEPT_REBUILD_722,REF-0335,SCORED_PASS,8,MT314,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0747,REF-0336,CONCEPT_REBUILD_722,REF-0336,SCORED_PASS,9,MT343,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0748,REF-0337,CONCEPT_REBUILD_722,REF-0337,SCORED_PASS,0,MT007,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0749,REF-0338,CONCEPT_REBUILD_722,REF-0338,SCORED_PASS,1,MT038,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0750,REF-0339,CONCEPT_REBUILD_722,REF-0339,SCORED_PASS,2,MT073,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0751,REF-0340,CONCEPT_REBUILD_722,REF-0340,SCORED_PASS,3,MT116,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0752,REF-0341,CONCEPT_REBUILD_722,REF-0341,SCORED_PASS,4,MT161,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0753,REF-0342,CONCEPT_REBUILD_722,REF-0342,SCORED_PASS,5,MT200,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0754,REF-0343,CONCEPT_REBUILD_722,REF-0343,SCORED_PASS,6,MT227,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0755,REF-0344,CONCEPT_REBUILD_722,REF-0344,SCORED_PASS,7,MT270,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0756,REF-0345,CONCEPT_REBUILD_722,REF-0345,SCORED_PASS,8,MT315,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0757,REF-0346,CONCEPT_REBUILD_722,REF-0346,SCORED_PASS,9,MT344,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0758,REF-0347,CONCEPT_REBUILD_722,REF-0347,SCORED_PASS,0,MT008,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0759,REF-0348,CONCEPT_REBUILD_722,REF-0348,SCORED_PASS,1,MT039,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0760,REF-0349,CONCEPT_REBUILD_722,REF-0349,SCORED_PASS,2,MT074,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0761,REF-0350,CONCEPT_REBUILD_722,REF-0350,SCORED_PASS,3,MT117,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0762,REF-0351,CONCEPT_REBUILD_722,REF-0351,SCORED_PASS,4,MT162,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0763,REF-0352,CONCEPT_REBUILD_722,REF-0352,SCORED_PASS,5,MT167,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0764,REF-0353,CONCEPT_REBUILD_722,REF-0353,SCORED_PASS,6,MT228,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0765,REF-0354,CONCEPT_REBUILD_722,REF-0354,SCORED_PASS,7,MT271,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0766,REF-0355,CONCEPT_REBUILD_722,REF-0355,SCORED_PASS,8,MT316,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0767,REF-0356,CONCEPT_REBUILD_722,REF-0356,SCORED_PASS,9,MT345,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0768,REF-0357,CONCEPT_REBUILD_722,REF-0357,SCORED_FAIL,0,MT009,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_FAIL)
+0769,REF-0364,CONCEPT_REBUILD_722,REF-0364,SCORED_PASS,1,MT040,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0770,REF-0365,CONCEPT_REBUILD_722,REF-0365,SCORED_PASS,2,MT075,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0771,REF-0366,CONCEPT_REBUILD_722,REF-0366,SCORED_PASS,3,MT118,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0772,REF-0367,CONCEPT_REBUILD_722,REF-0367,SCORED_PASS,4,MT163,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0773,REF-0368,CONCEPT_REBUILD_722,REF-0368,SCORED_PASS,5,MT168,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0774,REF-0369,CONCEPT_REBUILD_722,REF-0369,SCORED_PASS,6,MT229,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0775,REF-0370,CONCEPT_REBUILD_722,REF-0370,SCORED_PASS,7,MT272,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0776,REF-0371,CONCEPT_REBUILD_722,REF-0371,SCORED_PASS,8,MT317,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0777,REF-0372,CONCEPT_REBUILD_722,REF-0372,SCORED_PASS,9,MT346,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0778,REF-0373,CONCEPT_REBUILD_722,REF-0373,SCORED_PASS,0,MT010,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0779,REF-0374,CONCEPT_REBUILD_722,REF-0374,SCORED_PASS,1,MT041,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0780,REF-0375,CONCEPT_REBUILD_722,REF-0375,SCORED_PASS,2,MT076,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0781,REF-0376,CONCEPT_REBUILD_722,REF-0376,SCORED_PASS,3,MT119,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0782,REF-0377,CONCEPT_REBUILD_722,REF-0377,SCORED_PASS,4,MT164,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0783,REF-0378,CONCEPT_REBUILD_722,REF-0378,SCORED_PASS,5,MT169,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0784,REF-0379,CONCEPT_REBUILD_722,REF-0379,SCORED_PASS,6,MT230,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0785,REF-0380,CONCEPT_REBUILD_722,REF-0380,SCORED_PASS,7,MT273,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0786,REF-0381,CONCEPT_REBUILD_722,REF-0381,SCORED_PASS,8,MT318,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0787,REF-0382,CONCEPT_REBUILD_722,REF-0382,SCORED_PASS,9,MT347,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0788,REF-0383,CONCEPT_REBUILD_722,REF-0383,SCORED_PASS,0,MT011,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0789,REF-0384,CONCEPT_REBUILD_722,REF-0384,SCORED_PASS,1,MT042,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0790,REF-0385,CONCEPT_REBUILD_722,REF-0385,SCORED_PASS,2,MT077,Concept rebuild mapped to Indraprastha & The Maya Sabha (SCORED_PASS)
+0791,REF-0386,CONCEPT_REBUILD_722,REF-0386,SCORED_PASS,3,MT120,Concept rebuild mapped to The Game of Dice & The Oath (SCORED_PASS)
+0792,REF-0387,CONCEPT_REBUILD_722,REF-0387,SCORED_PASS,4,MT165,"Concept rebuild mapped to Exile, Forest & Penance (SCORED_PASS)"
+0793,REF-0388,CONCEPT_REBUILD_722,REF-0388,SCORED_PASS,5,MT170,Concept rebuild mapped to The Peace Mission & Vishvarupa (SCORED_PASS)
+0794,REF-0389,CONCEPT_REBUILD_722,REF-0389,SCORED_PASS,6,MT231,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SCORED_PASS)
+0795,REF-0390,CONCEPT_REBUILD_722,REF-0390,SCORED_PASS,7,MT274,Concept rebuild mapped to The War Unleashed (SCORED_PASS)
+0796,REF-0391,CONCEPT_REBUILD_722,REF-0391,SCORED_PASS,8,MT319,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SCORED_PASS)
+0797,REF-0392,CONCEPT_REBUILD_722,REF-0392,SCORED_PASS,9,MT348,Concept rebuild mapped to Title Reveal & Post-Credits Button (SCORED_PASS)
+0798,REF-0393,CONCEPT_REBUILD_722,REF-0393,SCORED_PASS,0,MT012,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SCORED_PASS)
+0799,REF-0395,CONCEPT_REBUILD_722,REF-0395,SCORED_PASS,1,MT043,Concept rebuild mapped to The Bloodline & Hastinapur (SCORED_PASS)
+0800,_agent1,CONCEPT_REBUILD_722,_agent1,SPEC_READY_UNRENDERED,2,MT078,Concept rebuild mapped to Indraprastha & The Maya Sabha (SPEC_READY_UNRENDERED)
+0801,_agent2,CONCEPT_REBUILD_722,_agent2,SPEC_READY_UNRENDERED,3,MT121,Concept rebuild mapped to The Game of Dice & The Oath (SPEC_READY_UNRENDERED)
+0802,_agent3,CONCEPT_REBUILD_722,_agent3,SPEC_READY_UNRENDERED,4,MT166,"Concept rebuild mapped to Exile, Forest & Penance (SPEC_READY_UNRENDERED)"
+0803,_agent4,CONCEPT_REBUILD_722,_agent4,SPEC_READY_UNRENDERED,5,MT171,Concept rebuild mapped to The Peace Mission & Vishvarupa (SPEC_READY_UNRENDERED)
+0804,_agent5,CONCEPT_REBUILD_722,_agent5,SPEC_READY_UNRENDERED,6,MT232,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (SPEC_READY_UNRENDERED)
+0805,_s1,CONCEPT_REBUILD_722,_s1,SPEC_READY_UNRENDERED,7,MT275,Concept rebuild mapped to The War Unleashed (SPEC_READY_UNRENDERED)
+0806,_s2,CONCEPT_REBUILD_722,_s2,SPEC_READY_UNRENDERED,8,MT320,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (SPEC_READY_UNRENDERED)
+0807,_s3,CONCEPT_REBUILD_722,_s3,SPEC_READY_UNRENDERED,9,MT349,Concept rebuild mapped to Title Reveal & Post-Credits Button (SPEC_READY_UNRENDERED)
+0808,_s4,CONCEPT_REBUILD_722,_s4,SPEC_READY_UNRENDERED,0,MT013,Concept rebuild mapped to Cold Open: The Silence Before Dawn (SPEC_READY_UNRENDERED)
+0809,_s5,CONCEPT_REBUILD_722,_s5,SPEC_READY_UNRENDERED,1,MT044,Concept rebuild mapped to The Bloodline & Hastinapur (SPEC_READY_UNRENDERED)
+0810,MISSING_SPEC_01,CONCEPT_REBUILD_722,MISSING_SPEC_01,MISSING_SPEC,2,MT079,Concept rebuild mapped to Indraprastha & The Maya Sabha (MISSING_SPEC)
+0811,MISSING_SPEC_02,CONCEPT_REBUILD_722,MISSING_SPEC_02,MISSING_SPEC,3,MT122,Concept rebuild mapped to The Game of Dice & The Oath (MISSING_SPEC)
+0812,MISSING_SPEC_03,CONCEPT_REBUILD_722,MISSING_SPEC_03,MISSING_SPEC,4,MT137,"Concept rebuild mapped to Exile, Forest & Penance (MISSING_SPEC)"
+0813,MISSING_SPEC_04,CONCEPT_REBUILD_722,MISSING_SPEC_04,MISSING_SPEC,5,MT172,Concept rebuild mapped to The Peace Mission & Vishvarupa (MISSING_SPEC)
+0814,MISSING_SPEC_05,CONCEPT_REBUILD_722,MISSING_SPEC_05,MISSING_SPEC,6,MT233,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (MISSING_SPEC)
+0815,MISSING_SPEC_06,CONCEPT_REBUILD_722,MISSING_SPEC_06,MISSING_SPEC,7,MT276,Concept rebuild mapped to The War Unleashed (MISSING_SPEC)
+0816,MISSING_SPEC_07,CONCEPT_REBUILD_722,MISSING_SPEC_07,MISSING_SPEC,8,MT321,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (MISSING_SPEC)
+0817,MISSING_SPEC_08,CONCEPT_REBUILD_722,MISSING_SPEC_08,MISSING_SPEC,9,MT350,Concept rebuild mapped to Title Reveal & Post-Credits Button (MISSING_SPEC)
+0818,MISSING_SPEC_09,CONCEPT_REBUILD_722,MISSING_SPEC_09,MISSING_SPEC,0,MT014,Concept rebuild mapped to Cold Open: The Silence Before Dawn (MISSING_SPEC)
+0819,MISSING_SPEC_10,CONCEPT_REBUILD_722,MISSING_SPEC_10,MISSING_SPEC,1,MT045,Concept rebuild mapped to The Bloodline & Hastinapur (MISSING_SPEC)
+0820,MISSING_SPEC_11,CONCEPT_REBUILD_722,MISSING_SPEC_11,MISSING_SPEC,2,MT080,Concept rebuild mapped to Indraprastha & The Maya Sabha (MISSING_SPEC)
+0821,MISSING_SPEC_12,CONCEPT_REBUILD_722,MISSING_SPEC_12,MISSING_SPEC,3,MT123,Concept rebuild mapped to The Game of Dice & The Oath (MISSING_SPEC)
+0822,MISSING_SPEC_13,CONCEPT_REBUILD_722,MISSING_SPEC_13,MISSING_SPEC,4,MT138,"Concept rebuild mapped to Exile, Forest & Penance (MISSING_SPEC)"
+0823,MISSING_SPEC_14,CONCEPT_REBUILD_722,MISSING_SPEC_14,MISSING_SPEC,5,MT173,Concept rebuild mapped to The Peace Mission & Vishvarupa (MISSING_SPEC)
+0824,MISSING_SPEC_15,CONCEPT_REBUILD_722,MISSING_SPEC_15,MISSING_SPEC,6,MT234,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (MISSING_SPEC)
+0825,MISSING_SPEC_16,CONCEPT_REBUILD_722,MISSING_SPEC_16,MISSING_SPEC,7,MT277,Concept rebuild mapped to The War Unleashed (MISSING_SPEC)
+0826,MISSING_SPEC_17,CONCEPT_REBUILD_722,MISSING_SPEC_17,MISSING_SPEC,8,MT322,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (MISSING_SPEC)
+0827,MISSING_SPEC_18,CONCEPT_REBUILD_722,MISSING_SPEC_18,MISSING_SPEC,9,MT351,Concept rebuild mapped to Title Reveal & Post-Credits Button (MISSING_SPEC)
+0828,MISSING_SPEC_19,CONCEPT_REBUILD_722,MISSING_SPEC_19,MISSING_SPEC,0,MT015,Concept rebuild mapped to Cold Open: The Silence Before Dawn (MISSING_SPEC)
+0829,MISSING_SPEC_20,CONCEPT_REBUILD_722,MISSING_SPEC_20,MISSING_SPEC,1,MT046,Concept rebuild mapped to The Bloodline & Hastinapur (MISSING_SPEC)
+0830,MISSING_SPEC_21,CONCEPT_REBUILD_722,MISSING_SPEC_21,MISSING_SPEC,2,MT081,Concept rebuild mapped to Indraprastha & The Maya Sabha (MISSING_SPEC)
+0831,MISSING_SPEC_22,CONCEPT_REBUILD_722,MISSING_SPEC_22,MISSING_SPEC,3,MT124,Concept rebuild mapped to The Game of Dice & The Oath (MISSING_SPEC)
+0832,MISSING_SPEC_23,CONCEPT_REBUILD_722,MISSING_SPEC_23,MISSING_SPEC,4,MT139,"Concept rebuild mapped to Exile, Forest & Penance (MISSING_SPEC)"
+0833,MISSING_SPEC_24,CONCEPT_REBUILD_722,MISSING_SPEC_24,MISSING_SPEC,5,MT174,Concept rebuild mapped to The Peace Mission & Vishvarupa (MISSING_SPEC)
+0834,MISSING_SPEC_25,CONCEPT_REBUILD_722,MISSING_SPEC_25,MISSING_SPEC,6,MT235,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (MISSING_SPEC)
+0835,MISSING_SPEC_26,CONCEPT_REBUILD_722,MISSING_SPEC_26,MISSING_SPEC,7,MT278,Concept rebuild mapped to The War Unleashed (MISSING_SPEC)
+0836,MISSING_SPEC_27,CONCEPT_REBUILD_722,MISSING_SPEC_27,MISSING_SPEC,8,MT323,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (MISSING_SPEC)
+0837,MISSING_SPEC_28,CONCEPT_REBUILD_722,MISSING_SPEC_28,MISSING_SPEC,9,MT352,Concept rebuild mapped to Title Reveal & Post-Credits Button (MISSING_SPEC)
+0838,MISSING_SPEC_29,CONCEPT_REBUILD_722,MISSING_SPEC_29,MISSING_SPEC,0,MT016,Concept rebuild mapped to Cold Open: The Silence Before Dawn (MISSING_SPEC)
+0839,MISSING_SPEC_30,CONCEPT_REBUILD_722,MISSING_SPEC_30,MISSING_SPEC,1,MT047,Concept rebuild mapped to The Bloodline & Hastinapur (MISSING_SPEC)
+0840,MISSING_SPEC_31,CONCEPT_REBUILD_722,MISSING_SPEC_31,MISSING_SPEC,2,MT082,Concept rebuild mapped to Indraprastha & The Maya Sabha (MISSING_SPEC)
+0841,MISSING_SPEC_32,CONCEPT_REBUILD_722,MISSING_SPEC_32,MISSING_SPEC,3,MT125,Concept rebuild mapped to The Game of Dice & The Oath (MISSING_SPEC)
+0842,MISSING_SPEC_33,CONCEPT_REBUILD_722,MISSING_SPEC_33,MISSING_SPEC,4,MT140,"Concept rebuild mapped to Exile, Forest & Penance (MISSING_SPEC)"
+0843,MISSING_SPEC_34,CONCEPT_REBUILD_722,MISSING_SPEC_34,MISSING_SPEC,5,MT175,Concept rebuild mapped to The Peace Mission & Vishvarupa (MISSING_SPEC)
+0844,MISSING_SPEC_35,CONCEPT_REBUILD_722,MISSING_SPEC_35,MISSING_SPEC,6,MT236,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (MISSING_SPEC)
+0845,MISSING_SPEC_36,CONCEPT_REBUILD_722,MISSING_SPEC_36,MISSING_SPEC,7,MT279,Concept rebuild mapped to The War Unleashed (MISSING_SPEC)
+0846,MISSING_SPEC_37,CONCEPT_REBUILD_722,MISSING_SPEC_37,MISSING_SPEC,8,MT324,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (MISSING_SPEC)
+0847,MISSING_SPEC_38,CONCEPT_REBUILD_722,MISSING_SPEC_38,MISSING_SPEC,9,MT353,Concept rebuild mapped to Title Reveal & Post-Credits Button (MISSING_SPEC)
+0848,MISSING_SPEC_39,CONCEPT_REBUILD_722,MISSING_SPEC_39,MISSING_SPEC,0,MT017,Concept rebuild mapped to Cold Open: The Silence Before Dawn (MISSING_SPEC)
+0849,MISSING_SPEC_40,CONCEPT_REBUILD_722,MISSING_SPEC_40,MISSING_SPEC,1,MT048,Concept rebuild mapped to The Bloodline & Hastinapur (MISSING_SPEC)
+0850,MISSING_SPEC_41,CONCEPT_REBUILD_722,MISSING_SPEC_41,MISSING_SPEC,2,MT083,Concept rebuild mapped to Indraprastha & The Maya Sabha (MISSING_SPEC)
+0851,MISSING_SPEC_42,CONCEPT_REBUILD_722,MISSING_SPEC_42,MISSING_SPEC,3,MT126,Concept rebuild mapped to The Game of Dice & The Oath (MISSING_SPEC)
+0852,MISSING_SPEC_43,CONCEPT_REBUILD_722,MISSING_SPEC_43,MISSING_SPEC,4,MT141,"Concept rebuild mapped to Exile, Forest & Penance (MISSING_SPEC)"
+0853,MISSING_SPEC_44,CONCEPT_REBUILD_722,MISSING_SPEC_44,MISSING_SPEC,5,MT176,Concept rebuild mapped to The Peace Mission & Vishvarupa (MISSING_SPEC)
+0854,MISSING_SPEC_45,CONCEPT_REBUILD_722,MISSING_SPEC_45,MISSING_SPEC,6,MT237,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (MISSING_SPEC)
+0855,MISSING_SPEC_46,CONCEPT_REBUILD_722,MISSING_SPEC_46,MISSING_SPEC,7,MT280,Concept rebuild mapped to The War Unleashed (MISSING_SPEC)
+0856,MISSING_SPEC_47,CONCEPT_REBUILD_722,MISSING_SPEC_47,MISSING_SPEC,8,MT325,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (MISSING_SPEC)
+0857,MISSING_SPEC_48,CONCEPT_REBUILD_722,MISSING_SPEC_48,MISSING_SPEC,9,MT354,Concept rebuild mapped to Title Reveal & Post-Credits Button (MISSING_SPEC)
+0858,MISSING_SPEC_49,CONCEPT_REBUILD_722,MISSING_SPEC_49,MISSING_SPEC,0,MT018,Concept rebuild mapped to Cold Open: The Silence Before Dawn (MISSING_SPEC)
+0859,MISSING_SPEC_50,CONCEPT_REBUILD_722,MISSING_SPEC_50,MISSING_SPEC,1,MT049,Concept rebuild mapped to The Bloodline & Hastinapur (MISSING_SPEC)
+0860,MISSING_SPEC_51,CONCEPT_REBUILD_722,MISSING_SPEC_51,MISSING_SPEC,2,MT084,Concept rebuild mapped to Indraprastha & The Maya Sabha (MISSING_SPEC)
+0861,MISSING_SPEC_52,CONCEPT_REBUILD_722,MISSING_SPEC_52,MISSING_SPEC,3,MT127,Concept rebuild mapped to The Game of Dice & The Oath (MISSING_SPEC)
+0862,MISSING_SPEC_53,CONCEPT_REBUILD_722,MISSING_SPEC_53,MISSING_SPEC,4,MT142,"Concept rebuild mapped to Exile, Forest & Penance (MISSING_SPEC)"
+0863,MISSING_SPEC_54,CONCEPT_REBUILD_722,MISSING_SPEC_54,MISSING_SPEC,5,MT177,Concept rebuild mapped to The Peace Mission & Vishvarupa (MISSING_SPEC)
+0864,MISSING_SPEC_55,CONCEPT_REBUILD_722,MISSING_SPEC_55,MISSING_SPEC,6,MT238,Concept rebuild mapped to The Bhagavad Gita on the Battlefield (MISSING_SPEC)
+0865,MISSING_SPEC_56,CONCEPT_REBUILD_722,MISSING_SPEC_56,MISSING_SPEC,7,MT281,Concept rebuild mapped to The War Unleashed (MISSING_SPEC)
+0866,MISSING_SPEC_57,CONCEPT_REBUILD_722,MISSING_SPEC_57,MISSING_SPEC,8,MT326,Concept rebuild mapped to Arjuna vs Karna — Fall of the Sun (MISSING_SPEC)
+0867,MISSING_SPEC_58,CONCEPT_REBUILD_722,MISSING_SPEC_58,MISSING_SPEC,9,MT355,Concept rebuild mapped to Title Reveal & Post-Credits Button (MISSING_SPEC)
+0868,MISSING_SPEC_59,CONCEPT_REBUILD_722,MISSING_SPEC_59,MISSING_SPEC,0,MT019,Concept rebuild mapped to Cold Open: The Silence Before Dawn (MISSING_SPEC)
+0869,MISSING_SPEC_60,CONCEPT_REBUILD_722,MISSING_SPEC_60,MISSING_SPEC,1,MT050,Concept rebuild mapped to The Bloodline & Hastinapur (MISSING_SPEC)
+0870,MISSING_SPEC_61,CONCEPT_REBUILD_722,MISSING_SPEC_61,MISSING_SPEC,2,MT085,Concept rebuild mapped to Indraprastha & The Maya Sabha (MISSING_SPEC)
+0871,MISSING_SPEC_62,CONCEPT_REBUILD_722,MISSING_SPEC_62,MISSING_SPEC,3,MT128,Concept rebuild mapped to The Game of Dice & The Oath (MISSING_SPEC)
+0872,MISSING_SPEC_63,CONCEPT_REBUILD_722,MISSING_SPEC_63,MISSING_SPEC,4,MT143,"Concept rebuild mapped to Exile, Forest & Penance (MISSING_SPEC)"
+0873,NB3-A001,NB3_ASSETS,Gandiva bow,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0874,NB3-A002,NB3_ASSETS,Vijaya bow,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0875,NB3-A003,NB3_ASSETS,Quiver with arrows,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0876,NB3-A004,NB3_ASSETS,Divine arrow,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0877,NB3-A005,NB3_ASSETS,Khanda sword,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0878,NB3-A006,NB3_ASSETS,Talwar sword,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0879,NB3-A007,NB3_ASSETS,Ornate gada,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0880,NB3-A008,NB3_ASSETS,Sudarshana chakra,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0881,NB3-A009,NB3_ASSETS,Vasavi Shakti spear,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0882,NB3-A010,NB3_ASSETS,Trident,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0883,NB3-A011,NB3_ASSETS,Panchajanya conch,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0884,NB3-A012,NB3_ASSETS,Round shield,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0885,NB3-A013,NB3_ASSETS,Brass diya lamp,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0886,NB3-A014,NB3_ASSETS,Mashal torch,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0887,NB3-A015,NB3_ASSETS,Brass kalash,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0888,NB3-A016,NB3_ASSETS,War drum,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0889,NB3-A017,NB3_ASSETS,Dice board,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0890,NB3-A018,NB3_ASSETS,Royal throne,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0891,NB3-A019,NB3_ASSETS,Royal crown,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0892,NB3-A020,NB3_ASSETS,Armour cuirass,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0893,NB3-A021,NB3_ASSETS,Hero war chariot,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0894,NB3-A022,NB3_ASSETS,Spoked chariot wheel,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0895,NB3-A023,NB3_ASSETS,Broken chariot,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0896,NB3-A024,NB3_ASSETS,Kapi-dhvaja banner,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0897,NB3-A025,NB3_ASSETS,Sun banner,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0898,NB3-A026,NB3_ASSETS,War tent,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0899,NB3-A027,NB3_ASSETS,Palanquin,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0900,NB3-A031,NB3_ASSETS,War horse,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0901,NB3-A032,NB3_ASSETS,War elephant,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0902,NB3-A033,NB3_ASSETS,Garuda,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0903,NB3-A034,NB3_ASSETS,Naga serpent,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0904,NB3-A035,NB3_ASSETS,Rakshasa warrior,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0905,NB3-A036,NB3_ASSETS,Peacock,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0906,NB3-A037,NB3_ASSETS,Sacred cow,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0907,NB3-A038,NB3_ASSETS,Deer,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0908,NB3-A041,NB3_ASSETS,Lotus pillar,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0909,NB3-A042,NB3_ASSETS,Sabha pillar,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0910,NB3-A043,NB3_ASSETS,Torana gate,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0911,NB3-A044,NB3_ASSETS,City gate,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0912,NB3-A045,NB3_ASSETS,Gate guardian statue,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0913,NB3-A046,NB3_ASSETS,Shikhara tower,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0914,NB3-A047,NB3_ASSETS,Gopuram,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0915,NB3-A048,NB3_ASSETS,Mandapa,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0916,NB3-A049,NB3_ASSETS,Stepwell,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0917,NB3-A050,NB3_ASSETS,Palace balcony,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0918,NB3-A051,NB3_ASSETS,Battlement wall,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0919,NB3-A052,NB3_ASSETS,Fort tower,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0920,NB3-A053,NB3_ASSETS,Surya chakra window,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0921,NB3-A054,NB3_ASSETS,Throne dais,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0922,NB3-A055,NB3_ASSETS,Stone stairs,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0923,NB3-A056,NB3_ASSETS,Ghat steps,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0924,NB3-A057,NB3_ASSETS,Village hut,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0925,NB3-A058,NB3_ASSETS,Hermitage hut,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0926,NB3-A059,NB3_ASSETS,Fire altar,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0927,NB3-A060,NB3_ASSETS,Stone bridge,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0928,NB3-A061,NB3_ASSETS,Ruined shrine,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0929,NB3-A062,NB3_ASSETS,Broken pillar,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0930,NB3-A063,NB3_ASSETS,Colossal deity statue,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0931,NB3-A064,NB3_ASSETS,Lion statue,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0932,NB3-A065,NB3_ASSETS,Elephant statue,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0933,NB3-A071,NB3_ASSETS,Ancient banyan tree,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0934,NB3-A072,NB3_ASSETS,Shami tree,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0935,NB3-A073,NB3_ASSETS,Peepal tree,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0936,NB3-A074,NB3_ASSETS,Fallen mossy trunk,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0937,NB3-A075,NB3_ASSETS,Fern clump,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0938,NB3-A076,NB3_ASSETS,Lotus pond plants,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0939,NB3-A077,NB3_ASSETS,Rock ridge,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0940,NB3-A078,NB3_ASSETS,Boulder set,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0941,NB3-A079,NB3_ASSETS,Bamboo clump,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0942,NB3-A080,NB3_ASSETS,Kusha grass tuft,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0943,NB3-A081,NB3_ASSETS,Arrow cluster,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0944,NB3-A082,NB3_ASSETS,Fallen shields and spears,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0945,NB3-A083,NB3_ASSETS,Battlefield debris,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0946,NB3-A084,NB3_ASSETS,Kaurava soldier,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0947,NB3-A085,NB3_ASSETS,Pandava archer,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0948,NB3-A086,NB3_ASSETS,Cavalry rider,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0949,NB3-A101,NB3_ASSETS,Bhima's iron gada,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0950,NB3-A102,NB3_ASSETS,Pinaka-style great bow,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0951,NB3-A103,NB3_ASSETS,Short hunting bow,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0952,NB3-A104,NB3_ASSETS,Bundle of plain arrows,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0953,NB3-A105,NB3_ASSETS,War spear,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0954,NB3-A106,NB3_ASSETS,Tomara javelin,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0955,NB3-A107,NB3_ASSETS,Battle axe parashu,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0956,NB3-A108,NB3_ASSETS,Katar push dagger,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0957,NB3-A109,NB3_ASSETS,Chakram throwing ring,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0958,NB3-A110,NB3_ASSETS,Pandava helmet,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0959,NB3-A111,NB3_ASSETS,Kaurava helmet,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0960,NB3-A112,NB3_ASSETS,Arm bracers pair,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0961,NB3-A113,NB3_ASSETS,Kavacha golden armour,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0962,NB3-A114,NB3_ASSETS,Leather lamellar armour,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0963,NB3-A115,NB3_ASSETS,Tall body shield,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0964,NB3-A116,NB3_ASSETS,Weapon rack,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0965,NB3-A117,NB3_ASSETS,Archery target,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0966,NB3-A118,NB3_ASSETS,Wooden fish target,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0967,NB3-A119,NB3_ASSETS,Krishna's chariot,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0968,NB3-A120,NB3_ASSETS,Simple battle chariot,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0969,NB3-A121,NB3_ASSETS,Ox cart,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0970,NB3-A122,NB3_ASSETS,Supply wagon,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0971,NB3-A123,NB3_ASSETS,River boat,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0972,NB3-A124,NB3_ASSETS,Royal barge,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0973,NB3-A125,NB3_ASSETS,Chariot yoke and harness,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0974,NB3-A126,NB3_ASSETS,Elephant howdah,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0975,NB3-A127,NB3_ASSETS,Chariot horse white,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0976,NB3-A128,NB3_ASSETS,Royal elephant,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0977,NB3-A129,NB3_ASSETS,Hanuman flag monkey,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0978,NB3-A130,NB3_ASSETS,Bull Nandi,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0979,NB3-A131,NB3_ASSETS,Cobra,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0980,NB3-A132,NB3_ASSETS,Tiger,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0981,NB3-A133,NB3_ASSETS,Crow,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0982,NB3-A134,NB3_ASSETS,Parrot,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0983,NB3-A135,NB3_ASSETS,Swan,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0984,NB3-A136,NB3_ASSETS,Vulture,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0985,NB3-A137,NB3_ASSETS,Goat,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0986,NB3-A138,NB3_ASSETS,Wild boar,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0987,NB3-A139,NB3_ASSETS,Carved low bed,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0988,NB3-A140,NB3_ASSETS,Bolster cushions set,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0989,NB3-A141,NB3_ASSETS,Low seating platform,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0990,NB3-A142,NB3_ASSETS,Hanging oil lamp,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0991,NB3-A143,NB3_ASSETS,Standing lamp deepastambha,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0992,NB3-A144,NB3_ASSETS,Incense burner,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0993,NB3-A145,NB3_ASSETS,Royal fly whisk chamara,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0994,NB3-A146,NB3_ASSETS,Royal parasol chhatra,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0995,NB3-A147,NB3_ASSETS,Brass water pot lota,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0996,NB3-A148,NB3_ASSETS,Clay pot set,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0997,NB3-A149,NB3_ASSETS,Jewellery box,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0998,NB3-A150,NB3_ASSETS,Mirror on stand,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+0999,NB3-A151,NB3_ASSETS,Palm-leaf manuscript,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1000,NB3-A152,NB3_ASSETS,Writing desk,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1001,NB3-A153,NB3_ASSETS,Royal food platter,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1002,NB3-A154,NB3_ASSETS,Wine and water jugs,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1003,NB3-A155,NB3_ASSETS,Veena,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1004,NB3-A156,NB3_ASSETS,Bansuri flute,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1005,NB3-A157,NB3_ASSETS,Mridanga drum,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1006,NB3-A158,NB3_ASSETS,Bronze bell,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1007,NB3-A159,NB3_ASSETS,Conch with stand,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1008,NB3-A160,NB3_ASSETS,Puja plate,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1009,NB3-A161,NB3_ASSETS,Yajna ladle and vessels,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1010,NB3-A162,NB3_ASSETS,Flower garland,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1011,NB3-A163,NB3_ASSETS,Kamandalu,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1012,NB3-A164,NB3_ASSETS,Sage's staff,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1013,NB3-A165,NB3_ASSETS,Prayer beads,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1014,NB3-A166,NB3_ASSETS,Carved wall panel,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1015,NB3-A167,NB3_ASSETS,Jali screen,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1016,NB3-A168,NB3_ASSETS,Palace door,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1017,NB3-A169,NB3_ASSETS,Chhatri pavilion,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1018,NB3-A170,NB3_ASSETS,Temple bell arch,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1019,NB3-A171,NB3_ASSETS,Palace fountain,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1020,NB3-A172,NB3_ASSETS,Courtyard tulsi planter,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1021,NB3-A173,NB3_ASSETS,Wooden palisade section,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1022,NB3-A174,NB3_ASSETS,Watchtower,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1023,NB3-A175,NB3_ASSETS,Well with pulley,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1024,NB3-A176,NB3_ASSETS,Market stall,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1025,NB3-A177,NB3_ASSETS,Thatched cowshed,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1026,NB3-A178,NB3_ASSETS,Rock-cut cave entrance,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1027,NB3-A179,NB3_ASSETS,Dwaraka sea gate,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1028,NB3-A180,NB3_ASSETS,Lighthouse beacon tower,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1029,NB3-A181,NB3_ASSETS,Coconut palm,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1030,NB3-A182,NB3_ASSETS,Mango tree,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1031,NB3-A183,NB3_ASSETS,Ashoka tree,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1032,NB3-A184,NB3_ASSETS,Deodar cedar,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1033,NB3-A185,NB3_ASSETS,Dead battlefield tree,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1034,NB3-A186,NB3_ASSETS,Lotus flowers cluster,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1035,NB3-A187,NB3_ASSETS,Reed bed,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1036,NB3-A188,NB3_ASSETS,Flowering creeper,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1037,NB3-A189,NB3_ASSETS,Himalayan rock outcrop,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1038,NB3-A190,NB3_ASSETS,River stones,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1039,NB3-A191,NB3_ASSETS,Broken bow and arrows,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1040,NB3-A192,NB3_ASSETS,Fallen banner,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1041,NB3-A193,NB3_ASSETS,Abandoned helmet and armour pile,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1042,NB3-A194,NB3_ASSETS,Camp fire pit,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1043,NB3-A195,NB3_ASSETS,Army cooking pot,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1044,NB3-A196,NB3_ASSETS,Command table,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1045,NB3-A197,NB3_ASSETS,Arrow-stuck shield,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1046,NB3-A198,NB3_ASSETS,Bed of arrows,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1047,NB3-A199,NB3_ASSETS,Signal drum tower,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1048,NB3-A200,NB3_ASSETS,Water skins and sacks,PROMPT_READY,-,-,TRELLIS.2 1:1 2K isolated asset prompt
+1049,WLD-VYC-W1,WORLD_22_PROMPTS,VYC: Establishing wide (the locked look),PROMPT_READY,-,-,"Vyasa's hermitage Ep 1, The Scribe"
+1050,WLD-VYC-W2,WORLD_22_PROMPTS,VYC: Numbered plan (for the level layout),PROMPT_READY,-,-,"Vyasa's hermitage Ep 1, The Scribe"
+1051,WLD-VYC-W3,WORLD_22_PROMPTS,VYC: Eye-level mid,PROMPT_READY,-,-,"Vyasa's hermitage Ep 1, The Scribe"
+1052,WLD-VYC-W4,WORLD_22_PROMPTS,VYC: Hero detail,PROMPT_READY,-,-,"Vyasa's hermitage Ep 1, The Scribe"
+1053,WLD-VYC-W5,WORLD_22_PROMPTS,VYC: Interior or second location,PROMPT_READY,-,-,"Vyasa's hermitage Ep 1, The Scribe"
+1054,WLD-VYC-W6,WORLD_22_PROMPTS,VYC: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,"Vyasa's hermitage Ep 1, The Scribe"
+1055,WLD-VYC-W7,WORLD_22_PROMPTS,VYC: Kit sheet (for 3D modelling),PROMPT_READY,-,-,"Vyasa's hermitage Ep 1, The Scribe"
+1056,WLD-VYC-W8,WORLD_22_PROMPTS,"VYC: Far background plate (matte, no foreground)",PROMPT_READY,-,-,"Vyasa's hermitage Ep 1, The Scribe"
+1057,WLD-KNV-W1,WORLD_22_PROMPTS,KNV: Establishing wide (the locked look),PROMPT_READY,-,-,"Kanva's hermitage Ep 1, Shakuntala"
+1058,WLD-KNV-W2,WORLD_22_PROMPTS,KNV: Numbered plan (for the level layout),PROMPT_READY,-,-,"Kanva's hermitage Ep 1, Shakuntala"
+1059,WLD-KNV-W3,WORLD_22_PROMPTS,KNV: Eye-level mid,PROMPT_READY,-,-,"Kanva's hermitage Ep 1, Shakuntala"
+1060,WLD-KNV-W4,WORLD_22_PROMPTS,KNV: Hero detail,PROMPT_READY,-,-,"Kanva's hermitage Ep 1, Shakuntala"
+1061,WLD-KNV-W5,WORLD_22_PROMPTS,KNV: Interior or second location,PROMPT_READY,-,-,"Kanva's hermitage Ep 1, Shakuntala"
+1062,WLD-KNV-W6,WORLD_22_PROMPTS,KNV: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,"Kanva's hermitage Ep 1, Shakuntala"
+1063,WLD-KNV-W7,WORLD_22_PROMPTS,KNV: Kit sheet (for 3D modelling),PROMPT_READY,-,-,"Kanva's hermitage Ep 1, Shakuntala"
+1064,WLD-KNV-W8,WORLD_22_PROMPTS,"KNV: Far background plate (matte, no foreground)",PROMPT_READY,-,-,"Kanva's hermitage Ep 1, Shakuntala"
+1065,WLD-HST-W1,WORLD_22_PROMPTS,HST: Establishing wide (the locked look),PROMPT_READY,-,-,"Hastinapur, royal capital Eps 2-5, 9-10, 16, 24"
+1066,WLD-HST-W2,WORLD_22_PROMPTS,HST: Numbered plan (for the level layout),PROMPT_READY,-,-,"Hastinapur, royal capital Eps 2-5, 9-10, 16, 24"
+1067,WLD-HST-W3,WORLD_22_PROMPTS,HST: Eye-level mid,PROMPT_READY,-,-,"Hastinapur, royal capital Eps 2-5, 9-10, 16, 24"
+1068,WLD-HST-W4,WORLD_22_PROMPTS,HST: Hero detail,PROMPT_READY,-,-,"Hastinapur, royal capital Eps 2-5, 9-10, 16, 24"
+1069,WLD-HST-W5,WORLD_22_PROMPTS,HST: Interior or second location,PROMPT_READY,-,-,"Hastinapur, royal capital Eps 2-5, 9-10, 16, 24"
+1070,WLD-HST-W6,WORLD_22_PROMPTS,HST: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,"Hastinapur, royal capital Eps 2-5, 9-10, 16, 24"
+1071,WLD-HST-W7,WORLD_22_PROMPTS,HST: Kit sheet (for 3D modelling),PROMPT_READY,-,-,"Hastinapur, royal capital Eps 2-5, 9-10, 16, 24"
+1072,WLD-HST-W8,WORLD_22_PROMPTS,"HST: Far background plate (matte, no foreground)",PROMPT_READY,-,-,"Hastinapur, royal capital Eps 2-5, 9-10, 16, 24"
+1073,WLD-GNG-W1,WORLD_22_PROMPTS,GNG: Establishing wide (the locked look),PROMPT_READY,-,-,"Ganga riverbank Ep 2, The River and the Vow"
+1074,WLD-GNG-W2,WORLD_22_PROMPTS,GNG: Numbered plan (for the level layout),PROMPT_READY,-,-,"Ganga riverbank Ep 2, The River and the Vow"
+1075,WLD-GNG-W3,WORLD_22_PROMPTS,GNG: Eye-level mid,PROMPT_READY,-,-,"Ganga riverbank Ep 2, The River and the Vow"
+1076,WLD-GNG-W4,WORLD_22_PROMPTS,GNG: Hero detail,PROMPT_READY,-,-,"Ganga riverbank Ep 2, The River and the Vow"
+1077,WLD-GNG-W5,WORLD_22_PROMPTS,GNG: Interior or second location,PROMPT_READY,-,-,"Ganga riverbank Ep 2, The River and the Vow"
+1078,WLD-GNG-W6,WORLD_22_PROMPTS,GNG: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,"Ganga riverbank Ep 2, The River and the Vow"
+1079,WLD-GNG-W7,WORLD_22_PROMPTS,GNG: Kit sheet (for 3D modelling),PROMPT_READY,-,-,"Ganga riverbank Ep 2, The River and the Vow"
+1080,WLD-GNG-W8,WORLD_22_PROMPTS,"GNG: Far background plate (matte, no foreground)",PROMPT_READY,-,-,"Ganga riverbank Ep 2, The River and the Vow"
+1081,WLD-KSH-W1,WORLD_22_PROMPTS,KSH: Establishing wide (the locked look),PROMPT_READY,-,-,Kashi swayamvara hall Ep 3
+1082,WLD-KSH-W2,WORLD_22_PROMPTS,KSH: Numbered plan (for the level layout),PROMPT_READY,-,-,Kashi swayamvara hall Ep 3
+1083,WLD-KSH-W3,WORLD_22_PROMPTS,KSH: Eye-level mid,PROMPT_READY,-,-,Kashi swayamvara hall Ep 3
+1084,WLD-KSH-W4,WORLD_22_PROMPTS,KSH: Hero detail,PROMPT_READY,-,-,Kashi swayamvara hall Ep 3
+1085,WLD-KSH-W5,WORLD_22_PROMPTS,KSH: Interior or second location,PROMPT_READY,-,-,Kashi swayamvara hall Ep 3
+1086,WLD-KSH-W6,WORLD_22_PROMPTS,KSH: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,Kashi swayamvara hall Ep 3
+1087,WLD-KSH-W7,WORLD_22_PROMPTS,KSH: Kit sheet (for 3D modelling),PROMPT_READY,-,-,Kashi swayamvara hall Ep 3
+1088,WLD-KSH-W8,WORLD_22_PROMPTS,"KSH: Far background plate (matte, no foreground)",PROMPT_READY,-,-,Kashi swayamvara hall Ep 3
+1089,WLD-ARN-W1,WORLD_22_PROMPTS,ARN: Establishing wide (the locked look),PROMPT_READY,-,-,"Tournament arena Ep 5, The Tournament"
+1090,WLD-ARN-W2,WORLD_22_PROMPTS,ARN: Numbered plan (for the level layout),PROMPT_READY,-,-,"Tournament arena Ep 5, The Tournament"
+1091,WLD-ARN-W3,WORLD_22_PROMPTS,ARN: Eye-level mid,PROMPT_READY,-,-,"Tournament arena Ep 5, The Tournament"
+1092,WLD-ARN-W4,WORLD_22_PROMPTS,ARN: Hero detail,PROMPT_READY,-,-,"Tournament arena Ep 5, The Tournament"
+1093,WLD-ARN-W5,WORLD_22_PROMPTS,ARN: Interior or second location,PROMPT_READY,-,-,"Tournament arena Ep 5, The Tournament"
+1094,WLD-ARN-W6,WORLD_22_PROMPTS,ARN: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,"Tournament arena Ep 5, The Tournament"
+1095,WLD-ARN-W7,WORLD_22_PROMPTS,ARN: Kit sheet (for 3D modelling),PROMPT_READY,-,-,"Tournament arena Ep 5, The Tournament"
+1096,WLD-ARN-W8,WORLD_22_PROMPTS,"ARN: Far background plate (matte, no foreground)",PROMPT_READY,-,-,"Tournament arena Ep 5, The Tournament"
+1097,WLD-VNV-W1,WORLD_22_PROMPTS,VNV: Establishing wide (the locked look),PROMPT_READY,-,-,"Varanavata, house of lac Ep 6"
+1098,WLD-VNV-W2,WORLD_22_PROMPTS,VNV: Numbered plan (for the level layout),PROMPT_READY,-,-,"Varanavata, house of lac Ep 6"
+1099,WLD-VNV-W3,WORLD_22_PROMPTS,VNV: Eye-level mid,PROMPT_READY,-,-,"Varanavata, house of lac Ep 6"
+1100,WLD-VNV-W4,WORLD_22_PROMPTS,VNV: Hero detail,PROMPT_READY,-,-,"Varanavata, house of lac Ep 6"
+1101,WLD-VNV-W5,WORLD_22_PROMPTS,VNV: Interior or second location,PROMPT_READY,-,-,"Varanavata, house of lac Ep 6"
+1102,WLD-VNV-W6,WORLD_22_PROMPTS,VNV: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,"Varanavata, house of lac Ep 6"
+1103,WLD-VNV-W7,WORLD_22_PROMPTS,VNV: Kit sheet (for 3D modelling),PROMPT_READY,-,-,"Varanavata, house of lac Ep 6"
+1104,WLD-VNV-W8,WORLD_22_PROMPTS,"VNV: Far background plate (matte, no foreground)",PROMPT_READY,-,-,"Varanavata, house of lac Ep 6"
+1105,WLD-PNC-W1,WORLD_22_PROMPTS,PNC: Establishing wide (the locked look),PROMPT_READY,-,-,"Kampilya, Drupada's swayamvara Ep 7"
+1106,WLD-PNC-W2,WORLD_22_PROMPTS,PNC: Numbered plan (for the level layout),PROMPT_READY,-,-,"Kampilya, Drupada's swayamvara Ep 7"
+1107,WLD-PNC-W3,WORLD_22_PROMPTS,PNC: Eye-level mid,PROMPT_READY,-,-,"Kampilya, Drupada's swayamvara Ep 7"
+1108,WLD-PNC-W4,WORLD_22_PROMPTS,PNC: Hero detail,PROMPT_READY,-,-,"Kampilya, Drupada's swayamvara Ep 7"
+1109,WLD-PNC-W5,WORLD_22_PROMPTS,PNC: Interior or second location,PROMPT_READY,-,-,"Kampilya, Drupada's swayamvara Ep 7"
+1110,WLD-PNC-W6,WORLD_22_PROMPTS,PNC: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,"Kampilya, Drupada's swayamvara Ep 7"
+1111,WLD-PNC-W7,WORLD_22_PROMPTS,PNC: Kit sheet (for 3D modelling),PROMPT_READY,-,-,"Kampilya, Drupada's swayamvara Ep 7"
+1112,WLD-PNC-W8,WORLD_22_PROMPTS,"PNC: Far background plate (matte, no foreground)",PROMPT_READY,-,-,"Kampilya, Drupada's swayamvara Ep 7"
+1113,WLD-KHD-W1,WORLD_22_PROMPTS,KHD: Establishing wide (the locked look),PROMPT_READY,-,-,Khandava forest and the burning Ep 8
+1114,WLD-KHD-W2,WORLD_22_PROMPTS,KHD: Numbered plan (for the level layout),PROMPT_READY,-,-,Khandava forest and the burning Ep 8
+1115,WLD-KHD-W3,WORLD_22_PROMPTS,KHD: Eye-level mid,PROMPT_READY,-,-,Khandava forest and the burning Ep 8
+1116,WLD-KHD-W4,WORLD_22_PROMPTS,KHD: Hero detail,PROMPT_READY,-,-,Khandava forest and the burning Ep 8
+1117,WLD-KHD-W5,WORLD_22_PROMPTS,KHD: Interior or second location,PROMPT_READY,-,-,Khandava forest and the burning Ep 8
+1118,WLD-KHD-W6,WORLD_22_PROMPTS,KHD: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,Khandava forest and the burning Ep 8
+1119,WLD-KHD-W7,WORLD_22_PROMPTS,KHD: Kit sheet (for 3D modelling),PROMPT_READY,-,-,Khandava forest and the burning Ep 8
+1120,WLD-KHD-W8,WORLD_22_PROMPTS,"KHD: Far background plate (matte, no foreground)",PROMPT_READY,-,-,Khandava forest and the burning Ep 8
+1121,WLD-IND-W1,WORLD_22_PROMPTS,IND: Establishing wide (the locked look),PROMPT_READY,-,-,Indraprastha Eps 8-10
+1122,WLD-IND-W2,WORLD_22_PROMPTS,IND: Numbered plan (for the level layout),PROMPT_READY,-,-,Indraprastha Eps 8-10
+1123,WLD-IND-W3,WORLD_22_PROMPTS,IND: Eye-level mid,PROMPT_READY,-,-,Indraprastha Eps 8-10
+1124,WLD-IND-W4,WORLD_22_PROMPTS,IND: Hero detail,PROMPT_READY,-,-,Indraprastha Eps 8-10
+1125,WLD-IND-W5,WORLD_22_PROMPTS,IND: Interior or second location,PROMPT_READY,-,-,Indraprastha Eps 8-10
+1126,WLD-IND-W6,WORLD_22_PROMPTS,IND: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,Indraprastha Eps 8-10
+1127,WLD-IND-W7,WORLD_22_PROMPTS,IND: Kit sheet (for 3D modelling),PROMPT_READY,-,-,Indraprastha Eps 8-10
+1128,WLD-IND-W8,WORLD_22_PROMPTS,"IND: Far background plate (matte, no foreground)",PROMPT_READY,-,-,Indraprastha Eps 8-10
+1129,WLD-MYS-W1,WORLD_22_PROMPTS,MYS: Establishing wide (the locked look),PROMPT_READY,-,-,Maya Sabha and the dice hall Eps 9-10
+1130,WLD-MYS-W2,WORLD_22_PROMPTS,MYS: Numbered plan (for the level layout),PROMPT_READY,-,-,Maya Sabha and the dice hall Eps 9-10
+1131,WLD-MYS-W3,WORLD_22_PROMPTS,MYS: Eye-level mid,PROMPT_READY,-,-,Maya Sabha and the dice hall Eps 9-10
+1132,WLD-MYS-W4,WORLD_22_PROMPTS,MYS: Hero detail,PROMPT_READY,-,-,Maya Sabha and the dice hall Eps 9-10
+1133,WLD-MYS-W5,WORLD_22_PROMPTS,MYS: Interior or second location,PROMPT_READY,-,-,Maya Sabha and the dice hall Eps 9-10
+1134,WLD-MYS-W6,WORLD_22_PROMPTS,MYS: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,Maya Sabha and the dice hall Eps 9-10
+1135,WLD-MYS-W7,WORLD_22_PROMPTS,MYS: Kit sheet (for 3D modelling),PROMPT_READY,-,-,Maya Sabha and the dice hall Eps 9-10
+1136,WLD-MYS-W8,WORLD_22_PROMPTS,"MYS: Far background plate (matte, no foreground)",PROMPT_READY,-,-,Maya Sabha and the dice hall Eps 9-10
+1137,WLD-DWK-W1,WORLD_22_PROMPTS,DWK: Establishing wide (the locked look),PROMPT_READY,-,-,"Dwaraka, the sea city Eps 8, 16"
+1138,WLD-DWK-W2,WORLD_22_PROMPTS,DWK: Numbered plan (for the level layout),PROMPT_READY,-,-,"Dwaraka, the sea city Eps 8, 16"
+1139,WLD-DWK-W3,WORLD_22_PROMPTS,DWK: Eye-level mid,PROMPT_READY,-,-,"Dwaraka, the sea city Eps 8, 16"
+1140,WLD-DWK-W4,WORLD_22_PROMPTS,DWK: Hero detail,PROMPT_READY,-,-,"Dwaraka, the sea city Eps 8, 16"
+1141,WLD-DWK-W5,WORLD_22_PROMPTS,DWK: Interior or second location,PROMPT_READY,-,-,"Dwaraka, the sea city Eps 8, 16"
+1142,WLD-DWK-W6,WORLD_22_PROMPTS,DWK: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,"Dwaraka, the sea city Eps 8, 16"
+1143,WLD-DWK-W7,WORLD_22_PROMPTS,DWK: Kit sheet (for 3D modelling),PROMPT_READY,-,-,"Dwaraka, the sea city Eps 8, 16"
+1144,WLD-DWK-W8,WORLD_22_PROMPTS,"DWK: Far background plate (matte, no foreground)",PROMPT_READY,-,-,"Dwaraka, the sea city Eps 8, 16"
+1145,WLD-KMY-W1,WORLD_22_PROMPTS,KMY: Establishing wide (the locked look),PROMPT_READY,-,-,Forests of exile Eps 11-14
+1146,WLD-KMY-W2,WORLD_22_PROMPTS,KMY: Numbered plan (for the level layout),PROMPT_READY,-,-,Forests of exile Eps 11-14
+1147,WLD-KMY-W3,WORLD_22_PROMPTS,KMY: Eye-level mid,PROMPT_READY,-,-,Forests of exile Eps 11-14
+1148,WLD-KMY-W4,WORLD_22_PROMPTS,KMY: Hero detail,PROMPT_READY,-,-,Forests of exile Eps 11-14
+1149,WLD-KMY-W5,WORLD_22_PROMPTS,KMY: Interior or second location,PROMPT_READY,-,-,Forests of exile Eps 11-14
+1150,WLD-KMY-W6,WORLD_22_PROMPTS,KMY: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,Forests of exile Eps 11-14
+1151,WLD-KMY-W7,WORLD_22_PROMPTS,KMY: Kit sheet (for 3D modelling),PROMPT_READY,-,-,Forests of exile Eps 11-14
+1152,WLD-KMY-W8,WORLD_22_PROMPTS,"KMY: Far background plate (matte, no foreground)",PROMPT_READY,-,-,Forests of exile Eps 11-14
+1153,WLD-HIM-W1,WORLD_22_PROMPTS,HIM: Establishing wide (the locked look),PROMPT_READY,-,-,The high Himalaya Eps 11 and 13
+1154,WLD-HIM-W2,WORLD_22_PROMPTS,HIM: Numbered plan (for the level layout),PROMPT_READY,-,-,The high Himalaya Eps 11 and 13
+1155,WLD-HIM-W3,WORLD_22_PROMPTS,HIM: Eye-level mid,PROMPT_READY,-,-,The high Himalaya Eps 11 and 13
+1156,WLD-HIM-W4,WORLD_22_PROMPTS,HIM: Hero detail,PROMPT_READY,-,-,The high Himalaya Eps 11 and 13
+1157,WLD-HIM-W5,WORLD_22_PROMPTS,HIM: Interior or second location,PROMPT_READY,-,-,The high Himalaya Eps 11 and 13
+1158,WLD-HIM-W6,WORLD_22_PROMPTS,HIM: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,The high Himalaya Eps 11 and 13
+1159,WLD-HIM-W7,WORLD_22_PROMPTS,HIM: Kit sheet (for 3D modelling),PROMPT_READY,-,-,The high Himalaya Eps 11 and 13
+1160,WLD-HIM-W8,WORLD_22_PROMPTS,"HIM: Far background plate (matte, no foreground)",PROMPT_READY,-,-,The high Himalaya Eps 11 and 13
+1161,WLD-NSD-W1,WORLD_22_PROMPTS,NSD: Establishing wide (the locked look),PROMPT_READY,-,-,"Nishadha and Vidarbha Ep 12, Nala and Damayanti"
+1162,WLD-NSD-W2,WORLD_22_PROMPTS,NSD: Numbered plan (for the level layout),PROMPT_READY,-,-,"Nishadha and Vidarbha Ep 12, Nala and Damayanti"
+1163,WLD-NSD-W3,WORLD_22_PROMPTS,NSD: Eye-level mid,PROMPT_READY,-,-,"Nishadha and Vidarbha Ep 12, Nala and Damayanti"
+1164,WLD-NSD-W4,WORLD_22_PROMPTS,NSD: Hero detail,PROMPT_READY,-,-,"Nishadha and Vidarbha Ep 12, Nala and Damayanti"
+1165,WLD-NSD-W5,WORLD_22_PROMPTS,NSD: Interior or second location,PROMPT_READY,-,-,"Nishadha and Vidarbha Ep 12, Nala and Damayanti"
+1166,WLD-NSD-W6,WORLD_22_PROMPTS,NSD: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,"Nishadha and Vidarbha Ep 12, Nala and Damayanti"
+1167,WLD-NSD-W7,WORLD_22_PROMPTS,NSD: Kit sheet (for 3D modelling),PROMPT_READY,-,-,"Nishadha and Vidarbha Ep 12, Nala and Damayanti"
+1168,WLD-NSD-W8,WORLD_22_PROMPTS,"NSD: Far background plate (matte, no foreground)",PROMPT_READY,-,-,"Nishadha and Vidarbha Ep 12, Nala and Damayanti"
+1169,WLD-SAV-W1,WORLD_22_PROMPTS,SAV: Establishing wide (the locked look),PROMPT_READY,-,-,Savitri's forest and Yama's road Ep 14
+1170,WLD-SAV-W2,WORLD_22_PROMPTS,SAV: Numbered plan (for the level layout),PROMPT_READY,-,-,Savitri's forest and Yama's road Ep 14
+1171,WLD-SAV-W3,WORLD_22_PROMPTS,SAV: Eye-level mid,PROMPT_READY,-,-,Savitri's forest and Yama's road Ep 14
+1172,WLD-SAV-W4,WORLD_22_PROMPTS,SAV: Hero detail,PROMPT_READY,-,-,Savitri's forest and Yama's road Ep 14
+1173,WLD-SAV-W5,WORLD_22_PROMPTS,SAV: Interior or second location,PROMPT_READY,-,-,Savitri's forest and Yama's road Ep 14
+1174,WLD-SAV-W6,WORLD_22_PROMPTS,SAV: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,Savitri's forest and Yama's road Ep 14
+1175,WLD-SAV-W7,WORLD_22_PROMPTS,SAV: Kit sheet (for 3D modelling),PROMPT_READY,-,-,Savitri's forest and Yama's road Ep 14
+1176,WLD-SAV-W8,WORLD_22_PROMPTS,"SAV: Far background plate (matte, no foreground)",PROMPT_READY,-,-,Savitri's forest and Yama's road Ep 14
+1177,WLD-MTS-W1,WORLD_22_PROMPTS,MTS: Establishing wide (the locked look),PROMPT_READY,-,-,"Virata's Matsya palace Ep 15, The Year in Disguise"
+1178,WLD-MTS-W2,WORLD_22_PROMPTS,MTS: Numbered plan (for the level layout),PROMPT_READY,-,-,"Virata's Matsya palace Ep 15, The Year in Disguise"
+1179,WLD-MTS-W3,WORLD_22_PROMPTS,MTS: Eye-level mid,PROMPT_READY,-,-,"Virata's Matsya palace Ep 15, The Year in Disguise"
+1180,WLD-MTS-W4,WORLD_22_PROMPTS,MTS: Hero detail,PROMPT_READY,-,-,"Virata's Matsya palace Ep 15, The Year in Disguise"
+1181,WLD-MTS-W5,WORLD_22_PROMPTS,MTS: Interior or second location,PROMPT_READY,-,-,"Virata's Matsya palace Ep 15, The Year in Disguise"
+1182,WLD-MTS-W6,WORLD_22_PROMPTS,MTS: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,"Virata's Matsya palace Ep 15, The Year in Disguise"
+1183,WLD-MTS-W7,WORLD_22_PROMPTS,MTS: Kit sheet (for 3D modelling),PROMPT_READY,-,-,"Virata's Matsya palace Ep 15, The Year in Disguise"
+1184,WLD-MTS-W8,WORLD_22_PROMPTS,"MTS: Far background plate (matte, no foreground)",PROMPT_READY,-,-,"Virata's Matsya palace Ep 15, The Year in Disguise"
+1185,WLD-KRK-W1,WORLD_22_PROMPTS,KRK: Establishing wide (the locked look),PROMPT_READY,-,-,"Kurukshetra battlefield Eps 17-22, the teaser"
+1186,WLD-KRK-W2,WORLD_22_PROMPTS,KRK: Numbered plan (for the level layout),PROMPT_READY,-,-,"Kurukshetra battlefield Eps 17-22, the teaser"
+1187,WLD-KRK-W3,WORLD_22_PROMPTS,KRK: Eye-level mid,PROMPT_READY,-,-,"Kurukshetra battlefield Eps 17-22, the teaser"
+1188,WLD-KRK-W4,WORLD_22_PROMPTS,KRK: Hero detail,PROMPT_READY,-,-,"Kurukshetra battlefield Eps 17-22, the teaser"
+1189,WLD-KRK-W5,WORLD_22_PROMPTS,KRK: Interior or second location,PROMPT_READY,-,-,"Kurukshetra battlefield Eps 17-22, the teaser"
+1190,WLD-KRK-W6,WORLD_22_PROMPTS,KRK: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,"Kurukshetra battlefield Eps 17-22, the teaser"
+1191,WLD-KRK-W7,WORLD_22_PROMPTS,KRK: Kit sheet (for 3D modelling),PROMPT_READY,-,-,"Kurukshetra battlefield Eps 17-22, the teaser"
+1192,WLD-KRK-W8,WORLD_22_PROMPTS,"KRK: Far background plate (matte, no foreground)",PROMPT_READY,-,-,"Kurukshetra battlefield Eps 17-22, the teaser"
+1193,WLD-CMP-W1,WORLD_22_PROMPTS,CMP: Establishing wide (the locked look),PROMPT_READY,-,-,"War camps by night Eps 18-20, 23"
+1194,WLD-CMP-W2,WORLD_22_PROMPTS,CMP: Numbered plan (for the level layout),PROMPT_READY,-,-,"War camps by night Eps 18-20, 23"
+1195,WLD-CMP-W3,WORLD_22_PROMPTS,CMP: Eye-level mid,PROMPT_READY,-,-,"War camps by night Eps 18-20, 23"
+1196,WLD-CMP-W4,WORLD_22_PROMPTS,CMP: Hero detail,PROMPT_READY,-,-,"War camps by night Eps 18-20, 23"
+1197,WLD-CMP-W5,WORLD_22_PROMPTS,CMP: Interior or second location,PROMPT_READY,-,-,"War camps by night Eps 18-20, 23"
+1198,WLD-CMP-W6,WORLD_22_PROMPTS,CMP: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,"War camps by night Eps 18-20, 23"
+1199,WLD-CMP-W7,WORLD_22_PROMPTS,CMP: Kit sheet (for 3D modelling),PROMPT_READY,-,-,"War camps by night Eps 18-20, 23"
+1200,WLD-CMP-W8,WORLD_22_PROMPTS,"CMP: Far background plate (matte, no foreground)",PROMPT_READY,-,-,"War camps by night Eps 18-20, 23"
+1201,WLD-DVL-W1,WORLD_22_PROMPTS,DVL: Establishing wide (the locked look),PROMPT_READY,-,-,"Dvaipayana lake Ep 22, The Mace"
+1202,WLD-DVL-W2,WORLD_22_PROMPTS,DVL: Numbered plan (for the level layout),PROMPT_READY,-,-,"Dvaipayana lake Ep 22, The Mace"
+1203,WLD-DVL-W3,WORLD_22_PROMPTS,DVL: Eye-level mid,PROMPT_READY,-,-,"Dvaipayana lake Ep 22, The Mace"
+1204,WLD-DVL-W4,WORLD_22_PROMPTS,DVL: Hero detail,PROMPT_READY,-,-,"Dvaipayana lake Ep 22, The Mace"
+1205,WLD-DVL-W5,WORLD_22_PROMPTS,DVL: Interior or second location,PROMPT_READY,-,-,"Dvaipayana lake Ep 22, The Mace"
+1206,WLD-DVL-W6,WORLD_22_PROMPTS,DVL: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,"Dvaipayana lake Ep 22, The Mace"
+1207,WLD-DVL-W7,WORLD_22_PROMPTS,DVL: Kit sheet (for 3D modelling),PROMPT_READY,-,-,"Dvaipayana lake Ep 22, The Mace"
+1208,WLD-DVL-W8,WORLD_22_PROMPTS,"DVL: Far background plate (matte, no foreground)",PROMPT_READY,-,-,"Dvaipayana lake Ep 22, The Mace"
+1209,WLD-CSM-W1,WORLD_22_PROMPTS,CSM: Establishing wide (the locked look),PROMPT_READY,-,-,"Cosmic: Vishvarupa, Vyasa's vision, Svarga Eps 16-17 and later"
+1210,WLD-CSM-W2,WORLD_22_PROMPTS,CSM: Numbered plan (for the level layout),PROMPT_READY,-,-,"Cosmic: Vishvarupa, Vyasa's vision, Svarga Eps 16-17 and later"
+1211,WLD-CSM-W3,WORLD_22_PROMPTS,CSM: Eye-level mid,PROMPT_READY,-,-,"Cosmic: Vishvarupa, Vyasa's vision, Svarga Eps 16-17 and later"
+1212,WLD-CSM-W4,WORLD_22_PROMPTS,CSM: Hero detail,PROMPT_READY,-,-,"Cosmic: Vishvarupa, Vyasa's vision, Svarga Eps 16-17 and later"
+1213,WLD-CSM-W5,WORLD_22_PROMPTS,CSM: Interior or second location,PROMPT_READY,-,-,"Cosmic: Vishvarupa, Vyasa's vision, Svarga Eps 16-17 and later"
+1214,WLD-CSM-W6,WORLD_22_PROMPTS,CSM: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,"Cosmic: Vishvarupa, Vyasa's vision, Svarga Eps 16-17 and later"
+1215,WLD-CSM-W7,WORLD_22_PROMPTS,CSM: Kit sheet (for 3D modelling),PROMPT_READY,-,-,"Cosmic: Vishvarupa, Vyasa's vision, Svarga Eps 16-17 and later"
+1216,WLD-CSM-W8,WORLD_22_PROMPTS,"CSM: Far background plate (matte, no foreground)",PROMPT_READY,-,-,"Cosmic: Vishvarupa, Vyasa's vision, Svarga Eps 16-17 and later"
+1217,WLD-VRN-W1,WORLD_22_PROMPTS,VRN: Establishing wide (the locked look),PROMPT_READY,-,-,Vrindavan by moonlight Later (flashbacks)
+1218,WLD-VRN-W2,WORLD_22_PROMPTS,VRN: Numbered plan (for the level layout),PROMPT_READY,-,-,Vrindavan by moonlight Later (flashbacks)
+1219,WLD-VRN-W3,WORLD_22_PROMPTS,VRN: Eye-level mid,PROMPT_READY,-,-,Vrindavan by moonlight Later (flashbacks)
+1220,WLD-VRN-W4,WORLD_22_PROMPTS,VRN: Hero detail,PROMPT_READY,-,-,Vrindavan by moonlight Later (flashbacks)
+1221,WLD-VRN-W5,WORLD_22_PROMPTS,VRN: Interior or second location,PROMPT_READY,-,-,Vrindavan by moonlight Later (flashbacks)
+1222,WLD-VRN-W6,WORLD_22_PROMPTS,VRN: Lighting variant (paste W1 as an attachment first),PROMPT_READY,-,-,Vrindavan by moonlight Later (flashbacks)
+1223,WLD-VRN-W7,WORLD_22_PROMPTS,VRN: Kit sheet (for 3D modelling),PROMPT_READY,-,-,Vrindavan by moonlight Later (flashbacks)
+1224,WLD-VRN-W8,WORLD_22_PROMPTS,"VRN: Far background plate (matte, no foreground)",PROMPT_READY,-,-,Vrindavan by moonlight Later (flashbacks)
+1225,ACT-00,ACT_KEYFRAMES_10,Cold Open: Chariots at Dawn,APPROVED,0,ACT0,Nano Banana 3 approved 15-min trailer keyframe
+1226,ACT-01,ACT_KEYFRAMES_10,Hastinapur & Oath of Bhishma,APPROVED,1,ACT1,Nano Banana 3 approved 15-min trailer keyframe
+1227,ACT-02,ACT_KEYFRAMES_10,Maya Sabha Hall of Illusions,APPROVED,2,ACT2,Nano Banana 3 approved 15-min trailer keyframe
+1228,ACT-03,ACT_KEYFRAMES_10,The Game of Dice (Chiaroscuro),APPROVED,3,ACT3,Nano Banana 3 approved 15-min trailer keyframe
+1229,ACT-04,ACT_KEYFRAMES_10,Exile Forest & Hermitage,APPROVED,4,ACT4,Nano Banana 3 approved 15-min trailer keyframe
+1230,ACT-05,ACT_KEYFRAMES_10,Vishvarupa Cosmic Revelation,APPROVED,5,ACT5,Nano Banana 3 approved 15-min trailer keyframe
+1231,ACT-06,ACT_KEYFRAMES_10,The Bhagavad Gita Dialogue,APPROVED,6,ACT6,Nano Banana 3 approved 15-min trailer keyframe
+1232,ACT-07,ACT_KEYFRAMES_10,War Unleashed & Night Battle,APPROVED,7,ACT7,Nano Banana 3 approved 15-min trailer keyframe
+1233,ACT-08,ACT_KEYFRAMES_10,Arjuna vs Karna Sunset Climax,APPROVED,8,ACT8,Nano Banana 3 approved 15-min trailer keyframe
+1234,ACT-09,ACT_KEYFRAMES_10,Aftermath & Panchajanya Title,APPROVED,9,ACT9,Nano Banana 3 approved 15-min trailer keyframe
